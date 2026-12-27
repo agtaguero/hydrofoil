@@ -1,0 +1,2 @@
+# Preserve original bytes across platforms, including LF and BOM/CRLF results.
+* -text
