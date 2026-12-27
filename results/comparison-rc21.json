@@ -1,0 +1,19 @@
+{
+  "rc21": "7b1a3cafb4cfbfe62d99a08a15ad51a64a53af490be0a2b9bbbcd71d83d5678f",
+  "rc22": "53c69653c2513ab168f70115edf4c835a3d4e4dcfb6a3fd4386007c7278c22bf",
+  "classicBoth": "ee66915be4ca5cf02ac47634ed201a15ba6b777013f48b3e7e88cec31c9e5b05",
+  "sameResearchScripts": {
+    "baseline": "155b964aefd46afd3b61012d56d8c6ae51ddbad047bb737202a9e7ddf0c0ec5d",
+    "craft": "c8d62fec85d74fd91deb5038909f097b82010499a579da54567858d20a5e54b8",
+    "study": "92e4eb0bb9dc2b3bdc8b85fa8cf06788cadea5b9b8384c3413ba8a9e84b21ba3",
+    "accuracy": "d25eb158fdebca210523f94b435277a4deae9bf8b07119afc6cdab93cf88015a",
+    "batch": "dd45c9e3f3ae53cd00f7ba48ebf6fbeeaf355a3b10206869b0cf4f8d1b38811c",
+    "pulse": "2e3291e79c52027f05655ac91e095d81ad31ec05843b0afb10211f532f4009c5",
+    "bridge": "eff0dc04e02b1f8603103c4e83237c9e24d2d9e81a028c4c8f1d5d71033bf28c",
+    "view3d": "cd1df7cd0a75ac225ce9ca35e9084994c2ba5387b8432c79ded732dad66f3dec",
+    "trim": "bdc48e346751f60bbfa285cee80d4074165942df100a270d1e47d77ed5416c55",
+    "trials": "7d519696fe34c88d5e6f3031e5b1002e7dcf48e5eac747248cee7fe6c43d0e87",
+    "plots": "584025dba4dba7c17ca808a9cf952cf1aff25106300d756459b589234dd16bf9"
+  },
+  "simulatedOnly": true
+}

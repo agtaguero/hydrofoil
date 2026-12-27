@@ -1,0 +1,1815 @@
+{
+  "runs": [
+    {
+      "config": {
+        "H": 480,
+        "C": 10,
+        "Z": 10,
+        "F": 10,
+        "A": 120,
+        "duration": 40,
+        "scheme": "rk4",
+        "mass": 41.7,
+        "rho": 1000,
+        "g": 9.81,
+        "frontArea": 0.051894,
+        "rearArea": 0.14364800000000003,
+        "frontArm": 0.6,
+        "rearArm": 0.45,
+        "controlFrontArm": null,
+        "controlRearArm": null,
+        "halfTrack": 0.3,
+        "draft": 0.15,
+        "depth": 0.45,
+        "cg": 0.15,
+        "podAbove": 0.1,
+        "ix": 1.65,
+        "iy": 6.2,
+        "added": 0.2,
+        "waterX": 0.425,
+        "waterY": 0.14,
+        "hullD": 5,
+        "contactC": 55,
+        "rollD": 0.95,
+        "pitchD": 3,
+        "strut": 0.0016,
+        "cd0": 0.016,
+        "k": 0.052,
+        "slope": 4.9,
+        "cap": 0.97,
+        "fadeDepth": 0.16,
+        "railMass": 2.2,
+        "railH": 0.045,
+        "rail": true,
+        "stroke": 0.15,
+        "vLimit": 0.6,
+        "aLimit": 8,
+        "diffMax": 3.4,
+        "wingMin": 0,
+        "wingMax": 12,
+        "tauWing": 0.06,
+        "slew": 80,
+        "speed": 2.8,
+        "clearance": 0.1,
+        "ramp": 0.18,
+        "thrust0": 160,
+        "cutoff": 5,
+        "bias": 0.35,
+        "allocation": "moment",
+        "filterTau": 0.065,
+        "initRoll": 0,
+        "initPitch": 0,
+        "mode": "auto",
+        "case": "R",
+        "load_id": "nominal41.7",
+        "validated": false
+      },
+      "metrics": {
+        "peak": 0.47978111480529834,
+        "tpeak": 0.5125,
+        "maxPitch": 1.0796490446731577,
+        "firstDry": 15.729166666666666,
+        "recontact": null,
+        "first": 17.625,
+        "over": null,
+        "limitCause": null,
+        "invalid": false,
+        "occupancy": 1,
+        "rms": 0.004772116249638065,
+        "meanU": 2.8009981673628204,
+        "meanHeight": 0.09998636631563707,
+        "wetFraction": 0,
+        "maxWorkError": 1.1657687082333723e-7,
+        "workError": -7.989132200236782e-8,
+        "propWork": 2714.518849055057,
+        "railWork": 0.0006329711913524074,
+        "dissipated": 2479.44510676014,
+        "minDiss": 0,
+        "minDet": 82.78892819088182,
+        "maxResidualZ": 4.440892098500626e-16,
+        "maxResidualR": 1.1102230246251565e-16,
+        "minAngle": 0,
+        "maxAngle": 11.999999999999995,
+        "maxDiff": 1.08064286340261,
+        "maxSlew": 80.00000000000001,
+        "maxB": 0.006352003406477903,
+        "maxSpeed": 0.017019059406133415,
+        "maxAcc": 0.20446248684171733,
+        "diffLimitFraction": 0,
+        "netLimitFraction": 0.4475,
+        "reverseFraction": 0,
+        "maxIncidence": 11.309288008885268,
+        "satFraction": 0.0125,
+        "capFraction": 0.02765625,
+        "emergedFraction": 0
+      },
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "mode": "research",
+      "type": "持续翼航",
+      "times": {
+        "firstDry": 15.729166666666666,
+        "recontact": null,
+        "first": 17.625,
+        "confirmed": 18.622916666666665
+      },
+      "edges": [
+        {
+          "kind": "dry+",
+          "step": 7550,
+          "t": 15.729166666666666,
+          "previous": 15.727083333333333,
+          "minGapBefore": -0.00003470179743693443,
+          "minGapAfter": 0.000009769746892692165,
+          "keelBefore": 0.0016368566830189553,
+          "keelAfter": 0.0016903833743647887,
+          "u": 2.641037695588706
+        },
+        {
+          "kind": "flight+",
+          "step": 8460,
+          "t": 17.625,
+          "previous": 17.622916666666665,
+          "minGapBefore": 0.05212318122792807,
+          "minGapAfter": 0.05218428958237564,
+          "keelBefore": 0.05996258297919045,
+          "keelAfter": 0.0600249890248949,
+          "u": 2.7761599838061963
+        }
+      ],
+      "stats": {
+        "drySteps": 11651,
+        "flightSteps": 10741,
+        "longest": 10741,
+        "peakMinGap": 0.10822940183507088,
+        "peakHeight": 0.11309457819507868,
+        "rows": 4801
+      }
+    },
+    {
+      "config": {
+        "H": 960,
+        "C": 10,
+        "Z": 10,
+        "F": 10,
+        "A": 120,
+        "duration": 40,
+        "scheme": "rk4",
+        "mass": 41.7,
+        "rho": 1000,
+        "g": 9.81,
+        "frontArea": 0.051894,
+        "rearArea": 0.14364800000000003,
+        "frontArm": 0.6,
+        "rearArm": 0.45,
+        "controlFrontArm": null,
+        "controlRearArm": null,
+        "halfTrack": 0.3,
+        "draft": 0.15,
+        "depth": 0.45,
+        "cg": 0.15,
+        "podAbove": 0.1,
+        "ix": 1.65,
+        "iy": 6.2,
+        "added": 0.2,
+        "waterX": 0.425,
+        "waterY": 0.14,
+        "hullD": 5,
+        "contactC": 55,
+        "rollD": 0.95,
+        "pitchD": 3,
+        "strut": 0.0016,
+        "cd0": 0.016,
+        "k": 0.052,
+        "slope": 4.9,
+        "cap": 0.97,
+        "fadeDepth": 0.16,
+        "railMass": 2.2,
+        "railH": 0.045,
+        "rail": true,
+        "stroke": 0.15,
+        "vLimit": 0.6,
+        "aLimit": 8,
+        "diffMax": 3.4,
+        "wingMin": 0,
+        "wingMax": 12,
+        "tauWing": 0.06,
+        "slew": 80,
+        "speed": 2.8,
+        "clearance": 0.1,
+        "ramp": 0.18,
+        "thrust0": 160,
+        "cutoff": 5,
+        "bias": 0.35,
+        "allocation": "moment",
+        "filterTau": 0.065,
+        "initRoll": 0,
+        "initPitch": 0,
+        "mode": "auto",
+        "case": "R",
+        "load_id": "nominal41.7",
+        "validated": false
+      },
+      "metrics": {
+        "peak": 0.47978276534458236,
+        "tpeak": 0.5135416666666667,
+        "maxPitch": 1.0796491533784092,
+        "firstDry": 15.729166666666666,
+        "recontact": null,
+        "first": 17.625,
+        "over": null,
+        "limitCause": null,
+        "invalid": false,
+        "occupancy": 1,
+        "rms": 0.004772451456063165,
+        "meanU": 2.8009983262960927,
+        "meanHeight": 0.09998638217227664,
+        "wetFraction": 0,
+        "maxWorkError": 9.484779184276704e-9,
+        "workError": -4.3442582864372525e-10,
+        "propWork": 2714.518850289414,
+        "railWork": 0.0006329711402550554,
+        "dissipated": 2479.445108073306,
+        "minDiss": 0,
+        "minDet": 82.78892819087376,
+        "maxResidualZ": 4.440892098500626e-16,
+        "maxResidualR": 1.1102230246251565e-16,
+        "minAngle": 0,
+        "maxAngle": 11.999999999999995,
+        "maxDiff": 1.0806428561845554,
+        "maxSlew": 80.00000000000001,
+        "maxB": 0.006352003140711369,
+        "maxSpeed": 0.017019059424693776,
+        "maxAcc": 0.2044624868417519,
+        "diffLimitFraction": 0,
+        "netLimitFraction": 0.4475,
+        "reverseFraction": 0,
+        "maxIncidence": 11.309288008794855,
+        "satFraction": 0.0075,
+        "capFraction": 0.02765625,
+        "emergedFraction": 0
+      },
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "mode": "research",
+      "type": "持续翼航",
+      "times": {
+        "firstDry": 15.729166666666666,
+        "recontact": null,
+        "first": 17.625,
+        "confirmed": 18.623958333333334
+      },
+      "edges": [
+        {
+          "kind": "dry+",
+          "step": 15100,
+          "t": 15.729166666666666,
+          "previous": 15.728125,
+          "minGapBefore": -0.00001245697333017708,
+          "minGapAfter": 0.000009768099353642533,
+          "keelBefore": 0.0016636204335712034,
+          "keelAfter": 0.0016903841579569202,
+          "u": 2.6410376949043473
+        },
+        {
+          "kind": "flight+",
+          "step": 16920,
+          "t": 17.625,
+          "previous": 17.623958333333334,
+          "minGapBefore": 0.05215372640090978,
+          "minGapAfter": 0.05218428243975299,
+          "keelBefore": 0.059993777503955605,
+          "keelAfter": 0.06002498153356717,
+          "u": 2.7761599788087397
+        }
+      ],
+      "stats": {
+        "drySteps": 23301,
+        "flightSteps": 21481,
+        "longest": 21481,
+        "peakMinGap": 0.1082294019121055,
+        "peakHeight": 0.11309458063422664,
+        "rows": 4801
+      }
+    },
+    {
+      "config": {
+        "H": 1920,
+        "C": 10,
+        "Z": 10,
+        "F": 10,
+        "A": 120,
+        "duration": 40,
+        "scheme": "rk4",
+        "mass": 41.7,
+        "rho": 1000,
+        "g": 9.81,
+        "frontArea": 0.051894,
+        "rearArea": 0.14364800000000003,
+        "frontArm": 0.6,
+        "rearArm": 0.45,
+        "controlFrontArm": null,
+        "controlRearArm": null,
+        "halfTrack": 0.3,
+        "draft": 0.15,
+        "depth": 0.45,
+        "cg": 0.15,
+        "podAbove": 0.1,
+        "ix": 1.65,
+        "iy": 6.2,
+        "added": 0.2,
+        "waterX": 0.425,
+        "waterY": 0.14,
+        "hullD": 5,
+        "contactC": 55,
+        "rollD": 0.95,
+        "pitchD": 3,
+        "strut": 0.0016,
+        "cd0": 0.016,
+        "k": 0.052,
+        "slope": 4.9,
+        "cap": 0.97,
+        "fadeDepth": 0.16,
+        "railMass": 2.2,
+        "railH": 0.045,
+        "rail": true,
+        "stroke": 0.15,
+        "vLimit": 0.6,
+        "aLimit": 8,
+        "diffMax": 3.4,
+        "wingMin": 0,
+        "wingMax": 12,
+        "tauWing": 0.06,
+        "slew": 80,
+        "speed": 2.8,
+        "clearance": 0.1,
+        "ramp": 0.18,
+        "thrust0": 160,
+        "cutoff": 5,
+        "bias": 0.35,
+        "allocation": "moment",
+        "filterTau": 0.065,
+        "initRoll": 0,
+        "initPitch": 0,
+        "mode": "auto",
+        "case": "R",
+        "load_id": "nominal41.7",
+        "validated": false
+      },
+      "metrics": {
+        "peak": 0.4797828856918294,
+        "tpeak": 0.5130208333333334,
+        "maxPitch": 1.0796491658921954,
+        "firstDry": 15.729166666666666,
+        "recontact": null,
+        "first": 17.624479166666667,
+        "over": null,
+        "limitCause": null,
+        "invalid": false,
+        "occupancy": 1,
+        "rms": 0.0047726193630358085,
+        "meanU": 2.800998405720439,
+        "meanHeight": 0.09998639009865261,
+        "wetFraction": 0,
+        "maxWorkError": 9.52468326431699e-10,
+        "workError": 9.510188192507485e-10,
+        "propWork": 2714.5188500711074,
+        "railWork": 0.000632971151971274,
+        "dissipated": 2479.4451078569064,
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxResidualZ": 4.440892098500626e-16,
+        "maxResidualR": 1.1102230246251565e-16,
+        "minAngle": 0,
+        "maxAngle": 11.999999999999995,
+        "maxDiff": 1.080642859668317,
+        "maxSlew": 80.00000000000001,
+        "maxB": 0.006352003220427852,
+        "maxSpeed": 0.017019059415424555,
+        "maxAcc": 0.20446248684174387,
+        "diffLimitFraction": 0,
+        "netLimitFraction": 0.4475,
+        "reverseFraction": 0,
+        "maxIncidence": 11.30928800879502,
+        "satFraction": 0.02,
+        "capFraction": 0.02765625,
+        "emergedFraction": 0
+      },
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "mode": "research",
+      "type": "持续翼航",
+      "times": {
+        "firstDry": 15.729166666666666,
+        "recontact": null,
+        "first": 17.624479166666667,
+        "confirmed": 18.623958333333334
+      },
+      "edges": [
+        {
+          "kind": "dry+",
+          "step": 30200,
+          "t": 15.729166666666666,
+          "previous": 15.728645833333333,
+          "minGapBefore": -0.00000134173538521732,
+          "minGapAfter": 0.000009768197989397967,
+          "keelBefore": 0.0016770021327813967,
+          "keelAfter": 0.0016903841102931872,
+          "u": 2.6410376940921325
+        },
+        {
+          "kind": "flight+",
+          "step": 33839,
+          "t": 17.624479166666667,
+          "previous": 17.623958333333334,
+          "minGapBefore": 0.05215372798222169,
+          "minGapAfter": 0.05216900553196166,
+          "keelBefore": 0.059993779144496204,
+          "keelAfter": 0.06000938090807498,
+          "u": 2.776146110479433
+        }
+      ],
+      "stats": {
+        "drySteps": 46601,
+        "flightSteps": 42962,
+        "longest": 42962,
+        "peakMinGap": 0.10822940201974095,
+        "peakHeight": 0.11309458065021437,
+        "rows": 4801
+      }
+    },
+    {
+      "config": {
+        "H": 3840,
+        "C": 10,
+        "Z": 10,
+        "F": 10,
+        "A": 120,
+        "duration": 40,
+        "scheme": "rk4",
+        "mass": 41.7,
+        "rho": 1000,
+        "g": 9.81,
+        "frontArea": 0.051894,
+        "rearArea": 0.14364800000000003,
+        "frontArm": 0.6,
+        "rearArm": 0.45,
+        "controlFrontArm": null,
+        "controlRearArm": null,
+        "halfTrack": 0.3,
+        "draft": 0.15,
+        "depth": 0.45,
+        "cg": 0.15,
+        "podAbove": 0.1,
+        "ix": 1.65,
+        "iy": 6.2,
+        "added": 0.2,
+        "waterX": 0.425,
+        "waterY": 0.14,
+        "hullD": 5,
+        "contactC": 55,
+        "rollD": 0.95,
+        "pitchD": 3,
+        "strut": 0.0016,
+        "cd0": 0.016,
+        "k": 0.052,
+        "slope": 4.9,
+        "cap": 0.97,
+        "fadeDepth": 0.16,
+        "railMass": 2.2,
+        "railH": 0.045,
+        "rail": true,
+        "stroke": 0.15,
+        "vLimit": 0.6,
+        "aLimit": 8,
+        "diffMax": 3.4,
+        "wingMin": 0,
+        "wingMax": 12,
+        "tauWing": 0.06,
+        "slew": 80,
+        "speed": 2.8,
+        "clearance": 0.1,
+        "ramp": 0.18,
+        "thrust0": 160,
+        "cutoff": 5,
+        "bias": 0.35,
+        "allocation": "moment",
+        "filterTau": 0.065,
+        "initRoll": 0,
+        "initPitch": 0,
+        "mode": "auto",
+        "case": "R",
+        "load_id": "nominal41.7",
+        "validated": false
+      },
+      "metrics": {
+        "peak": 0.47978306550933253,
+        "tpeak": 0.51328125,
+        "maxPitch": 1.0796491761231441,
+        "firstDry": 15.72890625,
+        "recontact": null,
+        "first": 17.62421875,
+        "over": null,
+        "limitCause": null,
+        "invalid": false,
+        "occupancy": 1,
+        "rms": 0.004772703351952028,
+        "meanU": 2.800998445440354,
+        "meanHeight": 0.09998639406355322,
+        "wetFraction": 0,
+        "maxWorkError": 8.392078143515391e-10,
+        "workError": 4.1947600948333275e-10,
+        "propWork": 2714.5188501095363,
+        "railWork": 0.0006329711546674397,
+        "dissipated": 2479.4451078946963,
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxResidualZ": 4.440892098500626e-16,
+        "maxResidualR": 1.1102230246251565e-16,
+        "minAngle": 0,
+        "maxAngle": 11.999999999999995,
+        "maxDiff": 1.0806428598910953,
+        "maxSlew": 80.00000000000001,
+        "maxB": 0.006352003217909933,
+        "maxSpeed": 0.01701905941999272,
+        "maxAcc": 0.20446248684174356,
+        "diffLimitFraction": 0,
+        "netLimitFraction": 0.4475,
+        "reverseFraction": 0,
+        "maxIncidence": 11.30928800879366,
+        "satFraction": 0.015,
+        "capFraction": 0.02765625,
+        "emergedFraction": 0
+      },
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "mode": "research",
+      "type": "持续翼航",
+      "times": {
+        "firstDry": 15.72890625,
+        "recontact": null,
+        "first": 17.62421875,
+        "confirmed": 18.623958333333334
+      },
+      "edges": [
+        {
+          "kind": "dry+",
+          "step": 60399,
+          "t": 15.72890625,
+          "previous": 15.728645833333333,
+          "minGapBefore": -0.0000013417629297645295,
+          "minGapAfter": 0.000004213846361113445,
+          "keelBefore": 0.0016770021293045756,
+          "keelAfter": 0.0016836930875372019,
+          "u": 2.640991525289583
+        },
+        {
+          "kind": "flight+",
+          "step": 67677,
+          "t": 17.62421875,
+          "previous": 17.623958333333334,
+          "minGapBefore": 0.05215372768492736,
+          "minGapAfter": 0.05216136634291721,
+          "keelBefore": 0.05999377883734779,
+          "keelAfter": 0.060001579656318985,
+          "u": 2.776139175814371
+        }
+      ],
+      "stats": {
+        "drySteps": 93202,
+        "flightSteps": 85924,
+        "longest": 85924,
+        "peakMinGap": 0.10822940216682186,
+        "peakHeight": 0.11309458090043589,
+        "rows": 4801
+      }
+    },
+    {
+      "config": {
+        "H": 7680,
+        "C": 10,
+        "Z": 10,
+        "F": 10,
+        "A": 120,
+        "duration": 40,
+        "scheme": "rk4",
+        "mass": 41.7,
+        "rho": 1000,
+        "g": 9.81,
+        "frontArea": 0.051894,
+        "rearArea": 0.14364800000000003,
+        "frontArm": 0.6,
+        "rearArm": 0.45,
+        "controlFrontArm": null,
+        "controlRearArm": null,
+        "halfTrack": 0.3,
+        "draft": 0.15,
+        "depth": 0.45,
+        "cg": 0.15,
+        "podAbove": 0.1,
+        "ix": 1.65,
+        "iy": 6.2,
+        "added": 0.2,
+        "waterX": 0.425,
+        "waterY": 0.14,
+        "hullD": 5,
+        "contactC": 55,
+        "rollD": 0.95,
+        "pitchD": 3,
+        "strut": 0.0016,
+        "cd0": 0.016,
+        "k": 0.052,
+        "slope": 4.9,
+        "cap": 0.97,
+        "fadeDepth": 0.16,
+        "railMass": 2.2,
+        "railH": 0.045,
+        "rail": true,
+        "stroke": 0.15,
+        "vLimit": 0.6,
+        "aLimit": 8,
+        "diffMax": 3.4,
+        "wingMin": 0,
+        "wingMax": 12,
+        "tauWing": 0.06,
+        "slew": 80,
+        "speed": 2.8,
+        "clearance": 0.1,
+        "ramp": 0.18,
+        "thrust0": 160,
+        "cutoff": 5,
+        "bias": 0.35,
+        "allocation": "moment",
+        "filterTau": 0.065,
+        "initRoll": 0,
+        "initPitch": 0,
+        "mode": "auto",
+        "case": "R",
+        "load_id": "nominal41.7",
+        "validated": false
+      },
+      "metrics": {
+        "peak": 0.47978306537967264,
+        "tpeak": 0.51328125,
+        "maxPitch": 1.07964917609906,
+        "firstDry": 15.728776041666666,
+        "recontact": null,
+        "first": 17.62421875,
+        "over": null,
+        "limitCause": null,
+        "invalid": false,
+        "occupancy": 1,
+        "rms": 0.004772745309465082,
+        "meanU": 2.8009984652986617,
+        "meanHeight": 0.09998639604586418,
+        "wetFraction": 0,
+        "maxWorkError": 1.6427748050773516e-10,
+        "workError": -1.5842260836507194e-10,
+        "propWork": 2714.51885010308,
+        "railWork": 0.0006329711539539906,
+        "dissipated": 2479.4451078876014,
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxResidualZ": 4.440892098500626e-16,
+        "maxResidualR": 1.1102230246251565e-16,
+        "minAngle": 0,
+        "maxAngle": 11.999999999999995,
+        "maxDiff": 1.0806428595649686,
+        "maxSlew": 80.00000000000001,
+        "maxB": 0.006352003215000036,
+        "maxSpeed": 0.017019059417712878,
+        "maxAcc": 0.20446248684174315,
+        "diffLimitFraction": 0,
+        "netLimitFraction": 0.4475,
+        "reverseFraction": 0,
+        "maxIncidence": 11.309288008793596,
+        "satFraction": 0.0075,
+        "capFraction": 0.027659505208333334,
+        "emergedFraction": 0
+      },
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "mode": "research",
+      "type": "持续翼航",
+      "times": {
+        "firstDry": 15.728776041666666,
+        "recontact": null,
+        "first": 17.62421875,
+        "confirmed": 18.624088541666666
+      },
+      "edges": [
+        {
+          "kind": "dry+",
+          "step": 120797,
+          "t": 15.728776041666666,
+          "previous": 15.728645833333333,
+          "minGapBefore": -0.0000013417424380101045,
+          "minGapAfter": 0.000001436224768441006,
+          "keelBefore": 0.0016770021317970994,
+          "keelAfter": 0.001680347603886098,
+          "u": 2.6409684393671657
+        },
+        {
+          "kind": "flight+",
+          "step": 135354,
+          "t": 17.62421875,
+          "previous": 17.624088541666666,
+          "minGapBefore": 0.05215754702365596,
+          "minGapAfter": 0.05216136638180326,
+          "keelBefore": 0.05999767927165285,
+          "keelAfter": 0.06000157969684793,
+          "u": 2.776139175844687
+        }
+      ],
+      "stats": {
+        "drySteps": 186404,
+        "flightSteps": 171847,
+        "longest": 171847,
+        "peakMinGap": 0.10822940216735451,
+        "peakHeight": 0.11309458090060254,
+        "rows": 4801
+      }
+    },
+    {
+      "config": {
+        "H": 15360,
+        "C": 10,
+        "Z": 10,
+        "F": 10,
+        "A": 120,
+        "duration": 40,
+        "scheme": "rk4",
+        "mass": 41.7,
+        "rho": 1000,
+        "g": 9.81,
+        "frontArea": 0.051894,
+        "rearArea": 0.14364800000000003,
+        "frontArm": 0.6,
+        "rearArm": 0.45,
+        "controlFrontArm": null,
+        "controlRearArm": null,
+        "halfTrack": 0.3,
+        "draft": 0.15,
+        "depth": 0.45,
+        "cg": 0.15,
+        "podAbove": 0.1,
+        "ix": 1.65,
+        "iy": 6.2,
+        "added": 0.2,
+        "waterX": 0.425,
+        "waterY": 0.14,
+        "hullD": 5,
+        "contactC": 55,
+        "rollD": 0.95,
+        "pitchD": 3,
+        "strut": 0.0016,
+        "cd0": 0.016,
+        "k": 0.052,
+        "slope": 4.9,
+        "cap": 0.97,
+        "fadeDepth": 0.16,
+        "railMass": 2.2,
+        "railH": 0.045,
+        "rail": true,
+        "stroke": 0.15,
+        "vLimit": 0.6,
+        "aLimit": 8,
+        "diffMax": 3.4,
+        "wingMin": 0,
+        "wingMax": 12,
+        "tauWing": 0.06,
+        "slew": 80,
+        "speed": 2.8,
+        "clearance": 0.1,
+        "ramp": 0.18,
+        "thrust0": 160,
+        "cutoff": 5,
+        "bias": 0.35,
+        "allocation": "moment",
+        "filterTau": 0.065,
+        "initRoll": 0,
+        "initPitch": 0,
+        "mode": "auto",
+        "case": "R",
+        "load_id": "nominal41.7",
+        "validated": false
+      },
+      "metrics": {
+        "peak": 0.4797830654116264,
+        "tpeak": 0.51328125,
+        "maxPitch": 1.0796491766781107,
+        "firstDry": 15.7287109375,
+        "recontact": null,
+        "first": 17.62421875,
+        "over": null,
+        "limitCause": null,
+        "invalid": false,
+        "occupancy": 1,
+        "rms": 0.004772766304400268,
+        "meanU": 2.8009984752277894,
+        "meanHeight": 0.09998639703703692,
+        "wetFraction": 0,
+        "maxWorkError": 6.212985681486316e-11,
+        "workError": 5.906031219637953e-11,
+        "propWork": 2714.518850100579,
+        "railWork": 0.0006329711540736825,
+        "dissipated": 2479.4451078852603,
+        "minDiss": 0,
+        "minDet": 82.78892819085688,
+        "maxResidualZ": 6.661338147750939e-16,
+        "maxResidualR": 1.1102230246251565e-16,
+        "minAngle": 0,
+        "maxAngle": 11.999999999999995,
+        "maxDiff": 1.0806428596585187,
+        "maxSlew": 80.00000000000001,
+        "maxB": 0.006352003216061495,
+        "maxSpeed": 0.017019059418851998,
+        "maxAcc": 0.20446248684174315,
+        "diffLimitFraction": 0,
+        "netLimitFraction": 0.4475,
+        "reverseFraction": 0,
+        "maxIncidence": 11.309288008793658,
+        "satFraction": 0.0075,
+        "capFraction": 0.0276611328125,
+        "emergedFraction": 0
+      },
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "mode": "research",
+      "type": "持续翼航",
+      "times": {
+        "firstDry": 15.7287109375,
+        "recontact": null,
+        "first": 17.62421875,
+        "confirmed": 18.624153645833335
+      },
+      "edges": [
+        {
+          "kind": "dry+",
+          "step": 241593,
+          "t": 15.7287109375,
+          "previous": 15.728645833333333,
+          "minGapBefore": -0.0000013417417045190642,
+          "minGapAfter": 4.728274939424593e-8,
+          "keelBefore": 0.001677002131908841,
+          "keelAfter": 0.0016786748662396972,
+          "u": 2.6409568960470393
+        },
+        {
+          "kind": "flight+",
+          "step": 270708,
+          "t": 17.62421875,
+          "previous": 17.624153645833335,
+          "minGapBefore": 0.05215945671567678,
+          "minGapAfter": 0.052161366402047084,
+          "keelBefore": 0.05999962950126014,
+          "keelAfter": 0.06000157971778465,
+          "u": 2.7761391758551097
+        }
+      ],
+      "stats": {
+        "drySteps": 372808,
+        "flightSteps": 343693,
+        "longest": 343693,
+        "peakMinGap": 0.10822940216741497,
+        "peakHeight": 0.113094580900839,
+        "rows": 4801
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "H": 480,
+      "next": 960,
+      "fields": {
+        "roll": {
+          "max": 1.2568548697633464e-7,
+          "when": 15.625,
+          "rms": 1.1829195627060948e-8,
+          "order": 3.17708732091449
+        },
+        "pitch": {
+          "max": 4.320988422068517e-7,
+          "when": 15.808333333333334,
+          "rms": 4.5510606885834305e-8,
+          "order": 2.498076363602773
+        },
+        "height": {
+          "max": 9.08614216851844e-9,
+          "when": 16.65,
+          "rms": 2.152603188377521e-9,
+          "order": 2.199610046180675
+        },
+        "u": {
+          "max": 1.8804509505088163e-8,
+          "when": 16.2,
+          "rms": 3.3870546418865204e-9,
+          "order": 2.1900936309136765
+        },
+        "minGap": {
+          "max": 9.525593484133177e-9,
+          "when": 16.391666666666666,
+          "rms": 2.2362586181612697e-9,
+          "order": 2.207610768157559
+        },
+        "rate": {
+          "max": 0.000010763254699919797,
+          "when": 15.616666666666667,
+          "rms": 1.7606055166195153e-7,
+          "order": 2.292085647283803
+        },
+        "pitchRate": {
+          "max": 0.000010638744651847443,
+          "when": 15.625,
+          "rms": 2.679743390681287e-7,
+          "order": 2.6939786000223083
+        },
+        "w": {
+          "max": 5.520905914033203e-8,
+          "when": 15.625,
+          "rms": 2.6977858950189694e-9,
+          "order": 2.3883932207095167
+        },
+        "travel": {
+          "max": 1.517781811344321e-8,
+          "when": 17.133333333333333,
+          "rms": 4.8033537417511816e-9,
+          "order": 2.1728804212527617
+        },
+        "lift": {
+          "max": 0.0001556985405954947,
+          "when": 15.625,
+          "rms": 0.000003641944252351254,
+          "order": 3.1694162393191974
+        },
+        "buoy": {
+          "max": 0.0000010257149432937873,
+          "when": 15.725,
+          "rms": 4.308382338713452e-8,
+          "order": 3.2878971295100774
+        },
+        "ballast": {
+          "max": 1.0105568714734864e-9,
+          "when": 16.05,
+          "rms": 1.2208053359107855e-10,
+          "order": 3.5773520292767835
+        }
+      },
+      "gaps": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.001041666666669272
+      },
+      "signed": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.001041666666669272
+      },
+      "edgeGap": 0,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 960,
+      "next": 1920,
+      "fields": {
+        "roll": {
+          "max": 2.6439960304491805e-8,
+          "when": 15.725,
+          "rms": 1.3078460697896234e-9,
+          "order": 0.7799368389374463
+        },
+        "pitch": {
+          "max": 7.160943543693676e-8,
+          "when": 15.841666666666667,
+          "rms": 8.055949033781034e-9,
+          "order": 2.4508027491117494
+        },
+        "height": {
+          "max": 1.8924597479375027e-9,
+          "when": 16.658333333333335,
+          "rms": 4.686141266702548e-10,
+          "order": 2.428486814256847
+        },
+        "u": {
+          "max": 4.122244767756911e-9,
+          "when": 16.108333333333334,
+          "rms": 7.422296970985831e-10,
+          "order": 2.4167380984520017
+        },
+        "minGap": {
+          "max": 1.976009359611064e-9,
+          "when": 16.383333333333333,
+          "rms": 4.841333130318891e-10,
+          "order": 2.4355383296097375
+        },
+        "rate": {
+          "max": 0.000001456522550659367,
+          "when": 15.625,
+          "rms": 3.59480656263602e-8,
+          "order": 2.0957227470513073
+        },
+        "pitchRate": {
+          "max": 0.0000014615151898711431,
+          "when": 15.733333333333333,
+          "rms": 4.141187001549826e-8,
+          "order": 2.3562518758505893
+        },
+        "w": {
+          "max": 1.1282972521564627e-8,
+          "when": 15.733333333333333,
+          "rms": 5.152636181967006e-10,
+          "order": 2.429482852688418
+        },
+        "travel": {
+          "max": 3.511701152092428e-9,
+          "when": 17.133333333333333,
+          "rms": 1.0652275437593074e-9,
+          "order": 2.423726525896777
+        },
+        "lift": {
+          "max": 0.0000184805562071233,
+          "when": 15.625,
+          "rms": 4.0480319996247484e-7,
+          "order": 2.3115520600340322
+        },
+        "buoy": {
+          "max": 6.91405193653516e-8,
+          "when": 15.708333333333334,
+          "rms": 4.411218582808522e-9,
+          "order": 2.19047171750531
+        },
+        "ballast": {
+          "max": 9.717362071254287e-11,
+          "when": 0.8166666666666667,
+          "rms": 1.0227185965064861e-11,
+          "order": 0.3672501781319533
+        }
+      },
+      "gaps": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": 0.0005208333333328596,
+        "confirmed": 0
+      },
+      "signed": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": -0.0005208333333328596,
+        "confirmed": 0
+      },
+      "edgeGap": 0.0005208333333328596,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 1920,
+      "next": 3840,
+      "fields": {
+        "roll": {
+          "max": 9.511299817188679e-9,
+          "when": 15.725,
+          "rms": 7.616794672378093e-10,
+          "order": 1.000886378558264
+        },
+        "pitch": {
+          "max": 1.3270191001613085e-8,
+          "when": 15.833333333333334,
+          "rms": 1.473504847901567e-9,
+          "order": 2.3191203892334116
+        },
+        "height": {
+          "max": 3.4846901059149005e-10,
+          "when": 16.675,
+          "rms": 8.7049844843907e-11,
+          "order": 2.8785759828197217
+        },
+        "u": {
+          "max": 7.652651845546643e-10,
+          "when": 16.1,
+          "rms": 1.3900411833361303e-10,
+          "order": 2.8793385223652916
+        },
+        "minGap": {
+          "max": 3.593816112756887e-10,
+          "when": 16.425,
+          "rms": 8.949419677034997e-11,
+          "order": 2.8960225303533638
+        },
+        "rate": {
+          "max": 4.0926812351887304e-7,
+          "when": 15.625,
+          "rms": 8.41007979485434e-9,
+          "order": 1.4104684905908282
+        },
+        "pitchRate": {
+          "max": 2.822432656479634e-7,
+          "when": 15.625,
+          "rms": 8.087650031185062e-9,
+          "order": 1.6368629220900515
+        },
+        "w": {
+          "max": 2.038789130576202e-9,
+          "when": 15.733333333333333,
+          "rms": 9.564940355194027e-11,
+          "order": 2.2436752676414016
+        },
+        "travel": {
+          "max": 6.675158203961473e-10,
+          "when": 17.15,
+          "rms": 1.985308499785616e-10,
+          "order": 2.922267756856389
+        },
+        "lift": {
+          "max": 0.0000037769508480778313,
+          "when": 15.625,
+          "rms": 8.154501751168027e-8,
+          "order": 1.538974130038861
+        },
+        "buoy": {
+          "max": 1.3787853900271152e-8,
+          "when": 15.725,
+          "rms": 9.664088238883495e-10,
+          "order": 1.4087500295488915
+        },
+        "ballast": {
+          "max": 6.430649871110028e-11,
+          "when": 16.075,
+          "rms": 7.928715477472819e-12,
+          "order": 0.9967345699121308
+        }
+      },
+      "gaps": {
+        "firstDry": 0.0002604166666664298,
+        "recontact": null,
+        "first": 0.0002604166666664298,
+        "confirmed": 0
+      },
+      "signed": {
+        "firstDry": -0.0002604166666664298,
+        "recontact": null,
+        "first": -0.0002604166666664298,
+        "confirmed": 0
+      },
+      "edgeGap": 0.0002604166666664298,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 3840,
+      "next": 7680,
+      "fields": {
+        "roll": {
+          "max": 4.4095688767065155e-9,
+          "when": 15.783333333333333,
+          "rms": 3.8060582105506105e-10,
+          "order": 1.620188083972936
+        },
+        "pitch": {
+          "max": 3.1659987131948952e-9,
+          "when": 15.733333333333333,
+          "rms": 2.952750612863858e-10,
+          "order": 1.9009991007089888
+        },
+        "height": {
+          "max": 5.069932321188908e-11,
+          "when": 16.65,
+          "rms": 1.1836690328514234e-11,
+          "order": 0.9981182524477143
+        },
+        "u": {
+          "max": 1.0380585280245214e-10,
+          "when": 16.225,
+          "rms": 1.889123735106218e-11,
+          "order": 1.0050225258184018
+        },
+        "minGap": {
+          "max": 5.0613430113699565e-11,
+          "when": 16.483333333333334,
+          "rms": 1.2022788984718423e-11,
+          "order": 0.9604713105212556
+        },
+        "rate": {
+          "max": 1.1474906925698636e-7,
+          "when": 15.716666666666667,
+          "rms": 3.1637837625592052e-9,
+          "order": 1.7354183848652955
+        },
+        "pitchRate": {
+          "max": 1.0090825647290913e-7,
+          "when": 15.625,
+          "rms": 2.600623674947201e-9,
+          "order": 1.9416154429368402
+        },
+        "w": {
+          "max": 6.997458792956657e-10,
+          "when": 15.716666666666667,
+          "rms": 2.01961556971657e-11,
+          "order": 1.5901944495354787
+        },
+        "travel": {
+          "max": 8.688516572874505e-11,
+          "when": 17.116666666666667,
+          "rms": 2.6190135888078162e-11,
+          "order": 0.9601608194166334
+        },
+        "lift": {
+          "max": 0.0000014032306125955074,
+          "when": 15.625,
+          "rms": 2.80620926803687e-8,
+          "order": 2.3182877024706032
+        },
+        "buoy": {
+          "max": 1.1470667318769223e-8,
+          "when": 15.725,
+          "rms": 3.6398616065030387e-10,
+          "order": 2.162473047466435
+        },
+        "ballast": {
+          "max": 3.3650200681467624e-11,
+          "when": 16.125,
+          "rms": 3.973340922373956e-12,
+          "order": 1.584285067326974
+        }
+      },
+      "gaps": {
+        "firstDry": 0.0001302083333332149,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.00013020833333143855
+      },
+      "signed": {
+        "firstDry": -0.0001302083333332149,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.00013020833333143855
+      },
+      "edgeGap": 0.0001302083333332149,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 7680,
+      "next": 15360,
+      "fields": {
+        "roll": {
+          "max": 1.4114603513748492e-9,
+          "when": 15.775,
+          "rms": 1.2380842939922712e-10
+        },
+        "pitch": {
+          "max": 6.534803254076849e-10,
+          "when": 15.891666666666667,
+          "rms": 7.906222227207789e-11
+        },
+        "height": {
+          "max": 2.2992118625664304e-11,
+          "when": 16.633333333333333,
+          "rms": 5.92606966417571e-12
+        },
+        "u": {
+          "max": 5.4508841884626236e-11,
+          "when": 16.025,
+          "rms": 9.412792347751585e-12
+        },
+        "minGap": {
+          "max": 2.5148974916455735e-11,
+          "when": 16.216666666666665,
+          "rms": 6.178379065774281e-12
+        },
+        "rate": {
+          "max": 3.816197335004476e-8,
+          "when": 15.625,
+          "rms": 9.501535688306661e-10
+        },
+        "pitchRate": {
+          "max": 2.6357371396557028e-8,
+          "when": 15.733333333333333,
+          "rms": 6.770067885217327e-10
+        },
+        "w": {
+          "max": 1.5268676600843634e-10,
+          "when": 15.733333333333333,
+          "rms": 6.7076822567799205e-12
+        },
+        "travel": {
+          "max": 4.508393658397836e-11,
+          "when": 17.108333333333334,
+          "rms": 1.3461719732196487e-11
+        },
+        "lift": {
+          "max": 2.1545946538026328e-7,
+          "when": 15.625,
+          "rms": 5.626598390138975e-9
+        },
+        "buoy": {
+          "max": 9.873701856122352e-10,
+          "when": 0.6583333333333333,
+          "rms": 8.130469393250253e-11
+        },
+        "ballast": {
+          "max": 1.1068719291823514e-11,
+          "when": 16.108333333333334,
+          "rms": 1.3250690288676843e-12
+        }
+      },
+      "gaps": {
+        "firstDry": 0.00006510416666571928,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.00006510416666927199
+      },
+      "signed": {
+        "firstDry": -0.00006510416666571928,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.00006510416666927199
+      },
+      "edgeGap": 0.00006510416666571928,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    }
+  ],
+  "direct": [
+    {
+      "H": 480,
+      "next": 960,
+      "fields": {
+        "roll": {
+          "max": 1.2568548697633464e-7,
+          "when": 15.625,
+          "rms": 1.1829195627060948e-8,
+          "order": 3.17708732091449
+        },
+        "pitch": {
+          "max": 4.320988422068517e-7,
+          "when": 15.808333333333334,
+          "rms": 4.5510606885834305e-8,
+          "order": 2.498076363602773
+        },
+        "height": {
+          "max": 9.08614216851844e-9,
+          "when": 16.65,
+          "rms": 2.152603188377521e-9,
+          "order": 2.199610046180675
+        },
+        "u": {
+          "max": 1.8804509505088163e-8,
+          "when": 16.2,
+          "rms": 3.3870546418865204e-9,
+          "order": 2.1900936309136765
+        },
+        "minGap": {
+          "max": 9.525593484133177e-9,
+          "when": 16.391666666666666,
+          "rms": 2.2362586181612697e-9,
+          "order": 2.207610768157559
+        },
+        "rate": {
+          "max": 0.000010763254699919797,
+          "when": 15.616666666666667,
+          "rms": 1.7606055166195153e-7,
+          "order": 2.292085647283803
+        },
+        "pitchRate": {
+          "max": 0.000010638744651847443,
+          "when": 15.625,
+          "rms": 2.679743390681287e-7,
+          "order": 2.6939786000223083
+        },
+        "w": {
+          "max": 5.520905914033203e-8,
+          "when": 15.625,
+          "rms": 2.6977858950189694e-9,
+          "order": 2.3883932207095167
+        },
+        "travel": {
+          "max": 1.517781811344321e-8,
+          "when": 17.133333333333333,
+          "rms": 4.8033537417511816e-9,
+          "order": 2.1728804212527617
+        },
+        "lift": {
+          "max": 0.0001556985405954947,
+          "when": 15.625,
+          "rms": 0.000003641944252351254,
+          "order": 3.1694162393191974
+        },
+        "buoy": {
+          "max": 0.0000010257149432937873,
+          "when": 15.725,
+          "rms": 4.308382338713452e-8,
+          "order": 3.2878971295100774
+        },
+        "ballast": {
+          "max": 1.0105568714734864e-9,
+          "when": 16.05,
+          "rms": 1.2208053359107855e-10,
+          "order": 3.5773520292767835
+        }
+      },
+      "gaps": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.001041666666669272
+      },
+      "signed": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": 0,
+        "confirmed": 0.001041666666669272
+      },
+      "edgeGap": 0,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 480,
+      "next": 1920,
+      "fields": {
+        "roll": {
+          "max": 1.4538757377169365e-7,
+          "when": 15.683333333333334,
+          "rms": 1.2145982642986217e-8
+        },
+        "pitch": {
+          "max": 3.6180829465770614e-7,
+          "when": 15.8,
+          "rms": 3.778481180308942e-8
+        },
+        "height": {
+          "max": 7.1937343720795965e-9,
+          "when": 16.65,
+          "rms": 1.684811458250015e-9
+        },
+        "u": {
+          "max": 1.4769813816428723e-8,
+          "when": 16.216666666666665,
+          "rms": 2.6532512391478396e-9
+        },
+        "minGap": {
+          "max": 7.549729341693734e-9,
+          "when": 16.4,
+          "rms": 1.7529754413677754e-9
+        },
+        "rate": {
+          "max": 0.000010639755481744008,
+          "when": 15.616666666666667,
+          "rms": 1.6888888471209467e-7
+        },
+        "pitchRate": {
+          "max": 0.00000929744750471917,
+          "when": 15.616666666666667,
+          "rms": 2.3553475090595898e-7
+        },
+        "w": {
+          "max": 4.847546471523079e-8,
+          "when": 15.625,
+          "rms": 2.2143492717697498e-9
+        },
+        "travel": {
+          "max": 1.1666116961350781e-8,
+          "when": 17.133333333333333,
+          "rms": 3.746419797667946e-9
+        },
+        "lift": {
+          "max": 0.0001372179843883714,
+          "when": 15.625,
+          "rms": 0.0000033052260992154984
+        },
+        "buoy": {
+          "max": 9.811371547846504e-7,
+          "when": 15.725,
+          "rms": 4.019336097806374e-8
+        },
+        "ballast": {
+          "max": 1.0340756835883202e-9,
+          "when": 16.033333333333335,
+          "rms": 1.2216712070150752e-10
+        }
+      },
+      "gaps": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": 0.0005208333333328596,
+        "confirmed": 0.001041666666669272
+      },
+      "signed": {
+        "firstDry": 0,
+        "recontact": null,
+        "first": -0.0005208333333328596,
+        "confirmed": 0.001041666666669272
+      },
+      "edgeGap": 0.0005208333333328596,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 480,
+      "next": 3840,
+      "fields": {
+        "roll": {
+          "max": 1.3861440283091664e-7,
+          "when": 15.675,
+          "rms": 1.1447571976379807e-8
+        },
+        "pitch": {
+          "max": 3.747968824185932e-7,
+          "when": 15.808333333333334,
+          "rms": 3.919364105630848e-8
+        },
+        "height": {
+          "max": 7.542092502615949e-9,
+          "when": 16.65,
+          "rms": 1.7716682537793212e-9
+        },
+        "u": {
+          "max": 1.551211870065572e-8,
+          "when": 16.208333333333332,
+          "rms": 2.7897765167759913e-9
+        },
+        "minGap": {
+          "max": 7.908988845783949e-9,
+          "when": 16.4,
+          "rms": 1.842228370324245e-9
+        },
+        "rate": {
+          "max": 0.000010578454309796833,
+          "when": 15.616666666666667,
+          "rms": 1.6836547226581943e-7
+        },
+        "pitchRate": {
+          "max": 0.000009574294025760377,
+          "when": 15.625,
+          "rms": 2.412598222717053e-7
+        },
+        "w": {
+          "max": 4.986762537281808e-8,
+          "when": 15.625,
+          "rms": 2.3023452531651604e-9
+        },
+        "travel": {
+          "max": 1.2333522647622885e-8,
+          "when": 17.133333333333333,
+          "rms": 3.942136948667009e-9
+        },
+        "lift": {
+          "max": 0.00014099493523644924,
+          "when": 15.625,
+          "rms": 0.000003363287904552468
+        },
+        "buoy": {
+          "max": 9.949250086849215e-7,
+          "when": 15.725,
+          "rms": 4.0560837356015153e-8
+        },
+        "ballast": {
+          "max": 9.704193917620813e-10,
+          "when": 16.025,
+          "rms": 1.14915067637462e-10
+        }
+      },
+      "gaps": {
+        "firstDry": 0.0002604166666664298,
+        "recontact": null,
+        "first": 0.0007812499999992895,
+        "confirmed": 0.001041666666669272
+      },
+      "signed": {
+        "firstDry": -0.0002604166666664298,
+        "recontact": null,
+        "first": -0.0007812499999992895,
+        "confirmed": 0.001041666666669272
+      },
+      "edgeGap": 0.0007812499999992895,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 480,
+      "next": 7680,
+      "fields": {
+        "roll": {
+          "max": 1.3948720095635636e-7,
+          "when": 15.675,
+          "rms": 1.1769757822577674e-8
+        },
+        "pitch": {
+          "max": 3.719575527028063e-7,
+          "when": 15.808333333333334,
+          "rms": 3.890076888351499e-8
+        },
+        "height": {
+          "max": 7.49139317940406e-9,
+          "when": 16.65,
+          "rms": 1.7598429074729594e-9
+        },
+        "u": {
+          "max": 1.540835903313109e-8,
+          "when": 16.208333333333332,
+          "rms": 2.7709781298508015e-9
+        },
+        "minGap": {
+          "max": 7.858694278661815e-9,
+          "when": 16.4,
+          "rms": 1.8302337600767828e-9
+        },
+        "rate": {
+          "max": 0.000010547829076720762,
+          "when": 15.616666666666667,
+          "rms": 1.6789132151340872e-7
+        },
+        "pitchRate": {
+          "max": 0.000009473385769287468,
+          "when": 15.625,
+          "rms": 2.3940949072481e-7
+        },
+        "w": {
+          "max": 4.9358801493953885e-8,
+          "when": 15.625,
+          "rms": 2.2858297845035518e-9
+        },
+        "travel": {
+          "max": 1.2246648140035177e-8,
+          "when": 17.133333333333333,
+          "rms": 3.916040251070913e-9
+        },
+        "lift": {
+          "max": 0.00013959170462385373,
+          "when": 15.625,
+          "rms": 0.0000033377551486482157
+        },
+        "buoy": {
+          "max": 9.834543413661523e-7,
+          "when": 15.725,
+          "rms": 4.029018018748887e-8
+        },
+        "ballast": {
+          "max": 1.001531179604248e-9,
+          "when": 16.033333333333335,
+          "rms": 1.1874730173135656e-10
+        }
+      },
+      "gaps": {
+        "firstDry": 0.00039062499999964473,
+        "recontact": null,
+        "first": 0.0007812499999992895,
+        "confirmed": 0.0011718750000007105
+      },
+      "signed": {
+        "firstDry": -0.00039062499999964473,
+        "recontact": null,
+        "first": -0.0007812499999992895,
+        "confirmed": 0.0011718750000007105
+      },
+      "edgeGap": 0.0007812499999992895,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    },
+    {
+      "H": 480,
+      "next": 15360,
+      "fields": {
+        "roll": {
+          "max": 1.3873890804261269e-7,
+          "when": 15.675,
+          "rms": 1.165499686804342e-8
+        },
+        "pitch": {
+          "max": 3.7135648883745986e-7,
+          "when": 15.808333333333334,
+          "rms": 3.883332107731714e-8
+        },
+        "height": {
+          "max": 7.468403371430066e-9,
+          "when": 16.65,
+          "rms": 1.753940915446164e-9
+        },
+        "u": {
+          "max": 1.535857974133137e-8,
+          "when": 16.208333333333332,
+          "rms": 2.7618713645041626e-9
+        },
+        "minGap": {
+          "max": 7.833932624129458e-9,
+          "when": 16.4,
+          "rms": 1.8240685400882558e-9
+        },
+        "rate": {
+          "max": 0.00001053251817570845,
+          "when": 15.616666666666667,
+          "rms": 1.6750795776157428e-7
+        },
+        "pitchRate": {
+          "max": 0.000009490304226755786,
+          "when": 15.625,
+          "rms": 2.393317418720523e-7
+        },
+        "w": {
+          "max": 4.9439822947389134e-8,
+          "when": 15.625,
+          "rms": 2.2810099289050987e-9
+        },
+        "travel": {
+          "max": 1.2201599730587986e-8,
+          "when": 17.133333333333333,
+          "rms": 3.902977272645825e-9
+        },
+        "lift": {
+          "max": 0.000139807164089234,
+          "when": 15.625,
+          "rms": 0.0000033390236022195903
+        },
+        "buoy": {
+          "max": 9.828296221592314e-7,
+          "when": 15.725,
+          "rms": 4.028840204352511e-8
+        },
+        "ballast": {
+          "max": 9.908321858299873e-10,
+          "when": 16.033333333333335,
+          "rms": 1.1744622304469737e-10
+        }
+      },
+      "gaps": {
+        "firstDry": 0.000455729166665364,
+        "recontact": null,
+        "first": 0.0007812499999992895,
+        "confirmed": 0.0012369791666699825
+      },
+      "signed": {
+        "firstDry": -0.000455729166665364,
+        "recontact": null,
+        "first": -0.0007812499999992895,
+        "confirmed": 0.0012369791666699825
+      },
+      "edgeGap": 0.0007812499999992895,
+      "occupancyDiff": 0,
+      "pass": true,
+      "flags": []
+    }
+  ],
+  "tolerances": {
+    "roll": 0.2,
+    "height": 0.001,
+    "first": 0.02,
+    "speed": 0.005,
+    "occupancy": 0.01,
+    "pitch": 0.2,
+    "minGap": 0.001
+  },
+  "units": {
+    "roll": "deg",
+    "pitch": "deg",
+    "height": "m",
+    "u": "m/s",
+    "minGap": "m",
+    "rate": "deg/s",
+    "pitchRate": "deg/s",
+    "w": "m/s",
+    "travel": "m",
+    "lift": "N",
+    "buoy": "N",
+    "ballast": "m"
+  },
+  "hz": 120,
+  "includeInitial": true,
+  "validated": false,
+  "pass": true
+}

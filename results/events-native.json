@@ -1,0 +1,4748 @@
+{
+  "schema": "RC2-native-events-v1",
+  "engineSHA256": "c8d62fec85d74fd91deb5038909f097b82010499a579da54567858d20a5e54b8",
+  "node": "v24.24.0",
+  "validatedOnBoat": false,
+  "defaults": {
+    "H": 480,
+    "C": 10,
+    "Z": 10,
+    "F": 10,
+    "A": 120,
+    "duration": 40,
+    "scheme": "rk4",
+    "mass": 41.7,
+    "rho": 1000,
+    "g": 9.81,
+    "frontArea": 0.051894,
+    "rearArea": 0.14364800000000003,
+    "frontArm": 0.6,
+    "rearArm": 0.45,
+    "controlFrontArm": null,
+    "controlRearArm": null,
+    "halfTrack": 0.3,
+    "draft": 0.15,
+    "depth": 0.45,
+    "cg": 0.15,
+    "podAbove": 0.1,
+    "ix": 1.65,
+    "iy": 6.2,
+    "added": 0.2,
+    "waterX": 0.425,
+    "waterY": 0.14,
+    "hullD": 5,
+    "contactC": 55,
+    "rollD": 0.95,
+    "pitchD": 3,
+    "strut": 0.0016,
+    "cd0": 0.016,
+    "k": 0.052,
+    "slope": 4.9,
+    "cap": 0.97,
+    "fadeDepth": 0.16,
+    "railMass": 2.2,
+    "railH": 0.045,
+    "rail": true,
+    "stroke": 0.15,
+    "vLimit": 0.6,
+    "aLimit": 8,
+    "diffMax": 3.4,
+    "wingMin": 0,
+    "wingMax": 12,
+    "tauWing": 0.06,
+    "slew": 80,
+    "speed": 2.6,
+    "clearance": 0.1,
+    "ramp": 0.18,
+    "thrust0": 160,
+    "cutoff": 5,
+    "bias": 0.35,
+    "allocation": "moment",
+    "filterTau": 0.065,
+    "initRoll": 0,
+    "initPitch": 0,
+    "mode": "auto"
+  },
+  "speeds": [
+    2.6,
+    2.64,
+    2.8
+  ],
+  "rates": [
+    480,
+    960,
+    1920,
+    3840,
+    7680,
+    15360
+  ],
+  "duration": 40,
+  "recordHz": 120,
+  "conventions": {
+    "units": "SI except roll, pitch and wing angles in degrees. speed is a target. gap in m. lift in N.",
+    "runs": "Inclusive observation indices [begin,end] at the listed hz, including initial sample. value=true means dry or flight respectively. kMin and kMax locate minimum and maximum signed gap.",
+    "edges": "Adjacent endpoints, not a continuous root guarantee. Every interval uses local integer indices. t in seconds.",
+    "flight": "Instantaneous predicate, before any overrun. first is the beginning of the first run of hz true samples (span 1-1/hz s). firstConfirmed is its last required sample.",
+    "public120": "Reclassified from 120 Hz endpoint states without using stored dry, valid or flight. Such flags may preserve an earlier hidden exceedance.",
+    "comparison": "delta = public120 minus native, null if either absent. k native transition tick, j next or equal public index, lag in s. Missed runs contain no public instant.",
+    "tail": "Last 5 seconds on (35,40]. Counts include all geometric events. Valid recontacts stop at the first overrun.",
+    "scope": "Tests row-derived events, timing, selected extrema and counters. No independent integration, force validation, identification, or bound between steps. Synthetic fixture is separate."
+  },
+  "fixture": {
+    "synthetic": true,
+    "native": {
+      "firstDry": 0.0020833333333333333,
+      "recontact": 0.004166666666666667,
+      "first": 0.010416666666666666,
+      "over": 1.0208333333333333,
+      "limitCause": "纵摇超过 12°",
+      "invalid": true,
+      "peak": 20,
+      "tpeak": 0.00625,
+      "maxPitch": 12.0001,
+      "occupancy": 0.20125,
+      "wetFraction": 0.00125,
+      "rms": null,
+      "meanHeight": null,
+      "meanU": null
+    },
+    "public120": {
+      "firstDry": 0.016666666666666666,
+      "recontact": null,
+      "first": 0.016666666666666666,
+      "over": null,
+      "limitCause": null,
+      "invalid": false,
+      "peak": 0,
+      "tpeak": 0,
+      "maxPitch": 0,
+      "occupancy": 0.9966666666666667,
+      "wetFraction": 0.0016666666666666668,
+      "rms": 0,
+      "meanHeight": 0.0998333333333343,
+      "meanU": 0
+    }
+  },
+  "cases": [
+    {
+      "speed": 2.6,
+      "H": 480,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 480,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978111480529834,
+          "tpeak": 0.5125,
+          "maxPitch": 0.5189132475780833,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.00548158747370658,
+          "meanHeight": -0.005234480914278756,
+          "meanU": 2.6000244874053444
+        },
+        "counts": {
+          "observations": 19201,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 2400,
+          "tailFlight": 0,
+          "tailTotal": 2400,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0043694373746230265,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 19200,
+            "minGap": -0.1529619062477802,
+            "maxGap": -0.0043694373746230265,
+            "kMin": 641,
+            "kMax": 9086
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 19200,
+            "minGap": -0.1529619062477802,
+            "maxGap": -0.0043694373746230265,
+            "kMin": 641,
+            "kMax": 9086
+          }
+        ],
+        "edges": [],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819088182,
+        "maxWorkError": 4.58044269180391e-10,
+        "workError": 4.573053047352005e-10,
+        "maxSpeed": 0.017019059406133415,
+        "maxAcc": 0.20446248684171733,
+        "maxB": 0.006352003406477903,
+        "maxAngle": 11.949664192315586,
+        "minAngle": 0,
+        "maxDiff": 1.08064286340261,
+        "maxSlew": 80.00000000000014,
+        "capFraction": 0.6236979166666666
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974237940217995,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092632328222,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.0054795297068224984,
+          "meanHeight": -0.005234483995262841,
+          "meanU": 2.6000244574098055
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.004369442013106788,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188341038128,
+            "maxGap": -0.004369442013106788,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188341038128,
+            "maxGap": -0.004369442013106788,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "edges": []
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "tpeak": 0.004166666666666763,
+          "peak": -0.00003873540311838397,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.6,
+      "H": 960,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 960,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978276534458236,
+          "tpeak": 0.5135416666666667,
+          "maxPitch": 0.5189136248991324,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005481930484718993,
+          "meanHeight": -0.005234480400531109,
+          "meanU": 2.6000244924036076
+        },
+        "counts": {
+          "observations": 38401,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 4800,
+          "tailFlight": 0,
+          "tailTotal": 4800,
+          "zeroGap": 0
+        },
+        "closestGap": 0.004369437285174871,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 38400,
+            "minGap": -0.15296190763650183,
+            "maxGap": -0.004369437285174871,
+            "kMin": 1283,
+            "kMax": 18172
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 38400,
+            "minGap": -0.15296190763650183,
+            "maxGap": -0.004369437285174871,
+            "kMin": 1283,
+            "kMax": 18172
+          }
+        ],
+        "edges": [],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819087376,
+        "maxWorkError": 2.984279490192421e-11,
+        "workError": 2.6858515411731787e-11,
+        "maxSpeed": 0.017019059424693776,
+        "maxAcc": 0.2044624868417519,
+        "maxB": 0.006352003140711369,
+        "maxAngle": 11.949664191818798,
+        "minAngle": 0,
+        "maxDiff": 1.0806428561845554,
+        "maxSlew": 80.00000000000057,
+        "capFraction": 0.623671875
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236161976624,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092637724767,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.00547952973209808,
+          "meanHeight": -0.005234483995263002,
+          "meanU": 2.600024457409814
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.004369441923593239,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342694816,
+            "maxGap": -0.004369441923593239,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342694816,
+            "maxGap": -0.004369441923593239,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "edges": []
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0031250000000000444,
+          "peak": -0.0000404037248161182,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.6,
+      "H": 1920,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 1920,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797828856918294,
+          "tpeak": 0.5130208333333334,
+          "maxPitch": 0.5189136249331344,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005482101997463049,
+          "meanHeight": -0.005234480143631372,
+          "meanU": 2.6000244949026285
+        },
+        "counts": {
+          "observations": 76801,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 9600,
+          "tailFlight": 0,
+          "tailTotal": 9600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.004369437315393951,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 76800,
+            "minGap": -0.15296190779816995,
+            "maxGap": -0.004369437315393951,
+            "kMin": 2565,
+            "kMax": 36344
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 76800,
+            "minGap": -0.15296190779816995,
+            "maxGap": -0.004369437315393951,
+            "kMin": 2565,
+            "kMax": 36344
+          }
+        ],
+        "edges": [],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 3.637978807091713e-12,
+        "workError": 2.9842794901924208e-12,
+        "maxSpeed": 0.017019059415424555,
+        "maxAcc": 0.20446248684174387,
+        "maxB": 0.006352003220427852,
+        "maxAngle": 11.949664192048523,
+        "minAngle": 0,
+        "maxDiff": 1.080642859668317,
+        "maxSlew": 80.00000000000057,
+        "capFraction": 0.6236588541666667
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797423677596409,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638048057,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005479529749340622,
+          "meanHeight": -0.005234483995263994,
+          "meanU": 2.600024457409813
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0043694419538798015,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342419903,
+            "maxGap": -0.0043694419538798015,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342419903,
+            "maxGap": -0.0043694419538798015,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "edges": []
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "tpeak": 0.003645833333333348,
+          "peak": -0.00004051793218851074,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.6,
+      "H": 3840,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 3840,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978306550933253,
+          "tpeak": 0.51328125,
+          "maxPitch": 0.5189136321820109,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005482187742524591,
+          "meanHeight": -0.0052344800151741975,
+          "meanU": 2.6000244961521095
+        },
+        "counts": {
+          "observations": 153601,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 19200,
+          "tailFlight": 0,
+          "tailTotal": 19200,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0043694373096936105,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 153600,
+            "minGap": -0.15296190793077064,
+            "maxGap": -0.0043694373096936105,
+            "kMin": 5131,
+            "kMax": 72688
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 153600,
+            "minGap": -0.15296190793077064,
+            "maxGap": -0.0043694373096936105,
+            "kMin": 5131,
+            "kMax": 72688
+          }
+        ],
+        "edges": [],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 8.668621376273222e-12,
+        "workError": 2.5579538487363607e-12,
+        "maxSpeed": 0.01701905941999272,
+        "maxAcc": 0.20446248684174356,
+        "maxB": 0.006352003217909933,
+        "maxAngle": 11.949664191996845,
+        "minAngle": 0,
+        "maxDiff": 1.0806428598910953,
+        "maxSlew": 80.00000000000227,
+        "capFraction": 0.62365234375
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236782459717,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638067836,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005479529745999471,
+          "meanHeight": -0.005234483995263887,
+          "meanU": 2.600024457409811
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.004369441948196183,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342534212,
+            "maxGap": -0.004369441948196183,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342534212,
+            "maxGap": -0.004369441948196183,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "edges": []
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768473535795,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.6,
+      "H": 7680,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 7680,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978306537967264,
+          "tpeak": 0.51328125,
+          "maxPitch": 0.5189136370238059,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005482230615967657,
+          "meanHeight": -0.005234479950943882,
+          "meanU": 2.600024496776849
+        },
+        "counts": {
+          "observations": 307201,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 38400,
+          "tailFlight": 0,
+          "tailTotal": 38400,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0043694373089981685,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 307200,
+            "minGap": -0.15296190793147585,
+            "maxGap": -0.0043694373089981685,
+            "kMin": 10262,
+            "kMax": 145376
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 307200,
+            "minGap": -0.15296190793147585,
+            "maxGap": -0.0043694373089981685,
+            "kMin": 10262,
+            "kMax": 145376
+          }
+        ],
+        "edges": [],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 6.139089236967266e-12,
+        "workError": 1.7337242752546445e-12,
+        "maxSpeed": 0.017019059417712878,
+        "maxAcc": 0.20446248684174315,
+        "maxB": 0.006352003215000035,
+        "maxAngle": 11.949664191998158,
+        "minAngle": 0,
+        "maxDiff": 1.0806428595649686,
+        "maxSlew": 80.00000000000227,
+        "capFraction": 0.6236555989583333
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236769425366,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638069099,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005479529745076552,
+          "meanHeight": -0.005234483995263788,
+          "meanU": 2.600024457409813
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.004369441947502374,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342605108,
+            "maxGap": -0.004369441947502374,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342605108,
+            "maxGap": -0.004369441947502374,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "edges": []
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768541897778,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.6,
+      "H": 15360,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 15360,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797830654116264,
+          "tpeak": 0.51328125,
+          "maxPitch": 0.5189136370237973,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005482252053406882,
+          "meanHeight": -0.005234479918828323,
+          "meanU": 2.600024497089275
+        },
+        "counts": {
+          "observations": 614401,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 76800,
+          "tailFlight": 0,
+          "tailTotal": 76800,
+          "zeroGap": 0
+        },
+        "closestGap": 0.004369437308696874,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 614400,
+            "minGap": -0.15296190793823064,
+            "maxGap": -0.004369437308696874,
+            "kMin": 20523,
+            "kMax": 290752
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 614400,
+            "minGap": -0.15296190793823064,
+            "maxGap": -0.004369437308696874,
+            "kMin": 20523,
+            "kMax": 290752
+          }
+        ],
+        "edges": [],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085688,
+        "maxWorkError": 1.0999201549566351e-11,
+        "workError": -6.252776074688882e-12,
+        "maxSpeed": 0.017019059418851998,
+        "maxAcc": 0.20446248684174315,
+        "maxB": 0.006352003216061494,
+        "maxAngle": 11.949664191999407,
+        "minAngle": 0,
+        "maxDiff": 1.0806428596585187,
+        "maxSlew": 80.0000000000091,
+        "capFraction": 0.6236588541666667
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797423677262365,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638069006,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.005479529745291365,
+          "meanHeight": -0.0052344839952636725,
+          "meanU": 2.6000244574098135
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 0,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00436944194720271,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342568437,
+            "maxGap": -0.00436944194720271,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342568437,
+            "maxGap": -0.00436944194720271,
+            "kMin": 160,
+            "kMax": 2272
+          }
+        ],
+        "edges": []
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": null,
+          "recontact": null,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768538988994,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.64,
+      "H": 480,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 480,
+        "metrics": {
+          "firstDry": 18.520833333333332,
+          "recontact": 23.5625,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978111480529834,
+          "tpeak": 0.5125,
+          "maxPitch": 0.5189132475780833,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004897416939163743,
+          "meanHeight": -0.0007680701719037257,
+          "meanU": 2.6397786501662983
+        },
+        "counts": {
+          "observations": 19201,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 2400,
+          "tailFlight": 0,
+          "tailTotal": 2400,
+          "zeroGap": 0
+        },
+        "closestGap": 3.4761694247056885e-8,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 8889,
+            "minGap": -0.1529619062477802,
+            "maxGap": -3.4761694247056885e-8,
+            "kMin": 641,
+            "kMax": 8889
+          },
+          {
+            "value": true,
+            "begin": 8890,
+            "end": 11309,
+            "minGap": 0.00000110346218498052,
+            "maxGap": 0.002350472477400161,
+            "kMin": 8890,
+            "kMax": 10242
+          },
+          {
+            "value": false,
+            "begin": 11310,
+            "end": 19200,
+            "minGap": -0.0014907339074097603,
+            "maxGap": -0.0000011914398778743555,
+            "kMin": 15627,
+            "kMax": 11310
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 19200,
+            "minGap": -0.1529619062477802,
+            "maxGap": 0.002350472477400161,
+            "kMin": 641,
+            "kMax": 10242
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              8889,
+              8890
+            ],
+            "left": {
+              "t": 18.51875,
+              "minGap": -3.4761694247056885e-8,
+              "heightExcess": -0.05726118172854164,
+              "liftExcess": 81.81271138729926,
+              "rollMargin": 19.94322744354395,
+              "pitchMargin": 11.6494669138767
+            },
+            "right": {
+              "t": 18.520833333333332,
+              "minGap": 0.00000110346218498052,
+              "heightExcess": -0.05725812572182428,
+              "liftExcess": 81.81672358588668,
+              "rollMargin": 19.94323402921854,
+              "pitchMargin": 11.649206201271783
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              11309,
+              11310
+            ],
+            "left": {
+              "t": 23.560416666666665,
+              "minGap": 0.0000033244086758048644,
+              "heightExcess": -0.05675306815363699,
+              "liftExcess": 81.7654548358243,
+              "rollMargin": 19.970309117798184,
+              "pitchMargin": 11.57249813395655
+            },
+            "right": {
+              "t": 23.5625,
+              "minGap": -0.0000011914398778743555,
+              "heightExcess": -0.05675782581782701,
+              "liftExcess": 81.76654810268286,
+              "rollMargin": 19.97031730542662,
+              "pitchMargin": 11.572528036891615
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819088182,
+        "maxWorkError": 9.89956561170402e-10,
+        "workError": 7.143228231143439e-10,
+        "maxSpeed": 0.017019059406133415,
+        "maxAcc": 0.20446248684171733,
+        "maxB": 0.006352003406477903,
+        "maxAngle": 11.949664192315586,
+        "minAngle": 0,
+        "maxDiff": 1.08064286340261,
+        "maxSlew": 80.00000000000014,
+        "capFraction": 0.4792708333333333
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 18.525,
+          "recontact": 23.566666666666666,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974237940217995,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092632328222,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004895573002105257,
+          "meanHeight": -0.0007680447285290057,
+          "meanU": 2.639778880250949
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000011731820271248562,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2222,
+            "minGap": -0.15296188341038128,
+            "maxGap": -0.0000011731820271248562,
+            "kMin": 160,
+            "kMax": 2222
+          },
+          {
+            "value": true,
+            "begin": 2223,
+            "end": 2827,
+            "minGap": 0.0000033817871682474687,
+            "maxGap": 0.0023504638150026857,
+            "kMin": 2223,
+            "kMax": 2560
+          },
+          {
+            "value": false,
+            "begin": 2828,
+            "end": 4800,
+            "minGap": -0.0014907336909722555,
+            "maxGap": -0.000010233358526023223,
+            "kMin": 3907,
+            "kMax": 2828
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188341038128,
+            "maxGap": 0.0023504638150026857,
+            "kMin": 160,
+            "kMax": 2560
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              2222,
+              2223
+            ],
+            "left": {
+              "t": 18.516666666666666,
+              "minGap": -0.0000011731820271248562,
+              "heightExcess": -0.0572642379565396,
+              "liftExcess": 81.80860190901836,
+              "rollMargin": 19.943220889163868,
+              "pitchMargin": 11.649727619519853
+            },
+            "right": {
+              "t": 18.525,
+              "minGap": 0.0000033817871682474687,
+              "heightExcess": -0.05725201302653317,
+              "liftExcess": 81.82445147146109,
+              "rollMargin": 19.9432473487298,
+              "pitchMargin": 11.648684888407535
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              2827,
+              2828
+            ],
+            "left": {
+              "t": 23.558333333333334,
+              "minGap": 0.000007836340827700912,
+              "heightExcess": -0.05674831482231071,
+              "liftExcess": 81.76425663493404,
+              "rollMargin": 19.970300926260634,
+              "pitchMargin": 11.572468288453932
+            },
+            "right": {
+              "t": 23.566666666666666,
+              "minGap": -0.000010233358526023223,
+              "heightExcess": -0.05676735324280222,
+              "liftExcess": 81.76874729392767,
+              "rollMargin": 19.970333788371384,
+              "pitchMargin": 11.57258806007091
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.00416666666666643,
+          "recontact": 0.00416666666666643,
+          "first": null,
+          "over": null,
+          "tpeak": 0.004166666666666763,
+          "peak": -0.00003873540311838397,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 8890,
+            "j": 2223,
+            "lag": 0.004166666666666667,
+            "changedAgain": []
+          },
+          {
+            "k": 11310,
+            "j": 2828,
+            "lag": 0.004166666666666667,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.64,
+      "H": 960,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 960,
+        "metrics": {
+          "firstDry": 18.519791666666666,
+          "recontact": 23.5625,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978276534458236,
+          "tpeak": 0.5135416666666667,
+          "maxPitch": 0.5189136248991324,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004897724218174787,
+          "meanHeight": -0.000768074411716501,
+          "meanU": 2.639778611844453
+        },
+        "counts": {
+          "observations": 38401,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 4800,
+          "tailFlight": 0,
+          "tailTotal": 4800,
+          "zeroGap": 0
+        },
+        "closestGap": 3.4902705010018964e-8,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 17778,
+            "minGap": -0.15296190763650183,
+            "maxGap": -3.4902705010018964e-8,
+            "kMin": 1283,
+            "kMax": 17778
+          },
+          {
+            "value": true,
+            "begin": 17779,
+            "end": 22619,
+            "minGap": 5.34196515107957e-7,
+            "maxGap": 0.0023504722560115524,
+            "kMin": 17779,
+            "kMax": 20484
+          },
+          {
+            "value": false,
+            "begin": 22620,
+            "end": 38400,
+            "minGap": -0.0014907339305487318,
+            "maxGap": -0.000001191777666594094,
+            "kMin": 31254,
+            "kMax": 22620
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 38400,
+            "minGap": -0.15296190763650183,
+            "maxGap": 0.0023504722560115524,
+            "kMin": 1283,
+            "kMax": 20484
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              17778,
+              17779
+            ],
+            "left": {
+              "t": 18.51875,
+              "minGap": -3.4902705010018964e-8,
+              "heightExcess": -0.05726118186928532,
+              "liftExcess": 81.81271137276485,
+              "rollMargin": 19.94322744466787,
+              "pitchMargin": 11.649466913470464
+            },
+            "right": {
+              "t": 18.519791666666666,
+              "minGap": 5.34196515107957e-7,
+              "heightExcess": -0.05725965385893974,
+              "liftExcess": 81.81472965372194,
+              "rollMargin": 19.94323073288009,
+              "pitchMargin": 11.64933655603487
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              22619,
+              22620
+            ],
+            "left": {
+              "t": 23.561458333333334,
+              "minGap": 0.0000010666356592466814,
+              "heightExcess": -0.05675544679746651,
+              "liftExcess": 81.76601165954258,
+              "rollMargin": 19.970313211239866,
+              "pitchMargin": 11.572513080557995
+            },
+            "right": {
+              "t": 23.5625,
+              "minGap": -0.000001191777666594094,
+              "heightExcess": -0.056757826164789964,
+              "liftExcess": 81.7665457861238,
+              "rollMargin": 19.970317304646834,
+              "pitchMargin": 11.572528038385295
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819087376,
+        "maxWorkError": 2.2114932107797358e-10,
+        "workError": 2.206377303082263e-10,
+        "maxSpeed": 0.017019059424693776,
+        "maxAcc": 0.2044624868417519,
+        "maxB": 0.006352003140711369,
+        "maxAngle": 11.949664191818798,
+        "minAngle": 0,
+        "maxDiff": 1.0806428561845554,
+        "maxSlew": 80.00000000000057,
+        "capFraction": 0.479375
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 18.525,
+          "recontact": 23.566666666666666,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236161976624,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092637724767,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004895572936668316,
+          "meanHeight": -0.0007680447265086004,
+          "meanU": 2.6397788802691795
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000011733227008505626,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2222,
+            "minGap": -0.15296188342694816,
+            "maxGap": -0.0000011733227008505626,
+            "kMin": 160,
+            "kMax": 2222
+          },
+          {
+            "value": true,
+            "begin": 2223,
+            "end": 2827,
+            "minGap": 0.00000338164372684982,
+            "maxGap": 0.0023504635941499533,
+            "kMin": 2223,
+            "kMax": 2560
+          },
+          {
+            "value": false,
+            "begin": 2828,
+            "end": 4800,
+            "minGap": -0.0014907337146641496,
+            "maxGap": -0.000010233723682568415,
+            "kMin": 3907,
+            "kMax": 2828
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342694816,
+            "maxGap": 0.0023504635941499533,
+            "kMin": 160,
+            "kMax": 2560
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              2222,
+              2223
+            ],
+            "left": {
+              "t": 18.516666666666666,
+              "minGap": -0.0000011733227008505626,
+              "heightExcess": -0.057264238096854644,
+              "liftExcess": 81.80860189499612,
+              "rollMargin": 19.943220890292245,
+              "pitchMargin": 11.649727619099796
+            },
+            "right": {
+              "t": 18.525,
+              "minGap": 0.00000338164372684982,
+              "heightExcess": -0.057252013169068666,
+              "liftExcess": 81.82445147416223,
+              "rollMargin": 19.94324734973815,
+              "pitchMargin": 11.648684887953245
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              2827,
+              2828
+            ],
+            "left": {
+              "t": 23.558333333333334,
+              "minGap": 0.000007836002319925282,
+              "heightExcess": -0.056748315169412436,
+              "liftExcess": 81.76425663519109,
+              "rollMargin": 19.970300925406725,
+              "pitchMargin": 11.5724682898938
+            },
+            "right": {
+              "t": 23.566666666666666,
+              "minGap": -0.000010233723682568415,
+              "heightExcess": -0.056767353599545184,
+              "liftExcess": 81.76874539739867,
+              "rollMargin": 19.97033378557278,
+              "pitchMargin": 11.572588059858537
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.005208333333332149,
+          "recontact": 0.00416666666666643,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0031250000000000444,
+          "peak": -0.0000404037248161182,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 17779,
+            "j": 2223,
+            "lag": 0.005208333333333333,
+            "changedAgain": []
+          },
+          {
+            "k": 22620,
+            "j": 2828,
+            "lag": 0.004166666666666667,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.64,
+      "H": 1920,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 1920,
+        "metrics": {
+          "firstDry": 18.519270833333334,
+          "recontact": 23.561979166666667,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797828856918294,
+          "tpeak": 0.5130208333333334,
+          "maxPitch": 0.5189136249331344,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004897877924539299,
+          "meanHeight": -0.0007680765330749608,
+          "meanU": 2.639778592672372
+        },
+        "counts": {
+          "observations": 76801,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 9600,
+          "tailFlight": 0,
+          "tailTotal": 9600,
+          "zeroGap": 0
+        },
+        "closestGap": 3.489119118930614e-8,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 35556,
+            "minGap": -0.15296190779816995,
+            "maxGap": -3.489119118930614e-8,
+            "kMin": 2565,
+            "kMax": 35556
+          },
+          {
+            "value": true,
+            "begin": 35557,
+            "end": 45238,
+            "minGap": 2.4966063791754395e-7,
+            "maxGap": 0.002350472325024778,
+            "kMin": 35557,
+            "kMax": 40967
+          },
+          {
+            "value": false,
+            "begin": 45239,
+            "end": 76800,
+            "minGap": -0.001490733936697175,
+            "maxGap": -6.241623477613867e-8,
+            "kMin": 62508,
+            "kMax": 45239
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 76800,
+            "minGap": -0.15296190779816995,
+            "maxGap": 0.002350472325024778,
+            "kMin": 2565,
+            "kMax": 40967
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              35556,
+              35557
+            ],
+            "left": {
+              "t": 18.51875,
+              "minGap": -3.489119118930614e-8,
+              "heightExcess": -0.057261181894781514,
+              "liftExcess": 81.81271136003664,
+              "rollMargin": 19.94322744465877,
+              "pitchMargin": 11.649466918462915
+            },
+            "right": {
+              "t": 18.519270833333334,
+              "minGap": 2.4966063791754395e-7,
+              "heightExcess": -0.05726041788487163,
+              "liftExcess": 81.81372352866833,
+              "rollMargin": 19.943229087737492,
+              "pitchMargin": 11.649401739744084
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              45238,
+              45239
+            ],
+            "left": {
+              "t": 23.561458333333334,
+              "minGap": 0.0000010666683658028947,
+              "heightExcess": -0.05675544676380684,
+              "liftExcess": 81.76601166048823,
+              "rollMargin": 19.970313210924505,
+              "pitchMargin": 11.572513080533385
+            },
+            "right": {
+              "t": 23.561979166666667,
+              "minGap": -6.241623477613867e-8,
+              "heightExcess": -0.056756636314477686,
+              "liftExcess": 81.76628023092638,
+              "rollMargin": 19.970315257710517,
+              "pitchMargin": 11.572520557946534
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 2.930278242274653e-11,
+        "workError": 2.0804691303055733e-11,
+        "maxSpeed": 0.017019059415424555,
+        "maxAcc": 0.20446248684174387,
+        "maxB": 0.006352003220427852,
+        "maxAngle": 11.949664192048523,
+        "minAngle": 0,
+        "maxDiff": 1.080642859668317,
+        "maxSlew": 80.00000000000057,
+        "capFraction": 0.4793619791666667
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 18.525,
+          "recontact": 23.566666666666666,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797423677596409,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638048057,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004895572968452116,
+          "meanHeight": -0.0007680447268123274,
+          "meanU": 2.639778880266367
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000011733121346563756,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2222,
+            "minGap": -0.15296188342419903,
+            "maxGap": -0.0000011733121346563756,
+            "kMin": 160,
+            "kMax": 2222
+          },
+          {
+            "value": true,
+            "begin": 2223,
+            "end": 2827,
+            "minGap": 0.0000033816573618478986,
+            "maxGap": 0.002350463603462639,
+            "kMin": 2223,
+            "kMax": 2560
+          },
+          {
+            "value": false,
+            "begin": 2828,
+            "end": 4800,
+            "minGap": -0.001490733720774628,
+            "maxGap": -0.000010233675734497554,
+            "kMin": 3907,
+            "kMax": 2828
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342419903,
+            "maxGap": 0.002350463603462639,
+            "kMin": 160,
+            "kMax": 2560
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              2222,
+              2223
+            ],
+            "left": {
+              "t": 18.516666666666666,
+              "minGap": -0.0000011733121346563756,
+              "heightExcess": -0.0572642381232086,
+              "liftExcess": 81.80860188270736,
+              "rollMargin": 19.943220890287495,
+              "pitchMargin": 11.649727624078698
+            },
+            "right": {
+              "t": 18.525,
+              "minGap": 0.0000033816573618478986,
+              "heightExcess": -0.057252013192256535,
+              "liftExcess": 81.82445146883333,
+              "rollMargin": 19.94324734966636,
+              "pitchMargin": 11.648684892941116
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              2827,
+              2828
+            ],
+            "left": {
+              "t": 23.558333333333334,
+              "minGap": 0.000007836034992970108,
+              "heightExcess": -0.056748315135777654,
+              "liftExcess": 81.7642566361036,
+              "rollMargin": 19.97030092509123,
+              "pitchMargin": 11.572468289868073
+            },
+            "right": {
+              "t": 23.566666666666666,
+              "minGap": -0.000010233675734497554,
+              "heightExcess": -0.0567673535604364,
+              "liftExcess": 81.76874632775372,
+              "rollMargin": 19.97033378637508,
+              "pitchMargin": 11.572588060785908
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.005729166666665009,
+          "recontact": 0.0046874999999992895,
+          "first": null,
+          "over": null,
+          "tpeak": 0.003645833333333348,
+          "peak": -0.00004051793218851074,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 35557,
+            "j": 2223,
+            "lag": 0.005729166666666666,
+            "changedAgain": []
+          },
+          {
+            "k": 45239,
+            "j": 2828,
+            "lag": 0.0046875,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.64,
+      "H": 3840,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 3840,
+        "metrics": {
+          "firstDry": 18.519010416666667,
+          "recontact": 23.561979166666667,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978306550933253,
+          "tpeak": 0.51328125,
+          "maxPitch": 0.5189136321820109,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004897954740756911,
+          "meanHeight": -0.0007680775936461907,
+          "meanU": 2.6397785830879044
+        },
+        "counts": {
+          "observations": 153601,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 19200,
+          "tailFlight": 0,
+          "tailTotal": 19200,
+          "zeroGap": 0
+        },
+        "closestGap": 3.4891085145226375e-8,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 71112,
+            "minGap": -0.15296190793077064,
+            "maxGap": -3.4891085145226375e-8,
+            "kMin": 5131,
+            "kMax": 71112
+          },
+          {
+            "value": true,
+            "begin": 71113,
+            "end": 90477,
+            "minGap": 1.0738594270450277e-7,
+            "maxGap": 0.002350472320602833,
+            "kMin": 71113,
+            "kMax": 81935
+          },
+          {
+            "value": false,
+            "begin": 90478,
+            "end": 153600,
+            "minGap": -0.001490733932735197,
+            "maxGap": -6.2439329515801e-8,
+            "kMin": 125016,
+            "kMax": 90478
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 153600,
+            "minGap": -0.15296190793077064,
+            "maxGap": 0.002350472320602833,
+            "kMin": 5131,
+            "kMax": 81935
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              71112,
+              71113
+            ],
+            "left": {
+              "t": 18.51875,
+              "minGap": -3.4891085145226375e-8,
+              "heightExcess": -0.05726118188850197,
+              "liftExcess": 81.81271136252064,
+              "rollMargin": 19.94322744468866,
+              "pitchMargin": 11.649466917620796
+            },
+            "right": {
+              "t": 18.519010416666667,
+              "minGap": 1.0738594270450277e-7,
+              "heightExcess": -0.05726079988210012,
+              "liftExcess": 81.81321820158047,
+              "rollMargin": 19.94322826598826,
+              "pitchMargin": 11.649434328295387
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              90477,
+              90478
+            ],
+            "left": {
+              "t": 23.56171875,
+              "minGap": 5.021335966531523e-7,
+              "heightExcess": -0.05675604152953202,
+              "liftExcess": 81.76614671511885,
+              "rollMargin": 19.97031423443813,
+              "pitchMargin": 11.572516818919937
+            },
+            "right": {
+              "t": 23.561979166666667,
+              "minGap": -6.2439329515801e-8,
+              "heightExcess": -0.05675663633824362,
+              "liftExcess": 81.76628019251501,
+              "rollMargin": 19.970315257801186,
+              "pitchMargin": 11.572520558007154
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 2.106048668792937e-11,
+        "workError": -1.7024603948812e-11,
+        "maxSpeed": 0.01701905941999272,
+        "maxAcc": 0.20446248684174356,
+        "maxB": 0.006352003217909933,
+        "maxAngle": 11.949664191996845,
+        "minAngle": 0,
+        "maxDiff": 1.0806428598910953,
+        "maxSlew": 80.00000000000227,
+        "capFraction": 0.47938151041666666
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 18.525,
+          "recontact": 23.566666666666666,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236782459717,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638067836,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004895572946811682,
+          "meanHeight": -0.0007680447268221904,
+          "meanU": 2.639778880266324
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000011733117871691456,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2222,
+            "minGap": -0.15296188342534212,
+            "maxGap": -0.0000011733117871691456,
+            "kMin": 160,
+            "kMax": 2222
+          },
+          {
+            "value": true,
+            "begin": 2223,
+            "end": 2827,
+            "minGap": 0.000003381656399600256,
+            "maxGap": 0.002350463588278118,
+            "kMin": 2223,
+            "kMax": 2560
+          },
+          {
+            "value": false,
+            "begin": 2828,
+            "end": 4800,
+            "minGap": -0.001490733716756392,
+            "maxGap": -0.00001023369933927324,
+            "kMin": 3907,
+            "kMax": 2828
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342534212,
+            "maxGap": 0.002350463588278118,
+            "kMin": 160,
+            "kMax": 2560
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              2222,
+              2223
+            ],
+            "left": {
+              "t": 18.516666666666666,
+              "minGap": -0.0000011733117871691456,
+              "heightExcess": -0.05726423811672074,
+              "liftExcess": 81.80860188513014,
+              "rollMargin": 19.943220890316628,
+              "pitchMargin": 11.649727623241297
+            },
+            "right": {
+              "t": 18.525,
+              "minGap": 0.000003381656399600256,
+              "heightExcess": -0.057252013186729074,
+              "liftExcess": 81.82445147597593,
+              "rollMargin": 19.94324734967327,
+              "pitchMargin": 11.648684892063939
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              2827,
+              2828
+            ],
+            "left": {
+              "t": 23.558333333333334,
+              "minGap": 0.000007836011908533835,
+              "heightExcess": -0.05674831515953441,
+              "liftExcess": 81.76425663586633,
+              "rollMargin": 19.97030092518194,
+              "pitchMargin": 11.57246828992883
+            },
+            "right": {
+              "t": 23.566666666666666,
+              "minGap": -0.00001023369933927324,
+              "heightExcess": -0.05676735358439153,
+              "liftExcess": 81.76874629808708,
+              "rollMargin": 19.970333786429265,
+              "pitchMargin": 11.57258806081529
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.0059895833333314386,
+          "recontact": 0.0046874999999992895,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768473535795,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 71113,
+            "j": 2223,
+            "lag": 0.005989583333333334,
+            "changedAgain": []
+          },
+          {
+            "k": 90478,
+            "j": 2828,
+            "lag": 0.0046875,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.64,
+      "H": 7680,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 7680,
+        "metrics": {
+          "firstDry": 18.518880208333332,
+          "recontact": 23.561979166666667,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978306537967264,
+          "tpeak": 0.51328125,
+          "maxPitch": 0.5189136370238059,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.0048979931647655595,
+          "meanHeight": -0.000768078123938612,
+          "meanU": 2.6397785782956906
+        },
+        "counts": {
+          "observations": 307201,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 38400,
+          "tailFlight": 0,
+          "tailTotal": 38400,
+          "zeroGap": 0
+        },
+        "closestGap": 3.488808282461203e-8,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 142224,
+            "minGap": -0.15296190793147585,
+            "maxGap": -3.488808282461203e-8,
+            "kMin": 10262,
+            "kMax": 142224
+          },
+          {
+            "value": true,
+            "begin": 142225,
+            "end": 180955,
+            "minGap": 3.625080227534841e-8,
+            "maxGap": 0.0023504723317946947,
+            "kMin": 142225,
+            "kMax": 163869
+          },
+          {
+            "value": false,
+            "begin": 180956,
+            "end": 307200,
+            "minGap": -0.0014907339338515462,
+            "maxGap": -6.243059366738482e-8,
+            "kMin": 250031,
+            "kMax": 180956
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 307200,
+            "minGap": -0.15296190793147585,
+            "maxGap": 0.0023504723317946947,
+            "kMin": 10262,
+            "kMax": 163869
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              142224,
+              142225
+            ],
+            "left": {
+              "t": 18.51875,
+              "minGap": -3.488808282461203e-8,
+              "heightExcess": -0.05726118188737064,
+              "liftExcess": 81.81271136211933,
+              "rollMargin": 19.94322744469449,
+              "pitchMargin": 11.649466917871111
+            },
+            "right": {
+              "t": 18.518880208333332,
+              "minGap": 3.625080227534841e-8,
+              "heightExcess": -0.057260990883754956,
+              "liftExcess": 81.8129649700283,
+              "rollMargin": 19.943227855286423,
+              "pitchMargin": 11.649450623221593
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              180955,
+              180956
+            ],
+            "left": {
+              "t": 23.561848958333332,
+              "minGap": 2.1986352616428992e-7,
+              "heightExcess": -0.05675633891662055,
+              "liftExcess": 81.76621363532172,
+              "rollMargin": 19.970314746110997,
+              "pitchMargin": 11.57251868834848
+            },
+            "right": {
+              "t": 23.561979166666667,
+              "minGap": -6.243059366738482e-8,
+              "heightExcess": -0.05675663632930876,
+              "liftExcess": 81.76628017342728,
+              "rollMargin": 19.970315257785053,
+              "pitchMargin": 11.572520557985639
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 1.2505552149377763e-11,
+        "workError": 1.2505552149377763e-11,
+        "maxSpeed": 0.017019059417712878,
+        "maxAcc": 0.20446248684174315,
+        "maxB": 0.006352003215000035,
+        "maxAngle": 11.949664191998158,
+        "minAngle": 0,
+        "maxDiff": 1.0806428595649686,
+        "maxSlew": 80.00000000000227,
+        "capFraction": 0.4793880208333333
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 18.525,
+          "recontact": 23.566666666666666,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236769425366,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638069099,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004895572951739282,
+          "meanHeight": -0.0007680447268254492,
+          "meanU": 2.639778880266284
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000011733088473566897,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2222,
+            "minGap": -0.15296188342605108,
+            "maxGap": -0.0000011733088473566897,
+            "kMin": 160,
+            "kMax": 2222
+          },
+          {
+            "value": true,
+            "begin": 2223,
+            "end": 2827,
+            "minGap": 0.0000033816594139216873,
+            "maxGap": 0.002350463594713851,
+            "kMin": 2223,
+            "kMax": 2560
+          },
+          {
+            "value": false,
+            "begin": 2828,
+            "end": 4800,
+            "minGap": -0.0014907337173241746,
+            "maxGap": -0.000010233690857172802,
+            "kMin": 3907,
+            "kMax": 2828
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342605108,
+            "maxGap": 0.002350463594713851,
+            "kMin": 160,
+            "kMax": 2560
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              2222,
+              2223
+            ],
+            "left": {
+              "t": 18.516666666666666,
+              "minGap": -0.0000011733088473566897,
+              "heightExcess": -0.05726423811564787,
+              "liftExcess": 81.80860188476555,
+              "rollMargin": 19.94322089032285,
+              "pitchMargin": 11.649727623490936
+            },
+            "right": {
+              "t": 18.525,
+              "minGap": 0.0000033816594139216873,
+              "heightExcess": -0.05725201318548711,
+              "liftExcess": 81.82445147766111,
+              "rollMargin": 19.94324734966543,
+              "pitchMargin": 11.64868489230546
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              2827,
+              2828
+            ],
+            "left": {
+              "t": 23.558333333333334,
+              "minGap": 0.000007836020641421079,
+              "heightExcess": -0.056748315150602635,
+              "liftExcess": 81.76425663588509,
+              "rollMargin": 19.970300925165798,
+              "pitchMargin": 11.572468289907334
+            },
+            "right": {
+              "t": 23.566666666666666,
+              "minGap": -0.000010233690857172802,
+              "heightExcess": -0.056767353575544494,
+              "liftExcess": 81.76874628217007,
+              "rollMargin": 19.97033378639421,
+              "pitchMargin": 11.572588060777639
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.00611979166666643,
+          "recontact": 0.0046874999999992895,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768541897778,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 142225,
+            "j": 2223,
+            "lag": 0.006119791666666667,
+            "changedAgain": []
+          },
+          {
+            "k": 180956,
+            "j": 2828,
+            "lag": 0.0046875,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.64,
+      "H": 15360,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 15360,
+        "metrics": {
+          "firstDry": 18.518815104166666,
+          "recontact": 23.561979166666667,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797830654116264,
+          "tpeak": 0.51328125,
+          "maxPitch": 0.5189136370237973,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004898012374968719,
+          "meanHeight": -0.0007680783890828429,
+          "meanU": 2.639778575899659
+        },
+        "counts": {
+          "observations": 614401,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 76800,
+          "tailFlight": 0,
+          "tailTotal": 76800,
+          "zeroGap": 0
+        },
+        "closestGap": 6.801501579827007e-10,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 284448,
+            "minGap": -0.15296190793823064,
+            "maxGap": -3.488939503927188e-8,
+            "kMin": 20523,
+            "kMax": 284448
+          },
+          {
+            "value": true,
+            "begin": 284449,
+            "end": 361911,
+            "minGap": 6.801501579827007e-10,
+            "maxGap": 0.002350472331464388,
+            "kMin": 284449,
+            "kMax": 327739
+          },
+          {
+            "value": false,
+            "begin": 361912,
+            "end": 614400,
+            "minGap": -0.0014907339338099128,
+            "maxGap": -6.243126669455701e-8,
+            "kMin": 500062,
+            "kMax": 361912
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 614400,
+            "minGap": -0.15296190793823064,
+            "maxGap": 0.002350472331464388,
+            "kMin": 20523,
+            "kMax": 327739
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              284448,
+              284449
+            ],
+            "left": {
+              "t": 18.51875,
+              "minGap": -3.488939503927188e-8,
+              "heightExcess": -0.057261181887885815,
+              "liftExcess": 81.8127113622698,
+              "rollMargin": 19.94322744468769,
+              "pitchMargin": 11.649466917765901
+            },
+            "right": {
+              "t": 18.518815104166666,
+              "minGap": 6.801501579827007e-10,
+              "heightExcess": -0.057261086385969905,
+              "liftExcess": 81.81283821353571,
+              "rollMargin": 19.943227649969547,
+              "pitchMargin": 11.649458770445056
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              361911,
+              361912
+            ],
+            "left": {
+              "t": 23.5619140625,
+              "minGap": 7.871770750945278e-8,
+              "heightExcess": -0.05675648762156225,
+              "liftExcess": 81.76624694480773,
+              "rollMargin": 19.970315001950116,
+              "pitchMargin": 11.572519623144645
+            },
+            "right": {
+              "t": 23.561979166666667,
+              "minGap": -6.243126669455701e-8,
+              "heightExcess": -0.05675663632998808,
+              "liftExcess": 81.76628016388344,
+              "rollMargin": 19.970315257785277,
+              "pitchMargin": 11.572520557986413
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085688,
+        "maxWorkError": 1.332978172285948e-11,
+        "workError": -7.077005648170598e-12,
+        "maxSpeed": 0.017019059418851998,
+        "maxAcc": 0.20446248684174315,
+        "maxB": 0.006352003216061494,
+        "maxAngle": 11.949664191999407,
+        "minAngle": 0,
+        "maxDiff": 1.0806428596585187,
+        "maxSlew": 80.0000000000091,
+        "capFraction": 0.47938639322916665
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 18.525,
+          "recontact": 23.566666666666666,
+          "first": null,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797423677262365,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 0.5189092638069006,
+          "occupancy": 0,
+          "wetFraction": 1,
+          "rms": 0.004895572952366323,
+          "meanHeight": -0.0007680447268229632,
+          "meanU": 2.6397788802663067
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 1,
+          "validRecontacts": 1,
+          "flightOnsets": 0,
+          "sustainedRuns": 0,
+          "tailWet": 600,
+          "tailFlight": 0,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000011733101476013238,
+        "firstConfirmed": null,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2222,
+            "minGap": -0.15296188342568437,
+            "maxGap": -0.0000011733101476013238,
+            "kMin": 160,
+            "kMax": 2222
+          },
+          {
+            "value": true,
+            "begin": 2223,
+            "end": 2827,
+            "minGap": 0.000003381658149009901,
+            "maxGap": 0.0023504635942312173,
+            "kMin": 2223,
+            "kMax": 2560
+          },
+          {
+            "value": false,
+            "begin": 2828,
+            "end": 4800,
+            "minGap": -0.0014907337172828518,
+            "maxGap": -0.000010233691657079384,
+            "kMin": 3907,
+            "kMax": 2828
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 4800,
+            "minGap": -0.15296188342568437,
+            "maxGap": 0.0023504635942312173,
+            "kMin": 160,
+            "kMax": 2560
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              2222,
+              2223
+            ],
+            "left": {
+              "t": 18.516666666666666,
+              "minGap": -0.0000011733101476013238,
+              "heightExcess": -0.05726423811615005,
+              "liftExcess": 81.80860188490391,
+              "rollMargin": 19.94322089031592,
+              "pitchMargin": 11.649727623385628
+            },
+            "right": {
+              "t": 18.525,
+              "minGap": 0.000003381658149009901,
+              "heightExcess": -0.05725201318601053,
+              "liftExcess": 81.82445147679891,
+              "rollMargin": 19.94324734966497,
+              "pitchMargin": 11.648684892205647
+            }
+          },
+          {
+            "transitions": [
+              "wet"
+            ],
+            "interval": [
+              2827,
+              2828
+            ],
+            "left": {
+              "t": 23.558333333333334,
+              "minGap": 0.000007836019968678401,
+              "heightExcess": -0.05674831515128167,
+              "liftExcess": 81.76425663589157,
+              "rollMargin": 19.970300925166026,
+              "pitchMargin": 11.572468289908109
+            },
+            "right": {
+              "t": 23.566666666666666,
+              "minGap": -0.000010233691657079384,
+              "heightExcess": -0.05676735357626928,
+              "liftExcess": 81.76874627451059,
+              "rollMargin": 19.970333786385144,
+              "pitchMargin": 11.572588060770498
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.006184895833332149,
+          "recontact": 0.0046874999999992895,
+          "first": null,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768538988994,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 284449,
+            "j": 2223,
+            "lag": 0.006184895833333333,
+            "changedAgain": []
+          },
+          {
+            "k": 361912,
+            "j": 2828,
+            "lag": 0.0046875,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.8,
+      "H": 480,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 480,
+        "metrics": {
+          "firstDry": 15.729166666666666,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978111480529834,
+          "tpeak": 0.5125,
+          "maxPitch": 1.0796490446731577,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004772116249638065,
+          "meanHeight": 0.09998636631563707,
+          "meanU": 2.8009981673628204
+        },
+        "counts": {
+          "observations": 19201,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 2400,
+          "tailTotal": 2400,
+          "zeroGap": 0
+        },
+        "closestGap": 0.000009769746892692192,
+        "firstConfirmed": 18.622916666666665,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 7549,
+            "minGap": -0.1529619062477802,
+            "maxGap": -0.00003470179743693424,
+            "kMin": 641,
+            "kMax": 7549
+          },
+          {
+            "value": true,
+            "begin": 7550,
+            "end": 19200,
+            "minGap": 0.000009769746892692192,
+            "maxGap": 0.10822940183507089,
+            "kMin": 7550,
+            "kMax": 10247
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 8459,
+            "minGap": -0.1529619062477802,
+            "maxGap": 0.05212318122792807,
+            "kMin": 641,
+            "kMax": 8459
+          },
+          {
+            "value": true,
+            "begin": 8460,
+            "end": 19200,
+            "minGap": 0.05218428958237564,
+            "maxGap": 0.10822940183507089,
+            "kMin": 8460,
+            "kMax": 10247
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              7549,
+              7550
+            ],
+            "left": {
+              "t": 15.727083333333333,
+              "minGap": -0.00003470179743693424,
+              "heightExcess": -0.058363143316981045,
+              "liftExcess": 81.82428875827202,
+              "rollMargin": 19.926731889723214,
+              "pitchMargin": 11.798786563057238
+            },
+            "right": {
+              "t": 15.729166666666666,
+              "minGap": 0.000009769746892692192,
+              "heightExcess": -0.05830961662563521,
+              "liftExcess": 81.86478679014505,
+              "rollMargin": 19.926701420452112,
+              "pitchMargin": 11.797575843036192
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              8459,
+              8460
+            ],
+            "left": {
+              "t": 17.622916666666665,
+              "minGap": 0.05212318122792807,
+              "heightExcess": -0.00003741702080954645,
+              "liftExcess": 81.90843821127868,
+              "rollMargin": 19.933632344018232,
+              "pitchMargin": 10.965004323723875
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.05218428958237564,
+              "heightExcess": 0.00002498902489490168,
+              "liftExcess": 81.90798087852266,
+              "rollMargin": 19.93364785502312,
+              "pitchMargin": 10.96482426778784
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819088182,
+        "maxWorkError": 1.1657687082333723e-7,
+        "workError": -7.989132200236782e-8,
+        "maxSpeed": 0.017019059406133415,
+        "maxAcc": 0.20446248684171733,
+        "maxB": 0.006352003406477903,
+        "maxAngle": 11.999999999999995,
+        "minAngle": 0,
+        "maxDiff": 1.08064286340261,
+        "maxSlew": 80.00000000000014,
+        "capFraction": 0.02765625
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 15.733333333333333,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974237940217995,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 1.0796487261100174,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.0047701015828289705,
+          "meanHeight": 0.09998627124598368,
+          "meanU": 2.8009972139212604
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 600,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00007926164424264877,
+        "firstConfirmed": 18.616666666666667,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 1887,
+            "minGap": -0.15296188341038128,
+            "maxGap": -0.00007926164424264877,
+            "kMin": 160,
+            "kMax": 1887
+          },
+          {
+            "value": true,
+            "begin": 1888,
+            "end": 4800,
+            "minGap": 0.00009848501026627908,
+            "maxGap": 0.10822938595115474,
+            "kMin": 1888,
+            "kMax": 2562
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2114,
+            "minGap": -0.15296188341038128,
+            "maxGap": 0.051939941322193484,
+            "kMin": 160,
+            "kMax": 2114
+          },
+          {
+            "value": true,
+            "begin": 2115,
+            "end": 4800,
+            "minGap": 0.05218428958237564,
+            "maxGap": 0.10822938595115474,
+            "kMin": 2115,
+            "kMax": 2562
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              1887,
+              1888
+            ],
+            "left": {
+              "t": 15.725,
+              "minGap": -0.00007926164424264877,
+              "heightExcess": -0.05841666717659901,
+              "liftExcess": 81.7852343388044,
+              "rollMargin": 19.92676071290366,
+              "pitchMargin": 11.7999855391899
+            },
+            "right": {
+              "t": 15.733333333333333,
+              "minGap": 0.00009848501026627908,
+              "heightExcess": -0.0582025462676022,
+              "liftExcess": 81.94899966056397,
+              "rollMargin": 19.926635796549096,
+              "pitchMargin": 11.795122943953542
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              2114,
+              2115
+            ],
+            "left": {
+              "t": 17.616666666666667,
+              "minGap": 0.051939941322193484,
+              "heightExcess": -0.00022458638738111214,
+              "liftExcess": 81.91238583082912,
+              "rollMargin": 19.93358588755708,
+              "pitchMargin": 10.965549371785714
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.05218428958237564,
+              "heightExcess": 0.00002498902489490168,
+              "liftExcess": 81.90798087852266,
+              "rollMargin": 19.93364785502312,
+              "pitchMargin": 10.96482426778784
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.00416666666666643,
+          "recontact": null,
+          "first": 0,
+          "over": null,
+          "tpeak": 0.004166666666666763,
+          "peak": -0.00003873540311838397,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 7550,
+            "j": 1888,
+            "lag": 0.004166666666666667,
+            "changedAgain": []
+          },
+          {
+            "k": 8460,
+            "j": 2115,
+            "lag": 0,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.8,
+      "H": 960,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 960,
+        "metrics": {
+          "firstDry": 15.729166666666666,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978276534458236,
+          "tpeak": 0.5135416666666667,
+          "maxPitch": 1.0796491533784092,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004772451456063165,
+          "meanHeight": 0.09998638217227664,
+          "meanU": 2.8009983262960927
+        },
+        "counts": {
+          "observations": 38401,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 4800,
+          "tailTotal": 4800,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00000976809935364256,
+        "firstConfirmed": 18.623958333333334,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 15099,
+            "minGap": -0.15296190763650183,
+            "maxGap": -0.000012456973330177189,
+            "kMin": 1283,
+            "kMax": 15099
+          },
+          {
+            "value": true,
+            "begin": 15100,
+            "end": 38400,
+            "minGap": 0.00000976809935364256,
+            "maxGap": 0.1082294019121055,
+            "kMin": 15100,
+            "kMax": 20494
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 16919,
+            "minGap": -0.15296190763650183,
+            "maxGap": 0.05215372640090979,
+            "kMin": 1283,
+            "kMax": 16919
+          },
+          {
+            "value": true,
+            "begin": 16920,
+            "end": 38400,
+            "minGap": 0.05218428243975299,
+            "maxGap": 0.1082294019121055,
+            "kMin": 16920,
+            "kMax": 20494
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              15099,
+              15100
+            ],
+            "left": {
+              "t": 15.728125,
+              "minGap": -0.000012456973330177189,
+              "heightExcess": -0.05833637956642879,
+              "liftExcess": 81.84438026602015,
+              "rollMargin": 19.926716798129252,
+              "pitchMargin": 11.798182321668763
+            },
+            "right": {
+              "t": 15.729166666666666,
+              "minGap": 0.00000976809935364256,
+              "heightExcess": -0.058309615842043076,
+              "liftExcess": 81.86479171966852,
+              "rollMargin": 19.92670134525083,
+              "pitchMargin": 11.797575540058835
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              16919,
+              16920
+            ],
+            "left": {
+              "t": 17.623958333333334,
+              "minGap": 0.05215372640090979,
+              "heightExcess": -0.000006222496044393233,
+              "liftExcess": 81.90816370926825,
+              "rollMargin": 19.9336401036854,
+              "pitchMargin": 10.964914226147373
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.05218428243975299,
+              "heightExcess": 0.000024981533567169922,
+              "liftExcess": 81.90798062146018,
+              "rollMargin": 19.93364786079385,
+              "pitchMargin": 10.96482431289708
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819087376,
+        "maxWorkError": 9.484779184276704e-9,
+        "workError": -4.3442582864372525e-10,
+        "maxSpeed": 0.017019059424693776,
+        "maxAcc": 0.2044624868417519,
+        "maxB": 0.006352003140711369,
+        "maxAngle": 11.999999999999995,
+        "minAngle": 0,
+        "maxDiff": 1.0806428561845554,
+        "maxSlew": 80.00000000000057,
+        "capFraction": 0.02765625
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 15.733333333333333,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236161976624,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 1.0796487270788837,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004770100984551136,
+          "meanHeight": 0.09998627124755073,
+          "meanU": 2.8009972139749966
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 600,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00007926314998716439,
+        "firstConfirmed": 18.616666666666667,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 1887,
+            "minGap": -0.15296188342694816,
+            "maxGap": -0.00007926314998716439,
+            "kMin": 160,
+            "kMax": 1887
+          },
+          {
+            "value": true,
+            "begin": 1888,
+            "end": 4800,
+            "minGap": 0.00009848295863670625,
+            "maxGap": 0.10822938603042213,
+            "kMin": 1888,
+            "kMax": 2562
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2114,
+            "minGap": -0.15296188342694816,
+            "maxGap": 0.05193993417695891,
+            "kMin": 160,
+            "kMax": 2114
+          },
+          {
+            "value": true,
+            "begin": 2115,
+            "end": 4800,
+            "minGap": 0.05218428243975299,
+            "maxGap": 0.10822938603042213,
+            "kMin": 2115,
+            "kMax": 2562
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              1887,
+              1888
+            ],
+            "left": {
+              "t": 15.725,
+              "minGap": -0.00007926314998716439,
+              "heightExcess": -0.058416666281753245,
+              "liftExcess": 81.78523903292034,
+              "rollMargin": 19.92676062989662,
+              "pitchMargin": 11.79998524290118
+            },
+            "right": {
+              "t": 15.733333333333333,
+              "minGap": 0.00009848295863670625,
+              "heightExcess": -0.05820254568913989,
+              "liftExcess": 81.94900987630336,
+              "rollMargin": 19.926635707317367,
+              "pitchMargin": 11.795122618775373
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              2114,
+              2115
+            ],
+            "left": {
+              "t": 17.616666666666667,
+              "minGap": 0.05193993417695891,
+              "heightExcess": -0.00022459388615632403,
+              "liftExcess": 81.91238555965748,
+              "rollMargin": 19.933585893290218,
+              "pitchMargin": 10.965549417559238
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.05218428243975299,
+              "heightExcess": 0.000024981533567169922,
+              "liftExcess": 81.90798062146018,
+              "rollMargin": 19.93364786079385,
+              "pitchMargin": 10.96482431289708
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.00416666666666643,
+          "recontact": null,
+          "first": 0,
+          "over": null,
+          "tpeak": 0.0031250000000000444,
+          "peak": -0.0000404037248161182,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 15100,
+            "j": 1888,
+            "lag": 0.004166666666666667,
+            "changedAgain": []
+          },
+          {
+            "k": 16920,
+            "j": 2115,
+            "lag": 0,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.8,
+      "H": 1920,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 1920,
+        "metrics": {
+          "firstDry": 15.729166666666666,
+          "recontact": null,
+          "first": 17.624479166666667,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797828856918294,
+          "tpeak": 0.5130208333333334,
+          "maxPitch": 1.0796491658921954,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.0047726193630358085,
+          "meanHeight": 0.09998639009865261,
+          "meanU": 2.800998405720439
+        },
+        "counts": {
+          "observations": 76801,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 9600,
+          "tailTotal": 9600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00000134173538521732,
+        "firstConfirmed": 18.623958333333334,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 30199,
+            "minGap": -0.15296190779816995,
+            "maxGap": -0.00000134173538521732,
+            "kMin": 2565,
+            "kMax": 30199
+          },
+          {
+            "value": true,
+            "begin": 30200,
+            "end": 76800,
+            "minGap": 0.00000976819798939794,
+            "maxGap": 0.10822940201974095,
+            "kMin": 30200,
+            "kMax": 40987
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 33838,
+            "minGap": -0.15296190779816995,
+            "maxGap": 0.05215372798222169,
+            "kMin": 2565,
+            "kMax": 33838
+          },
+          {
+            "value": true,
+            "begin": 33839,
+            "end": 76800,
+            "minGap": 0.05216900553196166,
+            "maxGap": 0.10822940201974095,
+            "kMin": 33839,
+            "kMax": 40987
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              30199,
+              30200
+            ],
+            "left": {
+              "t": 15.728645833333333,
+              "minGap": -0.00000134173538521732,
+              "heightExcess": -0.058322997867218604,
+              "liftExcess": 81.85454592072233,
+              "rollMargin": 19.926709101211237,
+              "pitchMargin": 11.79787930732428
+            },
+            "right": {
+              "t": 15.729166666666666,
+              "minGap": 0.00000976819798939794,
+              "heightExcess": -0.05830961588970681,
+              "liftExcess": 81.86479097707286,
+              "rollMargin": 19.926701319247854,
+              "pitchMargin": 11.797575568347682
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              33838,
+              33839
+            ],
+            "left": {
+              "t": 17.623958333333334,
+              "minGap": 0.05215372798222169,
+              "heightExcess": -0.000006220855503794032,
+              "liftExcess": 81.90816373491822,
+              "rollMargin": 19.933640103712317,
+              "pitchMargin": 10.964914218153671
+            },
+            "right": {
+              "t": 17.624479166666667,
+              "minGap": 0.05216900553196166,
+              "heightExcess": 0.0000093809080749796,
+              "liftExcess": 81.90806117997812,
+              "rollMargin": 19.93364398186595,
+              "pitchMargin": 10.964869232209832
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 9.52468326431699e-10,
+        "workError": 9.510188192507485e-10,
+        "maxSpeed": 0.017019059415424555,
+        "maxAcc": 0.20446248684174387,
+        "maxB": 0.006352003220427852,
+        "maxAngle": 11.999999999999995,
+        "minAngle": 0,
+        "maxDiff": 1.080642859668317,
+        "maxSlew": 80.00000000000057,
+        "capFraction": 0.02765625
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 15.733333333333333,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797423677596409,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 1.0796487266343278,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004770100986135525,
+          "meanHeight": 0.09998627124531577,
+          "meanU": 2.8009972139625336
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 600,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00007926308455195462,
+        "firstConfirmed": 18.616666666666667,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 1887,
+            "minGap": -0.15296188342419903,
+            "maxGap": -0.00007926308455195462,
+            "kMin": 160,
+            "kMax": 1887
+          },
+          {
+            "value": true,
+            "begin": 1888,
+            "end": 4800,
+            "minGap": 0.00009848317004063447,
+            "maxGap": 0.10822938604698498,
+            "kMin": 1888,
+            "kMax": 2562
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2114,
+            "minGap": -0.15296188342419903,
+            "maxGap": 0.05193993575845086,
+            "kMin": 160,
+            "kMax": 2114
+          },
+          {
+            "value": true,
+            "begin": 2115,
+            "end": 4800,
+            "minGap": 0.052184284021041735,
+            "maxGap": 0.10822938604698498,
+            "kMin": 2115,
+            "kMax": 2562
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              1887,
+              1888
+            ],
+            "left": {
+              "t": 15.725,
+              "minGap": -0.00007926308455195462,
+              "heightExcess": -0.05841666634735555,
+              "liftExcess": 81.78523822487477,
+              "rollMargin": 19.92676060345666,
+              "pitchMargin": 11.799985269276453
+            },
+            "right": {
+              "t": 15.733333333333333,
+              "minGap": 0.00009848317004063447,
+              "heightExcess": -0.058202545689500305,
+              "liftExcess": 81.94900751010408,
+              "rollMargin": 19.926635687791652,
+              "pitchMargin": 11.795122653756085
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              2114,
+              2115
+            ],
+            "left": {
+              "t": 17.616666666666667,
+              "minGap": 0.05193993575845086,
+              "heightExcess": -0.00022459224473918987,
+              "liftExcess": 81.91238558527255,
+              "rollMargin": 19.933585893318458,
+              "pitchMargin": 10.965549409471205
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.052184284021041735,
+              "heightExcess": 0.00002498317398540173,
+              "liftExcess": 81.90798064717137,
+              "rollMargin": 19.933647860820585,
+              "pitchMargin": 10.964824304916815
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.00416666666666643,
+          "recontact": null,
+          "first": 0.0005208333333328596,
+          "over": null,
+          "tpeak": 0.003645833333333348,
+          "peak": -0.00004051793218851074,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 30200,
+            "j": 1888,
+            "lag": 0.004166666666666667,
+            "changedAgain": []
+          },
+          {
+            "k": 33839,
+            "j": 2115,
+            "lag": 0.0005208333333333333,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.8,
+      "H": 3840,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 3840,
+        "metrics": {
+          "firstDry": 15.72890625,
+          "recontact": null,
+          "first": 17.62421875,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978306550933253,
+          "tpeak": 0.51328125,
+          "maxPitch": 1.0796491761231441,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004772703351952028,
+          "meanHeight": 0.09998639406355322,
+          "meanU": 2.800998445440354
+        },
+        "counts": {
+          "observations": 153601,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 19200,
+          "tailTotal": 19200,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000013417629297644753,
+        "firstConfirmed": 18.623958333333334,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 60398,
+            "minGap": -0.15296190793077064,
+            "maxGap": -0.0000013417629297644753,
+            "kMin": 5131,
+            "kMax": 60398
+          },
+          {
+            "value": true,
+            "begin": 60399,
+            "end": 153600,
+            "minGap": 0.000004213846361113445,
+            "maxGap": 0.10822940216682186,
+            "kMin": 60399,
+            "kMax": 81975
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 67676,
+            "minGap": -0.15296190793077064,
+            "maxGap": 0.05215372768492736,
+            "kMin": 5131,
+            "kMax": 67676
+          },
+          {
+            "value": true,
+            "begin": 67677,
+            "end": 153600,
+            "minGap": 0.05216136634291721,
+            "maxGap": 0.10822940216682186,
+            "kMin": 67677,
+            "kMax": 81975
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              60398,
+              60399
+            ],
+            "left": {
+              "t": 15.728645833333333,
+              "minGap": -0.0000013417629297644753,
+              "heightExcess": -0.05832299787069542,
+              "liftExcess": 81.85454642300698,
+              "rollMargin": 19.926709111113542,
+              "pitchMargin": 11.797879300817687
+            },
+            "right": {
+              "t": 15.72890625,
+              "minGap": 0.000004213846361113445,
+              "heightExcess": -0.0583163069124628,
+              "liftExcess": 81.85965912121645,
+              "rollMargin": 19.92670523401105,
+              "pitchMargin": 11.797727517504068
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              67676,
+              67677
+            ],
+            "left": {
+              "t": 17.623958333333334,
+              "minGap": 0.05215372768492736,
+              "heightExcess": -0.0000062211626522049035,
+              "liftExcess": 81.90816372936416,
+              "rollMargin": 19.93364010338856,
+              "pitchMargin": 10.964914219588785
+            },
+            "right": {
+              "t": 17.62421875,
+              "minGap": 0.05216136634291721,
+              "heightExcess": 0.0000015796563189868218,
+              "liftExcess": 81.90810965219879,
+              "rollMargin": 19.933642042365197,
+              "pitchMargin": 10.964891719361582
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 8.392078143515391e-10,
+        "workError": 4.1947600948333275e-10,
+        "maxSpeed": 0.01701905941999272,
+        "maxAcc": 0.20446248684174356,
+        "maxB": 0.006352003217909933,
+        "maxAngle": 11.999999999999995,
+        "minAngle": 0,
+        "maxDiff": 1.0806428598910953,
+        "maxSlew": 80.00000000000227,
+        "capFraction": 0.02765625
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 15.733333333333333,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236782459717,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 1.0796487266569614,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.00477010102161113,
+          "meanHeight": 0.09998627124563723,
+          "meanU": 2.80099721396478
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 600,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00007926310478977884,
+        "firstConfirmed": 18.616666666666667,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 1887,
+            "minGap": -0.15296188342534212,
+            "maxGap": -0.00007926310478977884,
+            "kMin": 160,
+            "kMax": 1887
+          },
+          {
+            "value": true,
+            "begin": 1888,
+            "end": 4800,
+            "minGap": 0.00009848312333080294,
+            "maxGap": 0.10822938604420794,
+            "kMin": 1888,
+            "kMax": 2562
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2114,
+            "minGap": -0.15296188342534212,
+            "maxGap": 0.05193993546113176,
+            "kMin": 160,
+            "kMax": 2114
+          },
+          {
+            "value": true,
+            "begin": 2115,
+            "end": 4800,
+            "minGap": 0.05218428372375047,
+            "maxGap": 0.10822938604420794,
+            "kMin": 2115,
+            "kMax": 2562
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              1887,
+              1888
+            ],
+            "left": {
+              "t": 15.725,
+              "minGap": -0.00007926310478977884,
+              "heightExcess": -0.05841666634602673,
+              "liftExcess": 81.78523865216061,
+              "rollMargin": 19.926760612967957,
+              "pitchMargin": 11.799985263235842
+            },
+            "right": {
+              "t": 15.733333333333333,
+              "minGap": 0.00009848312333080294,
+              "heightExcess": -0.058202545702672456,
+              "liftExcess": 81.9490082016057,
+              "rollMargin": 19.926635697290195,
+              "pitchMargin": 11.795122646105819
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              2114,
+              2115
+            ],
+            "left": {
+              "t": 17.616666666666667,
+              "minGap": 0.05193993546113176,
+              "heightExcess": -0.00022459255203562123,
+              "liftExcess": 81.9123855795915,
+              "rollMargin": 19.93358589299672,
+              "pitchMargin": 10.965549410922268
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.05218428372375047,
+              "heightExcess": 0.000024982866857696517,
+              "liftExcess": 81.90798064163334,
+              "rollMargin": 19.933647860496546,
+              "pitchMargin": 10.964824306349644
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.00442708333333286,
+          "recontact": null,
+          "first": 0.0007812499999992895,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768473535795,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 60399,
+            "j": 1888,
+            "lag": 0.004427083333333333,
+            "changedAgain": []
+          },
+          {
+            "k": 67677,
+            "j": 2115,
+            "lag": 0.00078125,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.8,
+      "H": 7680,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 7680,
+        "metrics": {
+          "firstDry": 15.728776041666666,
+          "recontact": null,
+          "first": 17.62421875,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47978306537967264,
+          "tpeak": 0.51328125,
+          "maxPitch": 1.07964917609906,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004772745309465082,
+          "meanHeight": 0.09998639604586418,
+          "meanU": 2.8009984652986617
+        },
+        "counts": {
+          "observations": 307201,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 38400,
+          "tailTotal": 38400,
+          "zeroGap": 0
+        },
+        "closestGap": 0.0000013417424380101316,
+        "firstConfirmed": 18.624088541666666,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 120796,
+            "minGap": -0.15296190793147585,
+            "maxGap": -0.0000013417424380101316,
+            "kMin": 10262,
+            "kMax": 120796
+          },
+          {
+            "value": true,
+            "begin": 120797,
+            "end": 307200,
+            "minGap": 0.0000014362247684408976,
+            "maxGap": 0.10822940216735451,
+            "kMin": 120797,
+            "kMax": 163950
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 135353,
+            "minGap": -0.15296190793147585,
+            "maxGap": 0.05215754702365596,
+            "kMin": 10262,
+            "kMax": 135353
+          },
+          {
+            "value": true,
+            "begin": 135354,
+            "end": 307200,
+            "minGap": 0.05216136638180326,
+            "maxGap": 0.10822940216735451,
+            "kMin": 135354,
+            "kMax": 163950
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              120796,
+              120797
+            ],
+            "left": {
+              "t": 15.728645833333333,
+              "minGap": -0.0000013417424380101316,
+              "heightExcess": -0.0583229978682029,
+              "liftExcess": 81.85454616996873,
+              "rollMargin": 19.926709108664273,
+              "pitchMargin": 11.797879304051046
+            },
+            "right": {
+              "t": 15.728776041666666,
+              "minGap": 0.0000014362247684408976,
+              "heightExcess": -0.0583196523961139,
+              "liftExcess": 81.85710001131923,
+              "rollMargin": 19.926707173622322,
+              "pitchMargin": 11.797803434101045
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              135353,
+              135354
+            ],
+            "left": {
+              "t": 17.624088541666666,
+              "minGap": 0.05215754702365596,
+              "heightExcess": -0.0000023207283471465834,
+              "liftExcess": 81.90813598598271,
+              "rollMargin": 19.93364107302198,
+              "pitchMargin": 10.964902967393614
+            },
+            "right": {
+              "t": 17.62421875,
+              "minGap": 0.05216136638180326,
+              "heightExcess": 0.0000015796968479350748,
+              "liftExcess": 81.90810965327313,
+              "rollMargin": 19.933642042535347,
+              "pitchMargin": 10.964891719084047
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085691,
+        "maxWorkError": 1.6427748050773516e-10,
+        "workError": -1.5842260836507194e-10,
+        "maxSpeed": 0.017019059417712878,
+        "maxAcc": 0.20446248684174315,
+        "maxB": 0.006352003215000035,
+        "maxAngle": 11.999999999999995,
+        "minAngle": 0,
+        "maxDiff": 1.0806428595649686,
+        "maxSlew": 80.00000000000227,
+        "capFraction": 0.027659505208333334
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 15.733333333333333,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.47974236769425366,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 1.0796487266332107,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004770101002241795,
+          "meanHeight": 0.09998627124559117,
+          "meanU": 2.8009972139644543
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 600,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00007926308795197143,
+        "firstConfirmed": 18.616666666666667,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 1887,
+            "minGap": -0.15296188342605108,
+            "maxGap": -0.00007926308795197143,
+            "kMin": 160,
+            "kMax": 1887
+          },
+          {
+            "value": true,
+            "begin": 1888,
+            "end": 4800,
+            "minGap": 0.00009848314305474937,
+            "maxGap": 0.10822938604472555,
+            "kMin": 1888,
+            "kMax": 2562
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2114,
+            "minGap": -0.15296188342605108,
+            "maxGap": 0.05193993550003123,
+            "kMin": 160,
+            "kMax": 2114
+          },
+          {
+            "value": true,
+            "begin": 2115,
+            "end": 4800,
+            "minGap": 0.0521842837626352,
+            "maxGap": 0.10822938604472555,
+            "kMin": 2115,
+            "kMax": 2562
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              1887,
+              1888
+            ],
+            "left": {
+              "t": 15.725,
+              "minGap": -0.00007926308795197143,
+              "heightExcess": -0.05841666634595751,
+              "liftExcess": 81.7852384364968,
+              "rollMargin": 19.926760610724887,
+              "pitchMargin": 11.799985266235371
+            },
+            "right": {
+              "t": 15.733333333333333,
+              "minGap": 0.00009848314305474937,
+              "heightExcess": -0.05820254569902476,
+              "liftExcess": 81.94900797292871,
+              "rollMargin": 19.926635694258422,
+              "pitchMargin": 11.795122649271818
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              2114,
+              2115
+            ],
+            "left": {
+              "t": 17.616666666666667,
+              "minGap": 0.05193993550003123,
+              "heightExcess": -0.00022459251146209058,
+              "liftExcess": 81.91238558067954,
+              "rollMargin": 19.93358589316558,
+              "pitchMargin": 10.965549410640959
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.0521842837626352,
+              "heightExcess": 0.000024982907382106734,
+              "liftExcess": 81.9079806427066,
+              "rollMargin": 19.933647860666824,
+              "pitchMargin": 10.9648243060725
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.0045572916666660745,
+          "recontact": null,
+          "first": 0.0007812499999992895,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768541897778,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 120797,
+            "j": 1888,
+            "lag": 0.004557291666666667,
+            "changedAgain": []
+          },
+          {
+            "k": 135354,
+            "j": 2115,
+            "lag": 0.00078125,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    },
+    {
+      "speed": 2.8,
+      "H": 15360,
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "native": {
+        "hz": 15360,
+        "metrics": {
+          "firstDry": 15.7287109375,
+          "recontact": null,
+          "first": 17.62421875,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797830654116264,
+          "tpeak": 0.51328125,
+          "maxPitch": 1.0796491766781107,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004772766304400268,
+          "meanHeight": 0.09998639703703692,
+          "meanU": 2.8009984752277894
+        },
+        "counts": {
+          "observations": 614401,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 76800,
+          "tailTotal": 76800,
+          "zeroGap": 0
+        },
+        "closestGap": 4.728274939440856e-8,
+        "firstConfirmed": 18.624153645833335,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 241592,
+            "minGap": -0.15296190793823064,
+            "maxGap": -0.0000013417417045191726,
+            "kMin": 20523,
+            "kMax": 241592
+          },
+          {
+            "value": true,
+            "begin": 241593,
+            "end": 614400,
+            "minGap": 4.728274939440856e-8,
+            "maxGap": 0.10822940216741496,
+            "kMin": 241593,
+            "kMax": 327900
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 270707,
+            "minGap": -0.15296190793823064,
+            "maxGap": 0.05215945671567679,
+            "kMin": 20523,
+            "kMax": 270707
+          },
+          {
+            "value": true,
+            "begin": 270708,
+            "end": 614400,
+            "minGap": 0.05216136640204709,
+            "maxGap": 0.10822940216741496,
+            "kMin": 270708,
+            "kMax": 327900
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              241592,
+              241593
+            ],
+            "left": {
+              "t": 15.728645833333333,
+              "minGap": -0.0000013417417045191726,
+              "heightExcess": -0.058322997868091156,
+              "liftExcess": 81.85454618133002,
+              "rollMargin": 19.926709109488925,
+              "pitchMargin": 11.797879303863217
+            },
+            "right": {
+              "t": 15.7287109375,
+              "minGap": 4.728274939440856e-8,
+              "heightExcess": -0.0583213251337603,
+              "liftExcess": 81.85582249207528,
+              "rollMargin": 19.926708142856544,
+              "pitchMargin": 11.797841374333753
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              270707,
+              270708
+            ],
+            "left": {
+              "t": 17.624153645833335,
+              "minGap": 0.05215945671567679,
+              "heightExcess": -3.704987398545079e-7,
+              "liftExcess": 81.90812264419327,
+              "rollMargin": 19.933641557713653,
+              "pitchMargin": 10.964897342712554
+            },
+            "right": {
+              "t": 17.62421875,
+              "minGap": 0.05216136640204709,
+              "heightExcess": 0.0000015797177846527122,
+              "liftExcess": 81.90810965355934,
+              "rollMargin": 19.93364204247659,
+              "pitchMargin": 10.96489171900999
+            }
+          }
+        ],
+        "crossChecks": {
+          "gapError": 2.7755575615628914e-17,
+          "liftError": 5.684341886080802e-14,
+          "negativeGapZeroBuoy": 0
+        }
+      },
+      "otherMetrics": {
+        "minDiss": 0,
+        "minDet": 82.78892819085688,
+        "maxWorkError": 6.212985681486316e-11,
+        "workError": 5.906031219637953e-11,
+        "maxSpeed": 0.017019059418851998,
+        "maxAcc": 0.20446248684174315,
+        "maxB": 0.006352003216061494,
+        "maxAngle": 11.999999999999995,
+        "minAngle": 0,
+        "maxDiff": 1.0806428596585187,
+        "maxSlew": 80.0000000000091,
+        "capFraction": 0.0276611328125
+      },
+      "public120": {
+        "hz": 120,
+        "metrics": {
+          "firstDry": 15.733333333333333,
+          "recontact": null,
+          "first": 17.625,
+          "over": null,
+          "limitCause": null,
+          "invalid": false,
+          "peak": 0.4797423677262365,
+          "tpeak": 0.5166666666666667,
+          "maxPitch": 1.079648726633963,
+          "occupancy": 1,
+          "wetFraction": 0,
+          "rms": 0.004770101008681522,
+          "meanHeight": 0.0999862712455673,
+          "meanU": 2.8009972139643096
+        },
+        "counts": {
+          "observations": 4801,
+          "dryOnsets": 1,
+          "recontacts": 0,
+          "validRecontacts": 0,
+          "flightOnsets": 1,
+          "sustainedRuns": 1,
+          "tailWet": 0,
+          "tailFlight": 600,
+          "tailTotal": 600,
+          "zeroGap": 0
+        },
+        "closestGap": 0.00007926308703476372,
+        "firstConfirmed": 18.616666666666667,
+        "dryRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 1887,
+            "minGap": -0.15296188342568437,
+            "maxGap": -0.00007926308703476372,
+            "kMin": 160,
+            "kMax": 1887
+          },
+          {
+            "value": true,
+            "begin": 1888,
+            "end": 4800,
+            "minGap": 0.00009848314593790077,
+            "maxGap": 0.10822938604477822,
+            "kMin": 1888,
+            "kMax": 2562
+          }
+        ],
+        "flightRuns": [
+          {
+            "value": false,
+            "begin": 0,
+            "end": 2114,
+            "minGap": -0.15296188342568437,
+            "maxGap": 0.05193993552027337,
+            "kMin": 160,
+            "kMax": 2114
+          },
+          {
+            "value": true,
+            "begin": 2115,
+            "end": 4800,
+            "minGap": 0.05218428378287922,
+            "maxGap": 0.10822938604477822,
+            "kMin": 2115,
+            "kMax": 2562
+          }
+        ],
+        "edges": [
+          {
+            "transitions": [
+              "dry"
+            ],
+            "interval": [
+              1887,
+              1888
+            ],
+            "left": {
+              "t": 15.725,
+              "minGap": -0.00007926308703476372,
+              "heightExcess": -0.05841666634572741,
+              "liftExcess": 81.78523844582975,
+              "rollMargin": 19.926760611541937,
+              "pitchMargin": 11.799985266058856
+            },
+            "right": {
+              "t": 15.733333333333333,
+              "minGap": 0.00009848314593790077,
+              "heightExcess": -0.058202545698209346,
+              "liftExcess": 81.949007960063,
+              "rollMargin": 19.926635695265794,
+              "pitchMargin": 11.795122649218737
+            }
+          },
+          {
+            "transitions": [
+              "flight"
+            ],
+            "interval": [
+              2114,
+              2115
+            ],
+            "left": {
+              "t": 17.616666666666667,
+              "minGap": 0.05193993552027337,
+              "heightExcess": -0.0002245924905217786,
+              "liftExcess": 81.91238558097143,
+              "rollMargin": 19.933585893107228,
+              "pitchMargin": 10.965549410566057
+            },
+            "right": {
+              "t": 17.625,
+              "minGap": 0.05218428378287922,
+              "heightExcess": 0.000024982928318470488,
+              "liftExcess": 81.9079806429923,
+              "rollMargin": 19.933647860608026,
+              "pitchMargin": 10.964824305998532
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "delta": {
+          "firstDry": 0.004622395833331794,
+          "recontact": null,
+          "first": 0.0007812499999992895,
+          "over": null,
+          "tpeak": 0.0033854166666666963,
+          "peak": -0.00004069768538988994,
+          "occupancy": 0,
+          "wetFraction": 0
+        },
+        "snappings": [
+          {
+            "k": 241593,
+            "j": 1888,
+            "lag": 0.004622395833333333,
+            "changedAgain": []
+          },
+          {
+            "k": 270708,
+            "j": 2115,
+            "lag": 0.00078125,
+            "changedAgain": []
+          }
+        ],
+        "missedDryOrWet": [],
+        "missedFlightOrNot": []
+      }
+    }
+  ]
+}

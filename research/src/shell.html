@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>FoilLab 2.0 · 水翼艇研究台</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<header><div class="nav">
+<div class="brand"><svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#0c474e"/><path fill="#9ef4d6" d="M6 13Q18 17 35 9Q31 21 22 21L20 31H16L17 21Q12 21 6 13"/><path d="M10 30L18 31L31 26" stroke="#9ef4d6" fill="none" stroke-width="2"/></svg>FoilLab<sup>2.0</sup></div>
+<nav aria-label="模块"><button data-page="lab" class="on">实验台</button><button data-page="conv">数值检验</button><button data-page="trim">静水配平</button><button data-page="paper">论文与航次</button><button data-page="guide">验收手册</button></nav>
+<div class="tag"><i></i> 离线研究版</div></div></header>
+<main>
+<noscript>请在能运行 JavaScript 的浏览器中打开本地文件。</noscript>
+<div id="err" hidden role="alert"></div>
+<section id="lab">
+<div class="title"><div><small>01　/　DYNAMICS</small><h1>水翼艇实验台</h1></div><div class="tools"><button id="saveCSV">导出 120 Hz CSV</button><button id="saveJSON">完整结果 JSON</button></div></div>
+<div class="layout">
+<aside class="card form"><h2>工况设置</h2>
+<label>模型与场景<select id="scenario"><option value="R">R　论文艇 · 假设模型</option><option value="F">F　旧版 · 仅后翼 PID</option><option value="P">P　旧版 · 双 PID</option></select></label>
+<div id="rfields">
+<div class="duo">
+<label>目标航速 · m/s<input id="speed" type="number" value="2.6" min=".5" max="4" step=".1"></label>
+<label>总质量 · kg<input id="mass" type="number" value="41.7" min="30" max="55" step=".1"></label>
+<label>外加横摇矩 · N·m<input id="bias" type="number" min="-5" max="5" step=".05" value=".35"></label>
+<label>移动配重<select id="rail"><option value="on">开启</option><option value="off">锁中</option></select></label>
+</div>
+<label>升力分配<select id="allocation"><option value="moment">先满足预测纵摇矩</option><option value="independent">前后翼分别限幅</option></select></label>
+<details><summary>翼面与动力假设</summary><div class="duo">
+<label>前力臂 · m<input id="arm" type="number" value=".6" step=".00001" min=".4" max=".75"></label>
+<label>后力臂 · m<input id="rearArm" type="number" value=".45" step=".00001" min=".3" max=".65"></label>
+<label>CL 上限<input id="cap" type="number" value=".97" step=".01" min=".4" max="1.5"></label>
+<label>升力斜率 · rad⁻¹<input id="slope" type="number" value="4.9" step=".1" min="2" max="7"></label>
+<label>CD₀<input id="cd0" type="number" value=".016" step=".001" min=".004" max=".04"></label>
+<label>总静推力 · N<input id="thrust" type="number" value="160" min="0" max="300" step="5"></label>
+</div>
+<label>分配器使用的力臂<select id="armEstimate"><option value="match">跟随上述设定</option><option value="fixed">固定图示站位 0.60 / 0.45 m</option></select></label>
+<div class="tools"><button id="atStation">图示站位</button><button id="atQuarter">前移 ¼ 弦长</button></div>
+<p class="note">按钮只填入力臂。前移为敏感性假设，未测得压力中心。请重新运行。</p></details>
+</div>
+<div id="oldfields" hidden><div class="duo">
+<label>油门 · %<input id="power" type="number" min="0" max="100" value="70"></label>
+<label>偏置 · mm<input id="offset" type="number" value="1" min="-35" max="35" step=".1"></label>
+</div><p class="note">12 kg · 波幅参数 12 mm · 20 s。保留旧版单翼可能越限的行为，仅供数值复核。</p></div>
+<h3>物理时钟　<span>Hz</span></h3>
+<div class="duo">
+<label>刚体 H<select id="H"><option>120</option><option>240</option><option selected>480</option><option>960</option><option>1920</option><option>3840</option><option>7680</option><option>15360</option></select></label>
+<label>感知滤波 F<select id="filter" class="rate"></select></label>
+<label>横摇控制 C<select id="C" class="rate"></select></label>
+<label>高度与纵摇 Z<select id="Z" class="rate"></select></label></div>
+<label id="schemeLabel">积分算法<select id="scheme"><option value="rk4">四阶 Runge–Kutta</option><option value="midpoint">显式中点法</option><option value="euler">显式欧拉</option></select></label>
+<p class="note" id="clockHint"></p>
+<div class="tools"><button id="run" class="primary">运行实验</button><button id="reset">恢复</button></div>
+<p id="pending" role="status" class="note"></p></aside>
+<div class="stack">
+<div class="sea">
+<div class="seabar"><strong id="modelTitle"></strong><span id="state"></span></div>
+<svg id="boat" viewBox="0 0 760 258" role="img" aria-label="按轨迹回放的艇体侧视图及横摇仪"></svg>
+<div class="scrub"><button id="play">播放</button><input type="range" id="t" aria-label="回放时间" value="0" min="0" max="4800" step="1"><output id="now"></output><select id="times" aria-label="回放速度"><option value=".25">0.25×</option><option selected value="1">1×</option><option value="2">2×</option></select></div>
+<div id="live" class="live"></div>
+</div>
+<div class="card"><div class="row"><h2>本次结果</h2><strong id="label"></strong></div><div class="tiles" id="kpis"></div><div class="explain" id="interpretation"></div></div>
+<div class="card"><div class="row"><h2>全程时历</h2><select id="quantity"><option value="roll">横摇角 · °</option><option value="height">龙骨净空 · m</option><option value="u">航速 · m/s</option><option value="pitch">纵摇角 · °</option><option value="lift">竖向翼力 · N</option><option value="buoy">浮力 · N</option><option value="aftL">左后翼角 · °</option><option value="aftR">右后翼角 · °</option><option value="ballast">配重位置 · m</option><option value="thrust">推力 · N</option></select></div>
+<svg id="trace" viewBox="0 0 760 194" role="img" aria-label="时历曲线"></svg>
+<p class="note">拖动回放条或点选曲线。图表用 120 Hz 同时标数据，峰值和翼航统计使用原生步长。红色区域已越界。</p>
+</div>
+</div>
+</div>
+<div class="card lower"><div class="row"><h2>诊断记录</h2><button id="gotoConv">检验此工况 →</button></div><div id="diag"></div></div>
+</section>
+<section id="conv" hidden>
+<div class="title"><div><small>02　/　STEP REFINEMENT</small><h1>数值检验</h1></div><button id="exportStudy" disabled>导出检验 JSON</button></div>
+<div class="card"><div class="row"><h2 id="convTitle"></h2><button data-page="lab">切换工况</button></div><p class="note">检验绑定实验台上一次实际运行的参数。R 细化至 1920 Hz，F / P 至 15360 Hz。采样扫描固定实验台选择的刚体步长，分别改变 C 与 Z。A 恒为 120 Hz。</p>
+<div class="tools"><button class="primary" id="refine">逐次减半步长</button><button id="sweep">固定 H 扫描采样率</button><button id="replay">基线固定输入回放</button></div><div id="sResult" aria-live="polite">选择检验后将在本机重新计算。</div></div>
+<div class="card lower"><h2>如何阅读门槛</h2><p>在共同的 120 Hz 时刻比较逐点差。相邻积分率翻倍后，横摇最大差 ≤ 0.2°、净空 ≤ 1 mm、前速 ≤ 0.005 m/s、事件时差 ≤ 0.02 s、末窗占比差 ≤ 1 个百分点。连续两次均达标且分类一致才通过，任一越界即拒绝。若两组均未发生某事件，仅检查事件同为缺失。</p>
+<p>表观阶由三档横摇 RMS 差计算。接触切换、限幅和事件采样可能破坏常规阶次。门槛只评价当前离散模型，不能据此选定实艇控制频率。固定输入回放只适用于旧版基线。</p></div>
+</section>
+<section id="trim" hidden>
+<div class="title"><div><small>03　/　STATIC TRIM</small><h1>静水配平</h1></div><button id="trimSave">导出力与力矩 JSON</button></div>
+<div class="layout"><aside class="card form"><h2>独立核算条件</h2><div class="duo">
+<label>质量 · kg<input id="tm" type="number" value="41.7" min="1" max="200"></label>
+<label>对水航速 · m/s<input id="tu" type="number" value="2.6" min=".1" max="12" step=".1"></label>
+<label>前力臂 · m<input id="tf" type="number" value=".6" min=".05" max="1" step=".01"></label>
+<label>后力臂 · m<input id="tr" type="number" value=".45" min=".05" max="1" step=".01"></label>
+<label>外矩 · N·m<input id="tM" type="number" value="0" min="-200" max="200"></label>
+<label>CL 上限<input id="tcap" type="number" value=".97" min=".1" max="2" step=".01"></label>
+<label>浮力 · N<input id="tB" type="number" value="0" min="0" max="2000"></label>
+<label>浮心纵距 · m<input id="tx" type="number" value="0" min="-1" max="1" step=".05"></label></div>
+<label>力矩口径<select id="arms"><option value="zero">直接给定净外矩</option><option value="arms">显式考虑推阻力臂</option></select></label>
+<p class="note">艏升为正。显式模式假设推力作用点在重心下 0.50 m，翼阻力在下 0.60 m，输入矩不含推阻项。暂不计附加阻力，静水配平页与动态页独立。</p>
+<div class="tools"><button class="primary" id="solve">求解配平</button><button id="tmReset">恢复</button></div></aside>
+<div class="stack"><div class="card"><h2>受力与剩余容量</h2><div id="trimResult"></div></div><div class="card"><h2>对水航速敏感性</h2><div id="trimSweep"></div></div></div></div>
+</section>
+<section id="paper" hidden>
+<div class="title"><div><small>04　/　EVIDENCE</small><h1>论文与航次</h1></div><button id="paperSave">导出当前图读数</button></div>
+<div class="card"><div class="row"><h2>致远湖试验 · 退修稿第 6 页</h2><select id="paperSelect"><option value="14">图 14　航速 · m/s</option><option value="15">图 15　相对静浮上升量 · m</option><option value="11">图 11　横摇角 · °</option><option value="12">图 12　后翼差动 · °</option><option value="13">图 13　动子位移 · mm</option></select></div>
+<svg id="paperGraph" viewBox="0 0 760 220" role="img" aria-label="论文曲线读图散点"></svg>
+<p class="note" id="paperNote"></p><div class="explain">颜色分离逐列取中心，跳过多段与空列。图例、线宽、虚线和重叠会造成偏差。图纸及曲线仅作文献证据，未作为采集日志拟合。高度以静浮为零，不能直接对比仿真净空。</div></div>
+<div class="card lower"><div class="row"><h2>本地 CSV 航次对照</h2><div class="tools"><button id="template">空白模板</button><button id="example">试用合成航次</button></div></div>
+<p id="trialTitle"></p><p class="note">每次载入一条同步航次。需要配置、装载、时钟与独立接触记录。仅在本地处理，无自动拟合或上传。没有完整的人工核对时只输出诊断。测试样例与实验台轨迹不同。</p>
+<input type="file" id="file" accept=".csv,text/csv" aria-label="选择同步航次 CSV"><button id="trialSave" disabled>导出对照 JSON</button><div id="comparison" aria-live="polite"></div></div>
+</section>
+<section id="guide" hidden>
+<div class="title"><div><small>05　/　CHECKLIST</small><h1>验收手册</h1></div><button id="check" class="primary">运行内置自检</button></div>
+<div class="card"><h2>本机快速验收</h2><div id="checks">点击右上方按钮，重算边界场景、静浮、配平、执行限位和资料隔离检查。</div></div>
+<div class="card lower"><h2>建议依次核查</h2>
+<ol><li>选择 F，运行 120 Hz，再选 240 Hz。保持其余时钟 120 Hz，检查“曾翼航后失稳”与“持续翼航”的差别。</li>
+<li>运行逐次减半步长，再扫描控制率。切换 P 对比数值敏感性，勿将两个不同工况当作公平排名。</li>
+<li>选择 R，分别测试 2.6 和 2.8 m/s。模型默认的失配也应保留。2.8 m/s 是敏感性算例。</li>
+<li>在 R 默认工况下展开翼面与动力假设，填入前移 ¼ 弦长。分别固定与更新分配器力臂，每次重新运行。两种预测都未经航次验证。</li>
+<li>静水配平中把外矩从 0 调到 +10 N·m，检查前翼力余量。这里不代表实艇存在相应外矩。</li>
+<li>查看论文曲线，再载入合成 CSV，确认页面不会将曲线或合成文件判为实测验证。</li></ol>
+<h3>范围与依据</h3><p>R 为静水直航、四自由度小角度模型，推力、惯量、极线、控制律及传感器均有未辨识量。横摇超过 20° 或纵摇超过 12° 终止定量判读。没有横移、艏摇、波浪、空化或翻覆预报。F、P 保留旧版两列规则波和旧翼航判据。这里只研究直航，不改动原站游戏。</p>
+<p>资料来自王睿哲等《水翼艇起飞过程的横摇控制研究》退修稿第 3–6 页及 FoilLab v1 提交 353db2f6。41.7 kg 为组装后名义质量，2.6 m/s 为目标及开启配重组报告达到的航速。精确加载与首次完全离水的对水航速未知。</p>
+<p>退修稿第 3 页图 4 的四个矩形水平翼合计 0.195542 m²。R 设定前 0.051894 m²、后 0.143648 m²。基线 12 kg、总参考面积 0.065 m²。所有仿真结果均未通过独立实测验证。完整方程、输入约定、验收日志及未验证项见源代码包。</p></div></section>
+</main><footer>FOILLAB　 /　 2.0 RC1　 ·　 仅供研究复核　 ·　 未经实测标定</footer>
+<script>/*CODE*/</script>
+</body></html>

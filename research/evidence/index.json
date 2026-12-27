@@ -1,0 +1,164 @@
+{
+  "docx_sha256": "ce3e86da5476dffc765efe83f160527cf3d43a6987d2738c1b6cd051b08e1fd1",
+  "method": "one independent column per coloured trace. NO interpolation. #13 solid red = movable mass ON.",
+  "axes": {
+    "11": [
+      22,
+      214,
+      931,
+      15,
+      -25,
+      "roll_deg"
+    ],
+    "12": [
+      24,
+      196,
+      930,
+      6,
+      -8,
+      "diff_deg"
+    ],
+    "13": [
+      25,
+      217,
+      931,
+      200,
+      -200,
+      "ballast_mm"
+    ],
+    "14": [
+      26,
+      207,
+      931,
+      3,
+      -0.5,
+      "speed_mps"
+    ],
+    "15": [
+      27,
+      226,
+      931,
+      0.3,
+      -0.05,
+      "rise_m"
+    ]
+  },
+  "y_ends": [
+    50,
+    439
+  ],
+  "x_seconds": [
+    0,
+    40
+  ],
+  "series": {
+    "11_off": {
+      "columns": 237,
+      "valid": 232,
+      "first": 0.0,
+      "last": 13.556485355648535,
+      "min": -16.41388174807198,
+      "max": 3.2776349614395883,
+      "secondsPerPixel": 0.05578800557880056,
+      "valuePerPixel": 0.10282776349614396,
+      "median25to40": null,
+      "tailCount": 0
+    },
+    "11_on": {
+      "columns": 671,
+      "valid": 572,
+      "first": 0.0,
+      "last": 40.0,
+      "min": -6.182519280205657,
+      "max": 4.768637532133676,
+      "secondsPerPixel": 0.05578800557880056,
+      "valuePerPixel": 0.10282776349614396,
+      "median25to40": -0.42416452442159347,
+      "tailCount": 216
+    },
+    "12_off": {
+      "columns": 237,
+      "valid": 193,
+      "first": 0.4359673024523161,
+      "last": 13.569482288828338,
+      "min": -3.3933161953727513,
+      "max": 4.326478149100257,
+      "secondsPerPixel": 0.05449591280653951,
+      "valuePerPixel": 0.03598971722365039,
+      "median25to40": null,
+      "tailCount": 0
+    },
+    "12_on": {
+      "columns": 721,
+      "valid": 303,
+      "first": 0.4359673024523161,
+      "last": 39.782016348773844,
+      "min": -3.7712082262210798,
+      "max": 3.858611825192802,
+      "secondsPerPixel": 0.05449591280653951,
+      "valuePerPixel": 0.03598971722365039,
+      "median25to40": 3.156812339331619,
+      "tailCount": 95
+    },
+    "13_on": {
+      "columns": 715,
+      "valid": 715,
+      "first": 0.0,
+      "last": 40.0,
+      "min": -142.41645244215937,
+      "max": 150.6426735218509,
+      "secondsPerPixel": 0.056022408963585436,
+      "valuePerPixel": 1.0282776349614395,
+      "median25to40": 13.62467866323908,
+      "tailCount": 268
+    },
+    "14_off": {
+      "columns": 242,
+      "valid": 240,
+      "first": 0.0,
+      "last": 13.591160220994475,
+      "min": -0.014138817480719768,
+      "max": 1.8888174807197942,
+      "secondsPerPixel": 0.055248618784530384,
+      "valuePerPixel": 0.008997429305912597,
+      "median25to40": null,
+      "tailCount": 0
+    },
+    "14_on": {
+      "columns": 573,
+      "valid": 573,
+      "first": 0.0,
+      "last": 40.0,
+      "min": 0.0848329048843186,
+      "max": 2.667095115681234,
+      "secondsPerPixel": 0.055248618784530384,
+      "valuePerPixel": 0.008997429305912597,
+      "median25to40": 2.5996143958868894,
+      "tailCount": 204
+    },
+    "15_off": {
+      "columns": 226,
+      "valid": 194,
+      "first": 0.0,
+      "last": 13.560283687943262,
+      "min": -0.02840616966580975,
+      "max": 0.1416452442159383,
+      "secondsPerPixel": 0.05673758865248227,
+      "valuePerPixel": 0.0008997429305912596,
+      "median25to40": null,
+      "tailCount": 0
+    },
+    "15_on": {
+      "columns": 657,
+      "valid": 539,
+      "first": 0.0,
+      "last": 40.0,
+      "min": -0.027056555269922872,
+      "max": 0.2667095115681234,
+      "secondsPerPixel": 0.05673758865248227,
+      "valuePerPixel": 0.0008997429305912596,
+      "median25to40": 0.21497429305912596,
+      "tailCount": 192
+    }
+  }
+}

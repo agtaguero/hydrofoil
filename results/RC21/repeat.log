@@ -1,0 +1,5 @@
+2.60 m/s H (Hz) 480/960/1920/3840/7680/15360 all comparisons true
+2.64 m/s H (Hz) 480/960/1920/3840/7680/15360 all comparisons true
+2.80 m/s H (Hz) 480/960/1920/3840/7680/15360 all comparisons true
+PASS R CSV runs=18 samples=86418 clockCells=72 eventCells=72 pairs=27 trajectoryCells=972 eventDifferenceCells=108 signedDifferenceCells=108 orderCells=324 skippedPairs=0 errors=0
+PASS all 18 raw trajectories, paired and per-run CSVs, all three JSON reports and native event recheck. Environment and timings intentionally excluded from the comparison.

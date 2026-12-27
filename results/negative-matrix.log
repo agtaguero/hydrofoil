@@ -1,0 +1,16 @@
+OK True  
+OK False input missing traces directory. To skip traces explicitly set --summary-only
+OK False input trace set differs: ['N_fixed_480.csv']
+OK False N_fixed_480.csv event predicates or native records at 3
+OK False N_fixed_480.csv event predicates or native records at 3
+OK False N_fixed_480.csv bad timestamp or invalid state at 3
+OK False N_fixed_480.csv nonfinite record at 3
+OK False N_fixed_480.csv bad timestamp or invalid state at 3
+OK False N/matched vs nominal u max: 0 != 0.09999995797978468
+OK False N_fixed_480.csv gap reconstruction at 3
+OK False N/fixed could not convert string to float: ''
+OK False N/fixed runs.csv.capFraction: 0.0 != 0.6236979166666666
+OK False N/fixed grid.csv.firstDry_ms: 0 != 
+OK False N/fixed grid.csv.flags: err != 
+OK False N/fixed/480 configuration.speed: 2.61 != 2.6
+OK False input design.p: {'xf': 0, 'xr': 0, 'xg': 0, 'zg': 0, 'slope': 4.9, 'cap': 0.97, 'cd0': 0.016, 'k': 0.052, 'thrust0': 160, 'cutoff': 5} != {'xf': -23.2

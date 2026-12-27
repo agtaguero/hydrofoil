@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#092c39">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; frame-src 'self' about:; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>FoilLab 2 · 航行与研究</title>
+<style>/*THEME*/</style></head>
+<body>
+<header id="top">
+ <div id="rail">
+  <span class="version">FOILLAB　/　2.0 RC2.2</span>
+  <div class="choices" role="group" aria-label="选择模式">
+   <button id="classic" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M2 12 21 4l-4 8-15 2M5 18q3 2 6 0t6 0 5 0"/></svg>经典航行</button>
+   <button id="research" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 3h6m-5 0v6L4 19q-1 2 2 2h12q3 0 2-2L14 9V3M7 15h10"/></svg>直航研究</button>
+  </div>
+  <span id="scope" role="status">经典教学物理 · 120 Hz · 可驾驶</span>
+  <button id="aboutSwitch" title="模式说明与经典工况复算"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg>模式说明<span>与复算</span></button>
+ </div>
+</header>
+<main id="dock" aria-label="当前实验室">
+ <div id="feedback" role="status"><strong id="progress">正在准备本地实验室…</strong>
+ <noscript>请下载本页并用启用 JavaScript 的浏览器打开，聊天预览可能不运行脚本。</noscript>
+ <button id="retry" hidden>重新载入</button></div>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+ <form method="dialog"><button id="close" aria-label="关闭">×</button></form>
+ <small>FOILLAB　/　离线版</small><h1 id="guideTitle">两个模式，各自保留现场</h1>
+ <div class="grid">
+  <article><h2>经典航行</h2>原教学物理和三维场景，含航行实验、对照试验、三条驾驶航线。用方向键或 WASD 驾驶，空格暂停。积分 120 Hz，历史约 10 Hz。</article>
+  <article><h2>直航研究</h2>R 采用静水四自由度直航和移动配重，未实船验证。F、P 是旧版直航数值基线。三维图只回放 R 轨迹，不能操舵。统计使用原生步长。</article>
+ </div>
+ <p>切换时停止后台推进。经典航行保留原播放状态，驾驶挑战与研究回放需手动继续。未完成的研究批量计算会取消。刷新或关闭页面会丢失本次轨迹，请先导出。</p>
+ <div id="meter"><h2>本机运动回调间隔</h2><p id="pulse"></p>
+ <p>最近最多 180 个连续运动回调间隔，切换或暂停不计间隔。数值含调度和页面开销，不等于积分步长或 GPU 帧时。</p></div>
+ <div id="handoff"><h2>从经典航行复算直航基线</h2>
+ <p id="details"></p>
+ <button id="transfer">带入研究台并从零复算</button>
+ <div id="warning">仅此按钮会替换研究台当前实验、检验和航次对照。请先导出。不会传递历史轨迹、航向或得分，也不会改写经典模式。</div></div>
+ <details><summary>离线兼容与单独打开</summary>
+ <p>如果预览器限制了内嵌页面，下载后在完整浏览器中打开。也可在下方分别导出两个独立的本地页面。单独打开的页面没有跨模式复算。数据在本地处理。</p>
+ <button id="oneClassic">导出经典页面</button><button id="oneResearch">导出研究页面</button></details>
+</dialog>
+<script type="application/json" id="embedded">/*DATA*/</script>
+<script>/*BRIDGE*/</script>
+<script>/*SHELL*/</script></body></html>

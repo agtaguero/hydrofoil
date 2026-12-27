@@ -1,0 +1,22 @@
+{
+  "node": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "os": "linux",
+  "release": "6.18.64",
+  "arch": "x64",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "workers": 4,
+  "full": true,
+  "wall_ms": 53930.519421000005,
+  "sha256": {
+    "research/src/craft.js": "c8d62fec85d74fd91deb5038909f097b82010499a579da54567858d20a5e54b8",
+    "research/src/study.js": "92e4eb0bb9dc2b3bdc8b85fa8cf06788cadea5b9b8384c3413ba8a9e84b21ba3",
+    "src/accuracy.js": "d25eb158fdebca210523f94b435277a4deae9bf8b07119afc6cdab93cf88015a",
+    "src/dry-trim.js": "bd3cff08aae91d88e87dd8ea00eac9b108f9e39f06b8786b773691972e628418",
+    "src/scenario-craft.js": "86265137017a690c56e06e93f903ac194b951a819ef0f3bafae94895865a7c99",
+    "src/sensitivity.js": "cf5dc64081f44841ca83e49a891d798b1db8e16d7bc3e00d43865127026b4d74",
+    "tools/variant.cjs": "e234b0eeb8697a05a46e30d2b14c3180a15f39001dec5386aba7a4bec7187e1c",
+    "tools/matrix.cjs": "8f4e01d661ed5b1d340a24e9638c8f615f94e14b8f3681b87bd275fed8ac01c4"
+  },
+  "scope": "No browser or measured inputs. Includes file writes."
+}

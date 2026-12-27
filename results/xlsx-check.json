@@ -1,0 +1,1 @@
+{"check": "PASS", "scope": "CSV and XLSX XML only; Excel not tested", "rows_including_header": 19, "columns": 29, "compared": 551, "text": 503, "blank": 48, "frozen_rows": 1, "frozen_columns": 2, "type": {"未形成翼航": 12, "持续翼航": 6}, "firstDry_C8": "18.520833333333332"}

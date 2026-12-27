@@ -1,0 +1,45 @@
+<section id="scenarios" hidden>
+ <div class="title"><div><small>R　/　SENSITIVITY</small><h1>参数对比</h1></div><div class="tools"><button id="scCSV" disabled>导出双轨迹 CSV</button><button id="scJSON" disabled>导出完整 JSON</button></div></div>
+ <div class="sc-intro">
+  <div><strong>名义艇为何没有离水？</strong><p>静水直航 · 41.7 kg · 目标 2.60 m/s · 40 s · 四自由度与移动配重。所有变化仅用于数值试探，未实船标定。此页独立于实验台。</p></div>
+  <div id="scEvidence"></div>
+ </div>
+ <details class="card sc-audit"><summary>展开名义收支与判据　·　读取冻结审计</summary><div id="scLedger"></div></details>
+ <div class="sc-layout">
+  <aside class="card sc-controls">
+   <div class="row"><h2>对照情景</h2><button id="scReset">恢复名义</button></div>
+   <label for="scPreset">选择参数组合</label><select id="scPreset"><!--OPTIONS--><option value="custom">自定义</option></select>
+   <div class="sc-fast"><button id="scRear">后翼作用点</button><button id="scBoth">升力双变</button><button id="scWeak">弱推力</button></div>
+   <label for="scPolicy">控制分配器的参数估计</label><select id="scPolicy"><option value="fixed">固定名义估计</option><option value="matched">随情景参数更新</option></select>
+   <p id="scPolicyNote" class="note"></p>
+   <div class="sc-fields"><!--FIELDS--></div>
+   <div class="sc-actions"><div class="tools"><button class="primary" id="scRun">运行对比</button><button id="scCheck">对比并细化</button></div>
+    <p class="note" id="scMessage" role="status">H = 480 Hz。细化另算 960 和 1920 Hz。</p></div>
+  </aside>
+  <div class="stack sc-results">
+   <article class="card">
+    <div class="row"><h2>水平定速配平</h2><strong id="scTrimFlag"></strong></div>
+    <div id="scStatic"></div>
+    <p class="note">即时计算 · 目标龙骨高度 100 mm，假设零纵倾，单翼角限 12°。联立竖向力、水平力和纵摇矩，含翼、支柱与推力线。负余量表示超限，无解行用未裁剪需求作诊断。未要求横摇平衡或闭环稳定。</p>
+   </article>
+   <article class="card" id="scPreview"><h2>两种估计下的预计算结果</h2><div id="scPreviewData"></div><p class="note">选择组合查看归档。运行后可逐帧比较名义与情景轨迹。全表含 109 组输入 × 2 种估计策略，详见下方。</p></article>
+   <article class="card" id="scDynamic" hidden>
+    <div class="row"><h2>直航轨迹</h2><strong id="scTitle"></strong></div>
+    <div id="scEvents"></div>
+    <div class="row sc-charthead"><div><span class="sc-a">━ 名义</span>　<span class="sc-b">┄ 情景</span></div>
+     <select id="scQuantity" aria-label="对照物理量"><option value="minGap">四点最小净空 · mm</option><option value="height">龙骨高度 · mm</option><option value="u">前速 · m/s</option><option value="pitch">纵摇 · °</option><option value="roll">横摇 · °</option><option value="frontForce">前翼竖向合力 · N</option><option value="aftForce">后翼竖向合力 · N</option><option value="buoy">艇底支撑 · N</option><option value="thrust">推力 · N</option><option value="ballast">动子位置 · mm</option></select>
+    </div>
+    <svg id="scGraph" viewBox="0 0 760 222" aria-label="名义及情景轨迹，横轴为秒" role="img"></svg>
+    <input type="range" id="scTime" min="0" max="4800" step="1" value="2400" aria-label="选择公共时间点">
+    <div class="row"><output id="scRead"></output><button id="scPeak">定位最大差</button></div>
+    <p class="note" id="scDelta"></p><div id="scGrid"></div>
+   </article>
+   <details class="card sc-sources"><summary>范围依据、单位与未辨识项</summary><div id="scSource"></div></details>
+  </div>
+ </div>
+ <details class="card lower sc-library"><summary>浏览全部预计算组合　·　218 次 H=480 运行与三档判定</summary>
+  <div class="tools"><select id="scGroup" aria-label="筛选情景"><option value="single">单参数</option><option value="pair">双参数</option><option value="factorial">六因素联合</option><option value="all">全部</option></select><button id="scArchive">导出归档摘要 CSV</button></div>
+  <p class="note">在上方按编号选择组合并复算。归档结果使用固定设计点，行数占比不代表概率。每行的细化状态来自相同物理输入的三档比较。</p>
+  <div id="scLibrary"></div>
+ </details>
+</section>

@@ -1,0 +1,40 @@
+{
+  "suite": "classic-ui",
+  "engine": "v24.24.0",
+  "inputs": "embedded",
+  "passed": 9,
+  "checks": [
+    "warm start, 120 Hz dynamics and 10 Hz history CSV",
+    "pause, replay branch, step, sliders, speed and restart",
+    "camera commands, plot redraw and modal keyboard focus",
+    "automatic lab freezes and resumes once with zero dt",
+    "resize coalescing, hidden cancellation and selected-parameter snapshot",
+    "analysis, 3 cold starts, 13-throttle sweep, apply and CSV",
+    "WASD, arrows, pointer steering, pause, retry and race CSV",
+    "research switch clears held keys and keeps race paused until explicit resume",
+    "discrete A/D events steer through all gates in the three courses"
+  ],
+  "races": [
+    {
+      "route": 0,
+      "gates": 6,
+      "t_s": 30.791667,
+      "score": 1263
+    },
+    {
+      "route": 1,
+      "gates": 8,
+      "t_s": 38.233333,
+      "score": 1670
+    },
+    {
+      "route": 2,
+      "gates": 10,
+      "t_s": 45.208333,
+      "score": 1994
+    }
+  ],
+  "renderedBrowser": false,
+  "webgl": false,
+  "download": "captured Blob"
+}

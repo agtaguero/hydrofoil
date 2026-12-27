@@ -1,0 +1,28 @@
+FoilLab 2.0 RC1 | v24.24.0 | linux x64 | no network | physical validation: false
+PASS | 82 closed, 4598400 steps, 34 Python, 14 replay, mixed clocks, invalid inputs, 2 consecutive refinements
+Maximum absolute differences: { closed: 0, python: 8.419931418757187e-13, replay: 0 }
+Optional direct v1 comparison skipped (no path supplied).
+F last two grid pairs. Time s, height m, roll deg
+┌─────────┬──────┬───────┬─────────────────────┬──────────────────────┬────────────────────────┬──────────┬──────┐
+│ (index) │ H    │ next  │ rollMax             │ rollRms              │ heightMax              │ firstGap │ pass │
+├─────────┼──────┼───────┼─────────────────────┼──────────────────────┼────────────────────────┼──────────┼──────┤
+│ 0       │ 3840 │ 7680  │ 0.17327339390981766 │ 0.03855703343710822  │ 0.00010291072231732867 │ 0        │ true │
+│ 1       │ 7680 │ 15360 │ 0.08561526202761272 │ 0.018874047282470118 │ 0.00004895167708712789 │ 0        │ true │
+└─────────┴──────┴───────┴─────────────────────┴──────────────────────┴────────────────────────┴──────────┴──────┘
+P last two grid pairs. Time s, height m, roll deg
+┌─────────┬──────┬───────┬───────────────────────┬────────────────────────┬─────────────────────────┬───────────────────────┬──────┐
+│ (index) │ H    │ next  │ rollMax               │ rollRms                │ heightMax               │ firstGap              │ pass │
+├─────────┼──────┼───────┼───────────────────────┼────────────────────────┼─────────────────────────┼───────────────────────┼──────┤
+│ 0       │ 3840 │ 7680  │ 0.0019914871172912463 │ 0.00038006858547272115 │ 0.000023745124512086768 │ 0.0001302083333332149 │ true │
+│ 1       │ 7680 │ 15360 │ 0.0009958127282803098 │ 0.0001900277267608347  │ 0.000011869380724116585 │ 0.0001302083333332149 │ true │
+└─────────┴──────┴───────┴───────────────────────┴────────────────────────┴─────────────────────────┴───────────────────────┴──────┘
+PASS research | 16 dynamic cases, mirrors, 12 tangent-roll + 12 exact-pitch checks, 4 refinements, asynchronous control/filter/actuator scans, explicit midpoint vs RK4, rejected invalid configs
+PASS independent | 128 virtual-work probes, level trim, asynchronous clocks, actuator kinematics, initial extrema
+{"maxAbsoluteDifferences":{"wing_force_N":7.337916940741707e-10,"foil_power_W":4.1012526708072983e-10,"incidence_deg":4.96243046654854e-11,"surge_N":1.6489565268784645e-10,"heave_N":3.9729997070026e-9,"roll_Nm":3.964544248447055e-10,"pitch_Nm":5.164224603504408e-10,"rail_N":3.374093893171448e-9,"mechanical_J":8.810729923425242e-13,"passive_W":2.1793766791233793e-10,"dEdt_W":9.717815885323944e-9,"net_W":1.1963550150539959e-9,"equilibrium_accel_SI":2.2920733411616134e-15,"equilibrium_net_W":1.4210854715202004e-14,"clock_thrust_N":8.881784197001252e-15,"clock_accel_m_s2":1.1102230246251565e-15,"rail_speed_m_s":1.3877787807814457e-17,"rail_position_m":3.469446951953614e-18,"rail_hold_m_s2":0,"angle_linear_deg":1.7763568394002505e-15,"work_identity_J":3.907985046680551e-14,"initial_roll_deg":0,"initial_pitch_deg":0}}
+PASS trim | nominal + limits + power + 27 sensitivity cases + root multiplicity + 1000 seeded inverse cases
+{"gridFeasible":9,"worstForce_N":1.1368683772161603e-13,"worstMoment_Nm":1.4210854715202004e-13}
+PASS 14 trial QC test groups including CLI and baseline integration · synthetic fixtures only
+PASS factors | six clock settings at two H, independent force location vs controller 2×2, 15 exploratory trim points
+PASS packaging | inline source, 9 figure estimates, 4279 colour columns, 3561 single runs, CLI 19201 native states and 4801 matching common states
+PASS offline script | Node event stubs, three cases, playback, timeline, trim, clocks, data demo, seven export requests and six built-in smoke checks. No GUI rendering.
+PASS 8 suites. Read results/legacy.json for the separate original-v1 audit. Browser rendering and actual vessel measurements are outside these tests.

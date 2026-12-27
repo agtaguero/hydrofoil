@@ -1,0 +1,137 @@
+'use strict';
+const assert=require('node:assert/strict');
+require('../src/trim.js');
+const {solve,scan,solveArms}=globalThis.Trim;
+function near(actual,expected,tol=1e-10) {
+  assert(Number.isFinite(actual)&&Math.abs(actual-expected)<=tol,
+    'expected '+expected+' ± '+tol+' got '+actual);
+}
+const nominal=solve();
+near(nominal.frontArea,0.051894);
+near(nominal.rearArea,0.143648);
+near(nominal.q,3380);
+near(nominal.weight,409.077);
+near(nominal.frontLift,409.077*3/7);
+near(nominal.rearLift,409.077*4/7);
+near(nominal.frontMax,170.1396684);
+near(nominal.frontCL,0.9995267679570891);
+near(nominal.rearCL,0.48144948853090114);
+assert(nominal.totalOK&&!nominal.ok&&!nominal.frontOK&&nominal.rearOK);
+near(nominal.minMoment,5.43799818);
+near(nominal.maxMoment,184.08465);
+near(nominal.minSpeed,2.6392753127877056);
+near(nominal.forceResidual,0);
+near(nominal.momentResidual,0);
+assert.equal(nominal.shaftPower,null);
+assert.equal(nominal.thrustOK,null);
+near(nominal.foilDrag,25.53939621737);
+assert(nominal.warnings.length>0);
+assert(solve({u:nominal.minSpeed}).ok);
+assert(!solve({u:nominal.minSpeed-.0001}).ok);
+assert(solve({moment:nominal.minMoment}).ok);
+assert(!solve({moment:nominal.minMoment-1e-6}).ok);
+assert(solve({moment:nominal.maxMoment}).ok);
+assert(!solve({moment:nominal.maxMoment+1e-6}).ok);
+const noLift=solve({u:1});
+assert(!noLift.totalOK && !noLift.ok && noLift.minMoment===null && noLift.maxMoment===null);
+const up=solve({buoy:20,buoyX:.60});
+near(up.frontLift,nominal.frontLift-20);
+near(up.rearLift,nominal.rearLift);
+const behind=solve({buoy:10,buoyX:-.45});
+near(behind.rearLift,nominal.rearLift-10);
+near(behind.frontLift,nominal.frontLift);
+const support=solve({buoy:nominal.weight});
+assert(support.ok&&support.minSpeed===0);
+near(support.frontCL,0);
+near(support.rearCL,0);
+near(support.areaLower,support.foilDrag);
+const negative=solve({moment:200});
+assert(!negative.ok && negative.minSpeed===null);
+assert(solve({moment:200,floor:-.85}).ok);
+const enoughMoment=solve({moment:10,extraDrag:2,eta:.65,thrustLimit:16.2});
+assert(enoughMoment.ok&&!enoughMoment.thrustOK);
+near(enoughMoment.power,enoughMoment.thrust*2.6);
+near(enoughMoment.shaftPower,enoughMoment.power/.65);
+near(enoughMoment.drag,enoughMoment.foilDrag+2);
+const approved=solve({moment:10,extraDrag:2,eta:.65,thrustLimit:enoughMoment.drag});
+assert(approved.ok&&approved.thrustOK);
+const equalLoading=solve({moment:.45*409.077-1.05*409.077*.051894/.195542});
+near(equalLoading.frontCL,equalLoading.rearCL);
+near(equalLoading.areaLower,equalLoading.foilDrag);
+const sweep=scan({},{u:[2.5,2.6,2.7],moment:[-10,0,10],cap:[.85,.97,1.05]});
+assert.equal(sweep.length,27);
+assert.deepEqual(sweep[13],nominal);
+for(const q of sweep){
+  assert(q.polarLower<=q.areaLower+1e-10&&q.areaLower<=q.foilDrag+1e-10);
+  assert.equal(q.ok,q.config.u>=q.minSpeed);
+}
+const plane={thrustZ:-.3,frontZ:-.3,rearZ:-.3,extraZ:-.3};
+const planeRoot=solveArms({moment:10,extraDrag:2},plane);
+assert.equal(planeRoot.status,'unique');
+near(planeRoot.roots[0].frontLift,enoughMoment.frontLift);
+near(planeRoot.roots[0].armMoment,0);
+near(planeRoot.minMoment,nominal.minMoment);
+assert.equal(solveArms({},plane).status,'no-root');
+assert.equal(solveArms({u:1},plane).status,'no-total-lift');
+const z={thrustZ:-.4,frontZ:-.5,rearZ:-.5,extraZ:-.3};
+const torque=solveArms({moment:10},z);
+near(torque.roots[0].armMoment,-.1*torque.roots[0].drag);
+near(torque.roots[0].momentResidual,0);
+near(torque.minMoment,7.965115537393217);
+assert(torque.minMoment>nominal.minMoment);
+const toy={mass:1,g:1,rho:2,u:1,frontArea:1,rearArea:1,frontArm:1,rearArm:1,cd0:0,k:1,cap:1};
+const z2={thrustZ:0,frontZ:-2,rearZ:0,extraZ:0};
+const two=solveArms({...toy,moment:.625},z2);
+assert.equal(two.status,'multiple');
+near(two.roots[0].frontLift,.25);
+near(two.roots[1].frontLift,.75);
+near(two.minMoment,.5);
+near(two.maxMoment,1);
+const tangent=solveArms({...toy,moment:.5},z2);
+assert.equal(tangent.status,'unique');
+near(tangent.roots[0].frontLift,.5);
+assert.equal(solveArms({...toy,moment:.45},z2).status,'no-root');
+assert.equal(solveArms(toy,{...z2,frontZ:-1,rearZ:1}).status,'indeterminate');
+const point=solveArms({...toy,cap:.5},plane);
+assert.equal(point.status,'unique');
+near(point.roots[0].frontLift,.5);
+assert.equal(solveArms({...toy,cap:.5,moment:.1},plane).status,'no-root');
+for(const input of [{mass:0},{buoy:900},{u:0},{u:Infinity},{cap:0},{rho:'1000'},{frontArea:0},{floor:1},
+  {eta:0},{eta:1.1},{thrustLimit:-1},{extraDrag:-1},{k:NaN},{x:1},{g:1e308},{u:1e-300}])
+  assert.throws(()=>solve(input));
+assert.throws(()=>solveArms({},{}));
+assert.throws(()=>scan({},{u:[]}));
+assert.throws(()=>scan({},{m:[1]}));
+assert.throws(()=>scan({},{u:Array(21000).fill(2.6)}));
+
+// Construct feasible cases from independently drawn wing loads, then recover
+// the external moment without using the solver's internal moment convention.
+let seed=630197, worstForce=0,worstMoment=0;
+const random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+for(let i=0;i<1000;i++){
+  const q=1000+5000*random(),u=Math.sqrt(q/500);
+  const F=.05*q*random(),R=.13*q*random();
+  const buoy=30*random(),buoyX=.4*random()-.2;
+  const mass=(F+R+buoy)/9.81,extraDrag=random()*5;
+  const Df=.016*.05*q+.052*F*F/(.05*q),Dr=.016*.13*q+.052*R*R/(.13*q);
+  const T=Df+Dr+extraDrag;
+  const arms={thrustZ:-random(),frontZ:-random(),rearZ:-random(),extraZ:-random()};
+  const external=.45*R-.60*F-buoyX*buoy;
+  const options={mass,u,buoy,buoyX,extraDrag,frontArea:.05,rearArea:.13,cap:1};
+  const fixed=solve({...options,moment:external});
+  assert(fixed.ok);
+  near(fixed.frontLift,F);
+  near(fixed.rearLift,R);
+  const moment=external+arms.thrustZ*T-arms.frontZ*Df-arms.rearZ*Dr-arms.extraZ*extraDrag;
+  const out=solveArms({...options,moment},arms);
+  assert.equal(out.status,'unique');
+  const root=out.roots[0];
+  assert(root.ok && out.minMoment<=moment+1e-10 && out.maxMoment>=moment-1e-10);
+  near(root.frontLift,F);
+  near(root.rearLift,R);
+  near(root.thrust,T);
+  worstForce=Math.max(worstForce,Math.abs(root.forceResidual));
+  worstMoment=Math.max(worstMoment,Math.abs(root.momentResidual));
+}
+console.log('PASS trim | nominal + limits + power + 27 sensitivity cases + root multiplicity + 1000 seeded inverse cases');
+console.log(JSON.stringify({gridFeasible:sweep.filter(r=>r.ok).length,worstForce_N:worstForce,worstMoment_Nm:worstMoment}));

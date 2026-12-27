@@ -1,0 +1,65 @@
+{
+  "version": "RC2.2",
+  "checked": "2026-12-27T00:43:14.461226+08:00",
+  "v1_HEAD": "353db2f6e484c467fad308e35d42c0e294c4c028",
+  "v1_clean": true,
+  "v1_before": {
+    ".openai/hosting.json": "e986373baaa93049a44cf52d6a281350442a366c8ab8ee01ab1756eba0443f41",
+    "dist/dynamics.js": "d02aa04d3795821a88c8f2238f1c9bc4908478e7ec5b8c5e123ef3179fd3d2ab",
+    "dist/experiments.js": "8899ddf60d44bac2b221b72809e0a1d7ecd73971d4e1b00e5d6f40b8e733f7a3",
+    "dist/index.html": "8a1919f18bbb1ecefe80222686314a030c85461fbb3578dab4d8af30434ca25c",
+    "dist/lab.js": "d068cf991661189f15ad26dd96db4341a0c21e41d525d28d3b554ff4411dd46c",
+    "dist/pilot.js": "0376932b8b305ac953e1aca4d4076aa5253cc2a95330970677730b60b4cd6130",
+    "dist/scene.js": "e7b189eced35bf356cddc1d491eab10588ea0803d19de9ceeafc9145b54e808d",
+    "dist/style.css": "0f093bb4b40fd78ce2ee17e339683634bc77420cbaf8e1d716e93d128da14b59",
+    "dist/three-LICENSE.txt": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+    "dist/three.min.js": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+    "hydro-test.cjs": "26aadfa3de3f6f9a432cedc3b6df9416b474307b282bd4a8be3cb8a58cc8a38b",
+    "race-test.cjs": "5848835886a434f47245bf1bb3b7ce7ff00add47be78f142c6355aca9514fd15"
+  },
+  "v1_after": {
+    ".openai/hosting.json": "e986373baaa93049a44cf52d6a281350442a366c8ab8ee01ab1756eba0443f41",
+    "dist/dynamics.js": "d02aa04d3795821a88c8f2238f1c9bc4908478e7ec5b8c5e123ef3179fd3d2ab",
+    "dist/experiments.js": "8899ddf60d44bac2b221b72809e0a1d7ecd73971d4e1b00e5d6f40b8e733f7a3",
+    "dist/index.html": "8a1919f18bbb1ecefe80222686314a030c85461fbb3578dab4d8af30434ca25c",
+    "dist/lab.js": "d068cf991661189f15ad26dd96db4341a0c21e41d525d28d3b554ff4411dd46c",
+    "dist/pilot.js": "0376932b8b305ac953e1aca4d4076aa5253cc2a95330970677730b60b4cd6130",
+    "dist/scene.js": "e7b189eced35bf356cddc1d491eab10588ea0803d19de9ceeafc9145b54e808d",
+    "dist/style.css": "0f093bb4b40fd78ce2ee17e339683634bc77420cbaf8e1d716e93d128da14b59",
+    "dist/three-LICENSE.txt": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+    "dist/three.min.js": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+    "hydro-test.cjs": "26aadfa3de3f6f9a432cedc3b6df9416b474307b282bd4a8be3cb8a58cc8a38b",
+    "race-test.cjs": "5848835886a434f47245bf1bb3b7ce7ff00add47be78f142c6355aca9514fd15"
+  },
+  "input_sha256": {
+    "foillab_rc21/FoilLab_2_RC2_1.html": "7b1a3cafb4cfbfe62d99a08a15ad51a64a53af490be0a2b9bbbcd71d83d5678f",
+    "foillab_rc21/FoilLab_2_RC2_1.zip": "7e9836a4a4097c27cd49885a6ccd275b3ac73179166c2c29016dd6ed0cfb0cf7",
+    "foillab_rc21/FoilLab_RC2_1_数值验收.md": "5aa3614b5333641b997603c2e390c9e8e68b86bcc22f4bb40f5c669bc3ed461f",
+    "upload/FoilLab_RC2_1_数值验收.md": "5aa3614b5333641b997603c2e390c9e8e68b86bcc22f4bb40f5c669bc3ed461f"
+  },
+  "parentManifestEntries": 147,
+  "parentResearchIdentical": true,
+  "parentRResultsIdentical": true,
+  "html_sha256": "53c69653c2513ab168f70115edf4c835a3d4e4dcfb6a3fd4386007c7278c22bf",
+  "rerunMatched": [
+    "design.json",
+    "details.json",
+    "grid.csv",
+    "runs.csv",
+    "218 default trace files"
+  ],
+  "evidence": [
+    "acceptance.txt",
+    "comparison-rc21.json",
+    "verify-all-grids.json",
+    "verify-matrix.json",
+    "repeat.log",
+    "csv-compat.json",
+    "xlsx-check.json"
+  ],
+  "userObservation": "Office 2021 manual import of a copy of original RC2.1 runs.csv: UTF-8 65001, comma, no type detection. Query returned 19 rows with field names as data. Three groups of six visible, 2.64 H480 firstDry text 18.520833333333332. Not a full per-cell assessment. Double-click issue unresolved.",
+  "browserAcceptance": false,
+  "excelApplicationTestByDeveloper": false,
+  "physicalValidation": false,
+  "calibration": false
+}

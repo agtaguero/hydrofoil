@@ -1,0 +1,28 @@
+{
+  "expectedRejection": true,
+  "injected": 21,
+  "caught": 21,
+  "details": [
+    "runs.csv 2.60 H480　C 表中 399.0，复核 400",
+    "runs.csv 2.60 H960　first 应为空，读到 '0'",
+    "runs.csv 2.60 H1920　type 表中 '持续翼航'，复核 '未形成翼航'",
+    "runs.csv 2.60 H3840　occupancy 表中 0.5，复核 0.0",
+    "runs.csv 2.60 H7680　peakHeight 表中 -0.0007，复核 -0.003790004167781427",
+    "runs.csv 2.60 H15360　原生事件顺序不符",
+    "runs.csv 2.64 H480　firstDry 表中 18.51875，复核 18.520833333333332",
+    "runs.csv 2.64 H960　2.64_H960.csv 数据行 15，t 表中 0.99，复核 0.11666666666666667",
+    "runs.csv 2.64 H1920　2.64_H1920.csv 数据行 155，dry / flight 与瞬时条件不符",
+    "runs.csv 2.64 H3840　2.64_H3840.csv 数据行 103，roll 出现非有限数 NaN",
+    "runs.csv 2.64 H7680　2.64_H7680.csv 数据行 29，minGap 与四点几何不符",
+    "runs.csv 2.64 H15360　2.64_H15360.csv 数据行 44，越界或 valid 不符",
+    "pairs.csv 2.80 H480→960　first_ms 表中 0.3，复核 0.0",
+    "pairs.csv 2.80 H960→1920　confirmed_signed_ms 表中 0.5，复核 0.0",
+    "pairs.csv 2.80 H1920→3840　pass 与门槛不符，复核 True",
+    "pairs.csv 2.80 H3840→7680　pitch_max 表中 0.003，复核 3.1659987131948952e-09",
+    "pairs.csv 2.80 H7680→15360　roll_rms 表中 0.9，复核 1.2380842939922683e-10",
+    "pairs.csv 2.80 H480→1920　u_at 表中 0.01，复核 16.216666666666665",
+    "pairs.csv 2.80 H480→7680　occupancy_diff 表中 0.1，复核 0.0",
+    "pairs.csv 2.80 H480→15360　edgeMax_ms 表中 0.04，复核 0.7812499999992895",
+    "pairs.csv 2.80 H480→3840　roll_order 应为空，读到 '15'"
+  ]
+}

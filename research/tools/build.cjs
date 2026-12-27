@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const read=s=>fs.readFileSync(path.join(root,s),'utf8');
+const scripts=['baseline','craft','trim','trials','study'].map(k=>'src/'+k+'.js').concat('evidence/plots.js','src/ui.js');
+const js=scripts.map(read).join('\n;\n');
+if(/<\/script/i.test(js))throw Error('unexpected closing tag');
+const page=read('src/shell.html').replace('/*STYLES*/',()=>read('src/style.css')).replace('/*CODE*/',()=>js);
+fs.writeFileSync(path.join(root,'FoilLab_2.html'),page);
+console.log('Built',Buffer.byteLength(page),'bytes');

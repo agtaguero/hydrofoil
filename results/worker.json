@@ -1,0 +1,92 @@
+{
+  "runtime": "v24.24.0",
+  "scope": "Node CPU and worker_threads. Excludes DOM, painting, GPU, browser permissions.",
+  "cases": [
+    {
+      "kind": "run",
+      "p": {
+        "case": "R",
+        "speed": 2.64
+      },
+      "worker_ms": 303.38068999999996,
+      "equal": true
+    },
+    {
+      "kind": "run",
+      "p": {
+        "case": "R",
+        "H": 1920
+      },
+      "worker_ms": 480.02648,
+      "equal": true
+    },
+    {
+      "kind": "refine",
+      "p": {
+        "case": "R",
+        "speed": 2.8
+      },
+      "worker_ms": 622.4054550000001,
+      "equal": true
+    },
+    {
+      "kind": "sweep",
+      "p": {
+        "case": "R",
+        "H": 480
+      },
+      "worker_ms": 808.1037510000001,
+      "equal": true
+    },
+    {
+      "kind": "replay",
+      "p": {
+        "case": "F",
+        "H": 480
+      },
+      "worker_ms": 258.0595320000002,
+      "equal": true
+    },
+    {
+      "kind": "deep",
+      "p": {
+        "case": "R",
+        "speed": 2.64,
+        "H": 480
+      },
+      "worker_ms": 5482.728131,
+      "equal": true,
+      "reference": "results/R/R_2.64.json"
+    }
+  ],
+  "scenario": {
+    "completeThreadEqual": true,
+    "id": "slope_cap_3",
+    "mode": "matched",
+    "refine": true
+  },
+  "lifetime": {
+    "started": 5,
+    "terminated": 5,
+    "revoked": 5,
+    "staleResultIgnored": true,
+    "foregroundFallbackEqual": true
+  },
+  "defaultR": {
+    "p": {
+      "case": "R",
+      "H": 480
+    },
+    "wall_ms": [
+      71.14396800000031,
+      62.262064999998984,
+      65.34180099999867,
+      67.01116199999888,
+      61.689377000000604,
+      62.64778599999954,
+      66.11135600000125
+    ],
+    "median_ms": 65.34180099999867
+  },
+  "result": "PASS"
+}

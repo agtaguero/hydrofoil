@@ -1,0 +1,1 @@
+{"summaryOnly": false, "designs": 109, "cases": 218, "runs": 654, "gridPairs": 654, "traceFiles": 218, "traceRows": 1046618, "nominalStatistics": 6540, "gridStatisticsFromTraces": 0, "physicalValidation": false, "classes": {"未离水": 177, "持续翼航": 25, "离水后回触": 10, "末窗未稳定": 4, "离水未翼航": 2}, "gridGatePass": 654, "pass": true}

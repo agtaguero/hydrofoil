@@ -1,0 +1,1 @@
+run_id,kind,source_id,usage,case_id,load_id,setup_id,mass_kg,clock_id,sample_hz,sync_bound_s,roll_ref,height_ref,draft_m,speed_ref,contact_ref,roll_bound_deg,height_bound_m,u_bound_mps,t_s,roll_deg,height_m,u_mps,hull_contact

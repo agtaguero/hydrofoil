@@ -1,0 +1,75 @@
+{
+  "runtime": "v24.24.0",
+  "scope": "Node CPU and worker_threads. Excludes DOM, painting, GPU, browser permissions.",
+  "cases": [
+    {
+      "kind": "run",
+      "p": {
+        "case": "R",
+        "speed": 2.64
+      },
+      "worker_ms": 377.05433300000004,
+      "equal": true
+    },
+    {
+      "kind": "run",
+      "p": {
+        "case": "R",
+        "H": 1920
+      },
+      "worker_ms": 483.681521,
+      "equal": true
+    },
+    {
+      "kind": "refine",
+      "p": {
+        "case": "R",
+        "speed": 2.8
+      },
+      "worker_ms": 562.1058839999998,
+      "equal": true
+    },
+    {
+      "kind": "sweep",
+      "p": {
+        "case": "R",
+        "H": 480
+      },
+      "worker_ms": 636.5956390000001,
+      "equal": true
+    },
+    {
+      "kind": "replay",
+      "p": {
+        "case": "F",
+        "H": 480
+      },
+      "worker_ms": 288.45804099999987,
+      "equal": true
+    }
+  ],
+  "lifetime": {
+    "started": 5,
+    "terminated": 5,
+    "revoked": 5,
+    "staleResultIgnored": true,
+    "foregroundFallbackEqual": true
+  },
+  "defaultR": {
+    "p": {
+      "case": "R",
+      "H": 480
+    },
+    "wall_ms": [
+      117.11705600000005,
+      89.41830200000004,
+      72.46400100000028,
+      74.2362979999998,
+      73.95614899999964,
+      75.91013899999962,
+      83.49511600000005
+    ],
+    "median_ms": 75.91013899999962
+  },
+  "result": "PASS"
+}

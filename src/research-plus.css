@@ -1,0 +1,20 @@
+#scopeR{padding:8px 12px 8px 14px;border-left:4px solid #158e7d;background:#dff1ed;color:#12524c;font-size:13px;border-radius:0 8px 8px 0;margin:15px 0 0}
+#scopeR strong{margin-right:10px}
+#view3d{height:clamp(278px,36vh,414px);width:100%;position:relative;overflow:hidden;border-radius:10px;touch-action:none}
+#vpbar,#views,#camButtons,#events,#stepRow,#activity{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+#vpbar,#stepRow{justify-content:space-between;gap:7px;margin:10px 0}
+#vpbar button,#stepRow button,#events button{min-height:29px;border:none;padding:4px 9px;font-size:12px;line-height:1.5;background:#ffffff13;color:#caf4ed;border-radius:7px}
+#vpbar button:hover,#vpbar button[aria-pressed=true],#stepRow button:hover,#events button:enabled:hover{color:#073d3f;background:#9bf4d9}
+#vpNote,#evNote,#pose{font:12px/1.65 var(--mono);color:#acd2d9}#pose{color:#9df2dc}#evNote{display:block;min-height:20px}
+#stepRow{margin:3px 0 10px}#events{gap:6px;margin-top:10px}
+#events button{font-variant-numeric:tabular-nums}#events b{margin-right:6px}
+#activity{position:sticky;z-index:6;top:6px;box-shadow:0 4px 25px #09293420;color:#073d3f;background:#def6ee;border:1px solid #87d9c7;justify-content:space-between;padding:7px 14px;border-radius:10px}
+#activity span{flex:1}#vpNote{margin:4px 0 2px}#lab .form .pin{position:sticky;bottom:6px;padding:8px;border-radius:10px;background:#fff;box-shadow:0 4px 20px #03394913}
+#lab .pin .tools{margin:0}#lab .pin p:empty{display:none}#lab .pin{margin-top:12px}
+#lab .shortcuts{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}#lab .shortcuts button{min-height:30px;padding:3px 9px;font-size:12px;background:#edf8f5}
+#lab .shortcuts button:hover{background:#d4eee5}
+@media(max-width:760px){#view3d{height:clamp(220px,37vh,335px)}#vpbar button,#stepRow button,#events button{min-height:33px;padding:4px 8px}#lab .pin{position:static}#lab .sea{padding:12px}#scopeR{font-size:12px}#lab .layout{gap:12px}#lab .form{padding:14px}#stepRow span{flex-basis:100%}}
+#sResult .table{overflow-x:auto;max-width:100%;margin:10px 0 15px}
+#sResult table{font-variant-numeric:tabular-nums}#sResult details{border-top:1px solid var(--line);padding:12px 0}
+#sResult summary{cursor:pointer;color:var(--teal);font-weight:600}
+#sResult p{overflow-wrap:anywhere}#sResult .table th:first-child,#sResult .table td:first-child{position:sticky;left:0;background:#f1f8f7}

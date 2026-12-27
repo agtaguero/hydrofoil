@@ -1,0 +1,54 @@
+{
+  "platform": "linux",
+  "release": "6.18.64",
+  "arch": "x64",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "node": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "js": "IEEE 754 binary64",
+  "source_sha256": {
+    "baseline.js": "155b964aefd46afd3b61012d56d8c6ae51ddbad047bb737202a9e7ddf0c0ec5d",
+    "craft.js": "c8d62fec85d74fd91deb5038909f097b82010499a579da54567858d20a5e54b8",
+    "study.js": "92e4eb0bb9dc2b3bdc8b85fa8cf06788cadea5b9b8384c3413ba8a9e84b21ba3",
+    "accuracy.js": "d25eb158fdebca210523f94b435277a4deae9bf8b07119afc6cdab93cf88015a",
+    "batch.js": "dd45c9e3f3ae53cd00f7ba48ebf6fbeeaf355a3b10206869b0cf4f8d1b38811c"
+  },
+  "timings": [
+    {
+      "speed": 2.6,
+      "wall_ms": 4822.515266
+    },
+    {
+      "speed": 2.64,
+      "wall_ms": 5319.321131999999
+    },
+    {
+      "speed": 2.8,
+      "wall_ms": 5313.778108999999
+    }
+  ],
+  "scope": "Node CPU including CSV and JSON writes. No browser or GPU.",
+  "grid": [
+    480,
+    960,
+    1920,
+    3840,
+    7680,
+    15360
+  ],
+  "config": {
+    "case": "R",
+    "H": 480,
+    "C": 10,
+    "Z": 10,
+    "F": 10,
+    "A": 120,
+    "duration": 40,
+    "scheme": "rk4"
+  },
+  "speeds": [
+    2.6,
+    2.64,
+    2.8
+  ]
+}

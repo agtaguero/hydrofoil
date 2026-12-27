@@ -1,0 +1,161 @@
+{
+  "rc2": "7989f95d87a2559e59e610190423150c9c9c26aa473ec7937300d33e3b1f62f5",
+  "rc21": "7b1a3cafb4cfbfe62d99a08a15ad51a64a53af490be0a2b9bbbcd71d83d5678f",
+  "classicBoth": "ee66915be4ca5cf02ac47634ed201a15ba6b777013f48b3e7e88cec31c9e5b05",
+  "equalEmbeddedResearch": {
+    "baseline.js": "155b964aefd46afd3b61012d56d8c6ae51ddbad047bb737202a9e7ddf0c0ec5d",
+    "craft.js": "c8d62fec85d74fd91deb5038909f097b82010499a579da54567858d20a5e54b8",
+    "study.js": "92e4eb0bb9dc2b3bdc8b85fa8cf06788cadea5b9b8384c3413ba8a9e84b21ba3",
+    "trim.js": "bdc48e346751f60bbfa285cee80d4074165942df100a270d1e47d77ed5416c55",
+    "trials.js": "7d519696fe34c88d5e6f3031e5b1002e7dcf48e5eac747248cee7fe6c43d0e87",
+    "view3d.js": "cd1df7cd0a75ac225ce9ca35e9084994c2ba5387b8432c79ded732dad66f3dec",
+    "bridge.js": "eff0dc04e02b1f8603103c4e83237c9e24d2d9e81a028c4c8f1d5d71033bf28c"
+  },
+  "runs": [
+    {
+      "id": "2.60",
+      "H": 480,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "bdd81778a1faf7d596ba89637ec734579252b4973c12256167b3fac3b9ac789a"
+    },
+    {
+      "id": "2.60",
+      "H": 960,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "fe5039e3cac90e2e5eaeb9c3a08b52474937b558a1662daf75e3020be6eb70f2"
+    },
+    {
+      "id": "2.60",
+      "H": 1920,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "758323f29a655096afbc3030949072dc899ee9d0afb073fef9928f99c4f97669"
+    },
+    {
+      "id": "2.60",
+      "H": 3840,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "53fe35ab78614ae2cce50ea0a6dcef6279bb77c9d086486acd203e229823ea58"
+    },
+    {
+      "id": "2.60",
+      "H": 7680,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "980efcfd115a0504f957eccc42c21cb3362e11e27b52157e350889b91defd627"
+    },
+    {
+      "id": "2.60",
+      "H": 15360,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "41b78b4cf33434cb827cdb47154dbf78d388a1d679c5b0faf2596b38d062d2e0"
+    },
+    {
+      "id": "2.64",
+      "H": 480,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "a6fda8643f49ddc064697d5063befff9da7896181e0d950aacae57924b99fc04"
+    },
+    {
+      "id": "2.64",
+      "H": 960,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "554f71cdaafe0b947282e234c9737fa6820ff09e15f6d28bf550f25626097483"
+    },
+    {
+      "id": "2.64",
+      "H": 1920,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "06b82f092ac48637a994084868ba4714ffd30a7de7001c764a732b5fea3e7309"
+    },
+    {
+      "id": "2.64",
+      "H": 3840,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "b85b77c7d3ec82e8539be9820419b99817913ef6feccbbd978646d046d1a787f"
+    },
+    {
+      "id": "2.64",
+      "H": 7680,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "18a3e8ff9d7084b6097bea213d9a9fe3dd756874fefbcbcb99192ed7880b4326"
+    },
+    {
+      "id": "2.64",
+      "H": 15360,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "c5deeccbc439d73d898aaac426425096339c7a14dd4d4fde662f663af2d140ee"
+    },
+    {
+      "id": "2.80",
+      "H": 480,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "c9c4bee8d03d6de5ddd2a0974894030ffd72781556e8312f5cbcba9cb626524d"
+    },
+    {
+      "id": "2.80",
+      "H": 960,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "e4dc6fea816abe50f73e18e687d97daf4c3933698b14522ac8a6f12172e134aa"
+    },
+    {
+      "id": "2.80",
+      "H": 1920,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "0cdadba0ff839009c005590d4bbfba92c9c916d326530cc5a48ebf452a30e057"
+    },
+    {
+      "id": "2.80",
+      "H": 3840,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "31b68682a3d0cf0d0608b2751ef557c379ded6ecf13b667beedc6cdb821fb598"
+    },
+    {
+      "id": "2.80",
+      "H": 7680,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "e1a375677cca8eb7cc3ff4a7c4ff0a532cb3b55e1028fe39822db94909a2446a"
+    },
+    {
+      "id": "2.80",
+      "H": 15360,
+      "rows": 4801,
+      "full120HzCsvEqual": true,
+      "configMetricsCountsEqual": true,
+      "sha256": "714204c8f3331a934ba761428e0ac54fbc15684bfe5424f2ddc4413e25006183"
+    }
+  ],
+  "bothValidated": false
+}

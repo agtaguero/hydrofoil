@@ -1,0 +1,706 @@
+{
+  "runtime": "v24.24.0",
+  "verifiedOnBoat": false,
+  "defaultClock": 120,
+  "matched": [
+    {
+      "config": {
+        "case": "F",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0,
+        "throttle": 0.72
+      },
+      "steps": 2400,
+      "first": 4.591666666666667,
+      "peak": 1.435212049677964,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "F",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0.001,
+        "throttle": 0.7
+      },
+      "steps": 2400,
+      "first": 5.225,
+      "peak": 35.258740148765014,
+      "invalid": true
+    },
+    {
+      "config": {
+        "case": "F",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0.008,
+        "throttle": 0.72
+      },
+      "steps": 2400,
+      "first": null,
+      "peak": 37.67730890046733,
+      "invalid": true
+    },
+    {
+      "config": {
+        "case": "F",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": -0.002,
+        "throttle": 0.76
+      },
+      "steps": 2400,
+      "first": 4.25,
+      "peak": 2.6192182115749154,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "F",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0.035,
+        "throttle": 0
+      },
+      "steps": 2400,
+      "first": null,
+      "peak": 5.842293171874389,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "F",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": -0.035,
+        "throttle": 1
+      },
+      "steps": 2400,
+      "first": null,
+      "peak": 38.699612825872855,
+      "invalid": true
+    },
+    {
+      "config": {
+        "case": "P",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0,
+        "throttle": 0.72
+      },
+      "steps": 2400,
+      "first": 4.533333333333333,
+      "peak": 0.688885392077975,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "P",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0.001,
+        "throttle": 0.7
+      },
+      "steps": 2400,
+      "first": 4.95,
+      "peak": 0.7912863827183118,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "P",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0.008,
+        "throttle": 0.72
+      },
+      "steps": 2400,
+      "first": 4.691666666666666,
+      "peak": 4.8304101478157815,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "P",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": -0.002,
+        "throttle": 0.76
+      },
+      "steps": 2400,
+      "first": 4.208333333333333,
+      "peak": 1.0438434005016317,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "P",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": 0.035,
+        "throttle": 0
+      },
+      "steps": 2400,
+      "first": null,
+      "peak": 4.958468272115074,
+      "invalid": false
+    },
+    {
+      "config": {
+        "case": "P",
+        "H": 120,
+        "C": 120,
+        "Z": 120,
+        "A": 120,
+        "F": 120,
+        "duration": 20,
+        "offset": -0.035,
+        "throttle": 1
+      },
+      "steps": 2400,
+      "first": null,
+      "peak": 36.810593978448445,
+      "invalid": true
+    }
+  ],
+  "rejected": 33,
+  "frames": 48010,
+  "unitErrors": {
+    "time_s": 4.938272013532696e-13,
+    "roll": 0,
+    "rate": 0,
+    "pitch": 0,
+    "u": 0,
+    "height": 0,
+    "diff": 0,
+    "front": 0,
+    "rear": 0,
+    "ballast": 0,
+    "liftStart": 0,
+    "buoyStart": 0,
+    "peak_deg": 0,
+    "10Hz_time_s": 0,
+    "10Hz_roll_deg": 0,
+    "10Hz_speed_mps": 0,
+    "10Hz_height_m": 0,
+    "t_display": 0,
+    "keel_m": 0,
+    "forward_m": 0,
+    "roll_deg": 7.105427357601002e-15,
+    "pitch_deg": 1.7763568394002505e-15,
+    "front_deg": 0,
+    "aftL_deg": 1.7763568394002505e-15,
+    "aftR_deg": 1.7763568394002505e-15,
+    "slider_mm": 0,
+    "minGap_m": 5.551115123125783e-17
+  },
+  "eventSnaps": [
+    {
+      "opts": {},
+      "events": {
+        "firstDry": null,
+        "recontact": null,
+        "first": null,
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0.5125,
+          "index": 62,
+          "tDisplay": 0.5166666666666667,
+          "lag": 0.004166666666666763
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "speed": 2.64
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 18.520833333333332,
+          "index": 2223,
+          "tDisplay": 18.525,
+          "lag": 0.00416666666666643
+        },
+        "recontact": {
+          "key": "recontact",
+          "tNative": 23.5625,
+          "index": 2828,
+          "tDisplay": 23.566666666666666,
+          "lag": 0.00416666666666643
+        },
+        "first": null,
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0.5125,
+          "index": 62,
+          "tDisplay": 0.5166666666666667,
+          "lag": 0.004166666666666763
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "bias": 5,
+        "rail": false,
+        "diffMax": 0,
+        "speed": 3
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 16.04375,
+          "index": 1926,
+          "tDisplay": 16.05,
+          "lag": 0.006250000000001421
+        },
+        "recontact": null,
+        "first": {
+          "key": "first",
+          "tNative": 16.870833333333334,
+          "index": 2025,
+          "tDisplay": 16.875,
+          "lag": 0.00416666666666643
+        },
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 40,
+          "index": 4800,
+          "tDisplay": 40,
+          "lag": 0
+        },
+        "over": {
+          "key": "over",
+          "tNative": 21.802083333333332,
+          "index": 2617,
+          "tDisplay": 21.808333333333334,
+          "lag": 0.006250000000001421
+        }
+      }
+    },
+    {
+      "opts": {
+        "speed": 2.8
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 15.729166666666666,
+          "index": 1888,
+          "tDisplay": 15.733333333333333,
+          "lag": 0.00416666666666643
+        },
+        "recontact": null,
+        "first": {
+          "key": "first",
+          "tNative": 17.625,
+          "index": 2115,
+          "tDisplay": 17.625,
+          "lag": 0
+        },
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0.5125,
+          "index": 62,
+          "tDisplay": 0.5166666666666667,
+          "lag": 0.004166666666666763
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "speed": 2.8,
+        "initRoll": 3,
+        "bias": 2
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 15.766666666666667,
+          "index": 1892,
+          "tDisplay": 15.766666666666667,
+          "lag": 0
+        },
+        "recontact": null,
+        "first": {
+          "key": "first",
+          "tNative": 17.622916666666665,
+          "index": 2115,
+          "tDisplay": 17.625,
+          "lag": 0.0020833333333349913
+        },
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0,
+          "index": 0,
+          "tDisplay": 0,
+          "lag": 0
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "H": 960,
+        "speed": 2.8,
+        "initPitch": 4,
+        "C": 120,
+        "Z": 10,
+        "F": 30,
+        "A": 240
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 15.708333333333334,
+          "index": 1885,
+          "tDisplay": 15.708333333333334,
+          "lag": 0
+        },
+        "recontact": null,
+        "first": {
+          "key": "first",
+          "tNative": 17.558333333333334,
+          "index": 2107,
+          "tDisplay": 17.558333333333334,
+          "lag": 0
+        },
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0.5041666666666667,
+          "index": 61,
+          "tDisplay": 0.5083333333333333,
+          "lag": 0.004166666666666652
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "frontArm": 0.62325,
+        "rearArm": 0.4165,
+        "controlFrontArm": 0.6,
+        "controlRearArm": 0.45
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 17.070833333333333,
+          "index": 2049,
+          "tDisplay": 17.075,
+          "lag": 0.00416666666666643
+        },
+        "recontact": null,
+        "first": {
+          "key": "first",
+          "tNative": 18.6375,
+          "index": 2237,
+          "tDisplay": 18.641666666666666,
+          "lag": 0.00416666666666643
+        },
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0.5125,
+          "index": 62,
+          "tDisplay": 0.5166666666666667,
+          "lag": 0.004166666666666763
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "rail": false,
+        "bias": 4,
+        "speed": 2.8,
+        "initRoll": -6
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 15.752083333333333,
+          "index": 1891,
+          "tDisplay": 15.758333333333333,
+          "lag": 0.006249999999999645
+        },
+        "recontact": null,
+        "first": {
+          "key": "first",
+          "tNative": 17.627083333333335,
+          "index": 2116,
+          "tDisplay": 17.633333333333333,
+          "lag": 0.006249999999997868
+        },
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0.5833333333333334,
+          "index": 70,
+          "tDisplay": 0.5833333333333334,
+          "lag": 0
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "H": 120,
+        "bias": 5,
+        "speed": 3.2,
+        "allocation": "independent",
+        "rail": false
+      },
+      "events": {
+        "firstDry": null,
+        "recontact": null,
+        "first": null,
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 40,
+          "index": 4800,
+          "tDisplay": 40,
+          "lag": 0
+        },
+        "over": null
+      }
+    },
+    {
+      "opts": {
+        "H": 480,
+        "speed": 2.8,
+        "bias": 0,
+        "initRoll": 19.9
+      },
+      "events": {
+        "firstDry": {
+          "key": "firstDry",
+          "tNative": 15.733333333333333,
+          "index": 1888,
+          "tDisplay": 15.733333333333333,
+          "lag": 0
+        },
+        "recontact": null,
+        "first": {
+          "key": "first",
+          "tNative": 17.641666666666666,
+          "index": 2117,
+          "tDisplay": 17.641666666666666,
+          "lag": 0
+        },
+        "tpeak": {
+          "key": "tpeak",
+          "tNative": 0,
+          "index": 0,
+          "tDisplay": 0,
+          "lag": 0
+        },
+        "over": null
+      }
+    }
+  ],
+  "cases": [
+    {
+      "opts": {},
+      "metric": "未形成翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 0
+    },
+    {
+      "opts": {
+        "speed": 2.64
+      },
+      "metric": "未形成翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 0
+    },
+    {
+      "opts": {
+        "bias": 5,
+        "rail": false,
+        "diffMax": 0,
+        "speed": 3
+      },
+      "metric": "超界",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 0
+    },
+    {
+      "opts": {
+        "speed": 2.8
+      },
+      "metric": "持续翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 1
+    },
+    {
+      "opts": {
+        "speed": 2.8,
+        "initRoll": 3,
+        "bias": 2
+      },
+      "metric": "持续翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 1
+    },
+    {
+      "opts": {
+        "H": 960,
+        "speed": 2.8,
+        "initPitch": 4,
+        "C": 120,
+        "Z": 10,
+        "F": 30,
+        "A": 240
+      },
+      "metric": "持续翼航",
+      "counts": {
+        "C": 4800,
+        "Z": 400,
+        "A": 9600,
+        "F": 1200
+      },
+      "flight": 1
+    },
+    {
+      "opts": {
+        "frontArm": 0.62325,
+        "rearArm": 0.4165,
+        "controlFrontArm": 0.6,
+        "controlRearArm": 0.45
+      },
+      "metric": "持续翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 1
+    },
+    {
+      "opts": {
+        "rail": false,
+        "bias": 4,
+        "speed": 2.8,
+        "initRoll": -6
+      },
+      "metric": "持续翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 1
+    },
+    {
+      "opts": {
+        "H": 120,
+        "bias": 5,
+        "speed": 3.2,
+        "allocation": "independent",
+        "rail": false
+      },
+      "metric": "未形成翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 0
+    },
+    {
+      "opts": {
+        "H": 480,
+        "speed": 2.8,
+        "bias": 0,
+        "initRoll": 19.9
+      },
+      "metric": "持续翼航",
+      "counts": {
+        "C": 400,
+        "Z": 400,
+        "A": 4800,
+        "F": 400
+      },
+      "flight": 1
+    }
+  ],
+  "maxObservedLag_s": 0.006250000000001421,
+  "invalidSamples": 2184,
+  "adapter_us_per_sample": 0.9290785253073006,
+  "result": "PASS"
+}

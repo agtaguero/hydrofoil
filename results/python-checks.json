@@ -1,0 +1,17 @@
+{
+  "pass": true,
+  "checked": {
+    "runs": 18,
+    "samples": 86418,
+    "clockCells": 72,
+    "eventCells": 72,
+    "pairs": 27,
+    "trajectoryCells": 972,
+    "eventDifferenceCells": 108,
+    "signedDifferenceCells": 108,
+    "orderCells": 324,
+    "skippedPairs": 0
+  },
+  "errors": [],
+  "physicalValidation": false
+}

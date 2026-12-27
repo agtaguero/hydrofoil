@@ -1,0 +1,1869 @@
+{
+  "title": "R • nominal 2.60 m/s • numerical screening only",
+  "validated": false,
+  "values": [
+    {
+      "key": "xf",
+      "name": "前翼压力中心",
+      "unit": "mm",
+      "min": -23.25,
+      "value": 0,
+      "max": 23.25,
+      "source": "图 4 前弦 93 mm，按 ±1/4 弦扰动。压力中心未测，向艏为正。"
+    },
+    {
+      "key": "xr",
+      "name": "后翼压力中心",
+      "unit": "mm",
+      "min": -33.5,
+      "value": 0,
+      "max": 33.5,
+      "source": "图 4 后弦 134 mm，按 ±1/4 弦扰动。压力中心未测，向艏为正。"
+    },
+    {
+      "key": "xg",
+      "name": "质心纵移",
+      "unit": "mm",
+      "min": -15,
+      "value": 0,
+      "max": 15,
+      "source": "按艇长 1.5 m 的 ±1% 试探。向艏为正，平移接触站位并重算静浮纵倾。"
+    },
+    {
+      "key": "zg",
+      "name": "质心高度变化",
+      "unit": "mm",
+      "min": -30,
+      "value": 0,
+      "max": 30,
+      "source": "相对假设高度 150 mm 做 ±20% 扰动，向上为正。保持导轨绝对高度。"
+    },
+    {
+      "key": "slope",
+      "name": "升力斜率",
+      "unit": "rad⁻¹",
+      "min": 4.41,
+      "value": 4.9,
+      "max": 5.39,
+      "source": "沿用名义值 ±10%，未辨识。前后翼共用。"
+    },
+    {
+      "key": "cap",
+      "name": "升力系数上限",
+      "unit": "无量纲",
+      "min": 0.89,
+      "value": 0.97,
+      "max": 1.05,
+      "source": "沿用名义值 ±0.08，未实测。仍受物理角限 12° 约束。"
+    },
+    {
+      "key": "cd0",
+      "name": "零升阻力系数",
+      "unit": "无量纲",
+      "min": 0.012,
+      "value": 0.016,
+      "max": 0.02,
+      "source": "二次极线假设，名义值 ±25%。"
+    },
+    {
+      "key": "k",
+      "name": "诱导阻力系数 k",
+      "unit": "无量纲",
+      "min": 0.039,
+      "value": 0.052,
+      "max": 0.065,
+      "source": "二次项假设，名义值 ±25%。"
+    },
+    {
+      "key": "thrust0",
+      "name": "零速总推力上限",
+      "unit": "N",
+      "min": 80,
+      "value": 160,
+      "max": 240,
+      "source": "线性推力包络截距。±50% 压力测试，未使用单台标称最大值替代合推力。"
+    },
+    {
+      "key": "cutoff",
+      "name": "推力截止速度",
+      "unit": "m/s",
+      "min": 4,
+      "value": 5,
+      "max": 6,
+      "source": "线性包络假设，名义值 ±20%。控制与执行均受推力约束。"
+    }
+  ],
+  "levels": [
+    480,
+    960,
+    1920
+  ],
+  "commonHz": 120,
+  "traceKeys": [
+    "t",
+    "u",
+    "height",
+    "minGap",
+    "roll",
+    "pitch",
+    "frontForce",
+    "aftForce",
+    "buoy",
+    "thrust",
+    "ballast",
+    "valid",
+    "dry",
+    "flight"
+  ],
+  "modes": [
+    "fixed",
+    "matched"
+  ],
+  "scenarioCount": 218,
+  "design": [
+    {
+      "id": "N",
+      "group": "nominal",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xf_min",
+      "group": "single",
+      "p": {
+        "xf": -23.25,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xf_max",
+      "group": "single",
+      "p": {
+        "xf": 23.25,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xr_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": -33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xr_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xg_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xg_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "zg_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": -30,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "zg_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 30,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "slope_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.41,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "slope_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 5.39,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cap_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cap_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cd0_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.012,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cd0_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.02,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "k_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.039,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "k_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.065,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "thrust0_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 80,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "thrust0_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 240,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cutoff_min",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "cutoff_max",
+      "group": "single",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "xf_xr_0",
+      "group": "pair",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xf_xr_1",
+      "group": "pair",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xf_xr_2",
+      "group": "pair",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xf_xr_3",
+      "group": "pair",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xg_zg_0",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": -15,
+        "zg": -30,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xg_zg_1",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": -15,
+        "zg": 30,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xg_zg_2",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 15,
+        "zg": -30,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xg_zg_3",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 15,
+        "zg": 30,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "slope_cap_0",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.41,
+        "cap": 0.89,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "slope_cap_1",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.41,
+        "cap": 1.05,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "slope_cap_2",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 5.39,
+        "cap": 0.89,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "slope_cap_3",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 5.39,
+        "cap": 1.05,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cd0_k_0",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cd0_k_1",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.012,
+        "k": 0.065,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cd0_k_2",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.02,
+        "k": 0.039,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "cd0_k_3",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "thrust0_cutoff_0",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "thrust0_cutoff_1",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 80,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "thrust0_cutoff_2",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 240,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "thrust0_cutoff_3",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 0,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.97,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "xr_cap_0",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": -33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xr_cap_1",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": -33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xr_cap_2",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "xr_cap_3",
+      "group": "pair",
+      "p": {
+        "xf": 0,
+        "xr": 33.5,
+        "xg": 0,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.016,
+        "k": 0.052,
+        "thrust0": 160,
+        "cutoff": 5
+      }
+    },
+    {
+      "id": "F00",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F01",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F02",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F03",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F04",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F05",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F06",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F07",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F08",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F09",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F10",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F11",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F12",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F13",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F14",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F15",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F16",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F17",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F18",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F19",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F20",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F21",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F22",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F23",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F24",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F25",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F26",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F27",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F28",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F29",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F30",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F31",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 80,
+        "cutoff": 4
+      }
+    },
+    {
+      "id": "F32",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F33",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F34",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F35",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F36",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F37",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F38",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F39",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F40",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F41",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F42",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F43",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F44",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F45",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F46",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F47",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.012,
+        "k": 0.039,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F48",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F49",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F50",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F51",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F52",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F53",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F54",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F55",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 0.89,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F56",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F57",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F58",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F59",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": -15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F60",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F61",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": -33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F62",
+      "group": "factorial",
+      "p": {
+        "xf": -23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    },
+    {
+      "id": "F63",
+      "group": "factorial",
+      "p": {
+        "xf": 23.25,
+        "xr": 33.5,
+        "xg": 15,
+        "zg": 0,
+        "slope": 4.9,
+        "cap": 1.05,
+        "cd0": 0.02,
+        "k": 0.065,
+        "thrust0": 240,
+        "cutoff": 6
+      }
+    }
+  ]
+}
